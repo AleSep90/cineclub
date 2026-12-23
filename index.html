@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#101521" name="theme-color"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
-<meta name="cineclub-build" content="2026-12-23-cineclub-navigation-platforms-v5"/>
+<meta name="cineclub-build" content="2026-12-23-cineclub-shared-availability-v9"/>
 <title>Cineclub — Explorador de películas y series</title>
 <style>
 :root{--bg:#0b1018;--panel:#121b29;--panel2:#172235;--line:#29364b;--text:#f5f7fb;--muted:#a7b2c5;--gold:#f2c46d;--cyan:#7ed6d1;--red:#ed9b93;--shadow:0 20px 60px rgba(0,0,0,.32);--radius:22px}
@@ -430,6 +430,17 @@ body{background:#05070b!important}
 @media(max-width:580px){.home-launch,.catalog-view,.platform-view{padding-left:14px;padding-right:14px}.platform-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.platform-tile{padding:9px}.platform-mark{width:32px;height:32px;flex-basis:32px}.platform-filter-row{grid-template-columns:1fr}.featured-copy h3 .featured-original{font-size:.42em;margin-top:5px}}
 </style>
 
+<style id="cineclub-v9-fixes">
+.brand-logo{display:block;width:24px;height:24px;max-width:24px;max-height:24px;object-fit:contain;position:relative;z-index:2}
+.platform-mark{position:relative;overflow:hidden}
+.platform-mark .brand-logo[hidden]{display:none}
+.mark-mercadoplay{background:#ffe600;color:#17212d}
+.catalog-pagination{display:flex;align-items:center;justify-content:center;gap:7px;flex-wrap:wrap;padding:24px 4px 12px}
+.catalog-pagination button{min-width:38px;height:36px;padding:0 11px;border:1px solid #35465f;border-radius:10px;background:#121d2b;color:#e9eff8;font-size:12px;font-weight:800}
+.catalog-pagination button[aria-current="page"]{background:#f0c875;color:#151b25;border-color:#f0c875}
+.catalog-pagination button:disabled{opacity:.35;cursor:not-allowed}
+.catalog-pagination .page-summary{font-size:11px;color:#93a3b8;padding:0 8px}
+</style>
 </head>
 <body>
 <div class="app">
@@ -480,8 +491,17 @@ body{background:#05070b!important}
     <button class="home-category opportunity-category" type="button" data-open-catalog="opportunity"><span class="home-category-icon">✦</span><strong>Dales una oportunidad</strong><small>Notas bajas, buenas señales de recepción</small><span class="category-arrow">↗</span></button>
   </div>
   <div class="platform-section-head"><div><div class="kicker">Ver por servicio</div><h2>Plataformas</h2><p>Consultá qué títulos del catálogo figuran disponibles en cada servicio para Argentina.</p></div></div>
-  <div class="platform-grid" id="homePlatformGrid"><button class="platform-tile" type="button" data-platform="netflix" aria-label="Ver títulos en Netflix"><span class="platform-mark mark-netflix">N</span><span class="platform-label">Netflix</span></button><button class="platform-tile" type="button" data-platform="prime" aria-label="Ver títulos en Prime Video"><span class="platform-mark mark-prime">prime</span><span class="platform-label">Prime Video</span></button><button class="platform-tile" type="button" data-platform="disney" aria-label="Ver títulos en Disney+"><span class="platform-mark mark-disney">Disney+</span><span class="platform-label">Disney+</span></button><button class="platform-tile" type="button" data-platform="max" aria-label="Ver títulos en Max"><span class="platform-mark mark-max">max</span><span class="platform-label">Max</span></button><button class="platform-tile" type="button" data-platform="apple" aria-label="Ver títulos en Apple TV+"><span class="platform-mark mark-apple"></span><span class="platform-label">Apple TV+</span></button><button class="platform-tile" type="button" data-platform="paramount" aria-label="Ver títulos en Paramount+"><span class="platform-mark mark-paramount">P+</span><span class="platform-label">Paramount+</span></button><button class="platform-tile" type="button" data-platform="mubi" aria-label="Ver títulos en MUBI"><span class="platform-mark mark-mubi">MUBI</span><span class="platform-label">MUBI</span></button><button class="platform-tile" type="button" data-platform="crunchyroll" aria-label="Ver títulos en Crunchyroll"><span class="platform-mark mark-crunchyroll">CR</span><span class="platform-label">Crunchyroll</span></button><button class="platform-tile" type="button" data-platform="claro" aria-label="Ver títulos en Claro video"><span class="platform-mark mark-claro">claro</span><span class="platform-label">Claro video</span></button><button class="platform-tile" type="button" data-platform="pluto" aria-label="Ver títulos en Pluto TV"><span class="platform-mark mark-pluto">pluto</span><span class="platform-label">Pluto TV</span></button><button class="platform-tile" type="button" data-platform="vix" aria-label="Ver títulos en ViX"><span class="platform-mark mark-vix">ViX</span><span class="platform-label">ViX</span></button><button class="platform-tile" type="button" data-platform="movistar" aria-label="Ver títulos en Movistar TV"><span class="platform-mark mark-movistar">M</span><span class="platform-label">Movistar TV</span></button><button class="platform-tile" type="button" data-platform="universal" aria-label="Ver títulos en Universal+"><span class="platform-mark mark-universal">U+</span><span class="platform-label">Universal+</span></button><button class="platform-tile" type="button" data-platform="mgm" aria-label="Ver títulos en MGM+"><span class="platform-mark mark-mgm">MGM+</span><span class="platform-label">MGM+</span></button><button class="platform-tile" type="button" data-platform="sony" aria-label="Ver títulos en Sony One"><span class="platform-mark mark-sony">SONY</span><span class="platform-label">Sony One</span></button><button class="platform-tile" type="button" data-platform="adrenalina" aria-label="Ver títulos en Adrenalina Pura+"><span class="platform-mark mark-adrenalina">AP+</span><span class="platform-label">Adrenalina Pura+</span></button><button class="platform-tile" type="button" data-platform="justwatch" aria-label="Ver títulos en JustWatch TV"><span class="platform-mark mark-jw">JW</span><span class="platform-label">JustWatch TV</span></button></div>
-  <p class="platform-disclaimer">La lista muestra los servicios consultables desde el catálogo. La disponibilidad se verifica en JustWatch y puede cambiar por país, fecha y modalidad de acceso.</p>
+  <div class="platform-grid" id="homePlatformGrid">
+    <button class="platform-tile" type="button" data-platform="netflix" aria-label="Ver títulos en Netflix"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/netflix/E50914" alt="" onerror="this.hidden=true">N</span><span class="platform-label">Netflix</span></button>
+    <button class="platform-tile" type="button" data-platform="prime" aria-label="Ver títulos en Prime Video"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/primevideo/00A8E1" alt="" onerror="this.hidden=true">P</span><span class="platform-label">Prime Video</span></button>
+    <button class="platform-tile" type="button" data-platform="disney" aria-label="Ver títulos en Disney+"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/disneyplus/FFFFFF" alt="" onerror="this.hidden=true">D+</span><span class="platform-label">Disney+</span></button>
+    <button class="platform-tile" type="button" data-platform="max" aria-label="Ver títulos en Max"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/max/FFFFFF" alt="" onerror="this.hidden=true">MAX</span><span class="platform-label">Max</span></button>
+    <button class="platform-tile" type="button" data-platform="apple" aria-label="Ver títulos en Apple TV+"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/appletv/FFFFFF" alt="" onerror="this.hidden=true">TV</span><span class="platform-label">Apple TV+</span></button>
+    <button class="platform-tile" type="button" data-platform="paramount" aria-label="Ver títulos en Paramount+"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/paramountplus/FFFFFF" alt="" onerror="this.hidden=true">P+</span><span class="platform-label">Paramount+</span></button>
+    <button class="platform-tile" type="button" data-platform="mubi" aria-label="Ver títulos en MUBI"><span class="platform-mark"><img class="brand-logo" src="https://cdn.simpleicons.org/mubi/FFFFFF" alt="" onerror="this.hidden=true">M</span><span class="platform-label">MUBI</span></button>
+    <button class="platform-tile" type="button" data-platform="mercadoplay" aria-label="Ver títulos en Mercado Play"><span class="platform-mark mark-mercadoplay"><img class="brand-logo" src="https://cdn.simpleicons.org/mercadolibre/FFE600" alt="" onerror="this.hidden=true">MP</span><span class="platform-label">Mercado Play</span></button>
+  </div>
+  <p class="platform-disclaimer">Las coincidencias se actualizan en el servidor y se guardan en el catálogo compartido. Mercado Play solo mostrará títulos cuando una fuente confirme su disponibilidad.</p>La lista muestra los servicios consultables desde el catálogo. La disponibilidad se verifica en JustWatch y puede cambiar por país, fecha y modalidad de acceso.</p>
 </section>
 </div>
 <section class="app-view catalog-view" id="catalogView" hidden>
@@ -520,6 +540,7 @@ body{background:#05070b!important}
 <main class="catalog-main">
 <div class="section-head"><div><h2 id="gridHeading">Todo el catálogo</h2><p>Elegí una tarjeta para abrir la ficha completa.</p></div></div>
 <section aria-live="polite" class="catalog-grid" id="catalogGrid"></section>
+<nav class="catalog-pagination" id="catalogPagination" aria-label="Páginas del catálogo"></nav>
 </main>
 <footer>
 <span>Las portadas, fondos, sinopsis y galerías se consultan en línea. Los trailers de YouTube se reproducen dentro de cada ficha mediante el reproductor oficial en HTTPS.</span>
@@ -539,7 +560,8 @@ body{background:#05070b!important}
     <div class="platform-filter-bottom"><div class="segment" role="group" aria-label="Filtrar por tipo"><button class="active" data-platform-type="all" type="button">Todos</button><button data-platform-type="movie" type="button">Películas</button><button data-platform-type="series" type="button">Series</button></div><span class="result-count" id="platformResultCount">Preparando consulta…</span></div>
   </div>
   <p class="platform-status" id="platformStatus" aria-live="polite">Consultando disponibilidad de títulos…</p>
-  <main class="catalog-main"><div class="section-head"><div><h2 id="platformGridHeading">Títulos disponibles</h2><p>Se incluyen suscripciones y opciones gratuitas; no se mezclan alquileres ni compras.</p></div></div><section class="catalog-grid" id="platformCatalogGrid" aria-live="polite"></section></main>
+  <main class="catalog-main"><div class="section-head"><div><h2 id="platformGridHeading">Títulos disponibles</h2><p>Se incluyen suscripciones y opciones gratuitas; no se mezclan alquileres ni compras.</p></div></div><section class="catalog-grid" id="platformCatalogGrid" aria-live="polite"></section>
+<nav class="catalog-pagination" id="platformPagination" aria-label="Páginas de la plataforma"></nav></main>
   <p class="platform-disclaimer">Las ofertas se contrastan con el catálogo público de JustWatch. Una consulta incompleta o sin coincidencia exacta no se interpreta como prueba de que el título no exista en el servicio.</p>
 </section>
 </div>
@@ -600,25 +622,21 @@ body{background:#05070b!important}
     {id:'netflix',name:'Netflix',aliases:['netflix']},
     {id:'prime',name:'Prime Video',aliases:['amazon prime video','prime video','amazon video']},
     {id:'disney',name:'Disney+',aliases:['disney plus','disney+']},
-    {id:'max',name:'Max',aliases:['hbo max','max']},
+    {id:'max',name:'Max',aliases:['max','hbo max']},
     {id:'apple',name:'Apple TV+',aliases:['apple tv plus','apple tv+','apple tv']},
     {id:'paramount',name:'Paramount+',aliases:['paramount plus','paramount+']},
     {id:'mubi',name:'MUBI',aliases:['mubi']},
-    {id:'crunchyroll',name:'Crunchyroll',aliases:['crunchyroll']},
-    {id:'claro',name:'Claro video',aliases:['claro video','clarovideo']},
-    {id:'pluto',name:'Pluto TV',aliases:['pluto tv']},
-    {id:'vix',name:'ViX',aliases:['vix premium','vix']},
-    {id:'movistar',name:'Movistar TV',aliases:['movistar tv','movistar play','movistartv']},
-    {id:'universal',name:'Universal+',aliases:['universal plus','universal+']},
-    {id:'mgm',name:'MGM+',aliases:['mgm plus','mgm+']},
-    {id:'sony',name:'Sony One',aliases:['sony one']},
-    {id:'adrenalina',name:'Adrenalina Pura+',aliases:['adrenalina pura','adrenalina pura+']},
-    {id:'justwatch',name:'JustWatch TV',aliases:['justwatch tv','justwatch tv beta']}
+    {id:'mercadoplay',name:'Mercado Play',aliases:['mercado play','mercado libre play','mercadolibre play','meli play']}
   ];
   let platformCache = {};
   try { platformCache = JSON.parse(localStorage.getItem(PLATFORM_CACHE_KEY) || '{}') || {}; } catch (_) { platformCache = {}; }
   const platformState = { key:null, country:'AR', type:'all', query:'', token:0, scanned:0, total:0, errors:0 };
   const initialView = 'home';
+  const CINECLUB_PAGE_SIZE = 50;
+  let catalogPage = 1;
+  let platformPage = 1;
+  let platformPageCount = 1;
+  let platformCatalogItems = [];
   let currentView = initialView;
   const ANIMATION_EXCEPTIONS = new Set(['arcane','love death robots','secret level','the animatrix','predator killer of killers','blue eye samurai','primal','spawn','castlevania','pantheon','scavengers reign','the legend of vox machina','invincible','rick and morty','south park','avatar the last airbender']);
   const JAPANESE_ANIME_PATTERN = /(attack on titan|death note|fullmetal alchemist|one piece|vinland saga|steel ball run|jojo|demon slayer|kimetsu no yaiba|jujutsu kaisen|my hero academia|naruto|dragon ball|bleach|tokyo ghoul|chainsaw man|solo leveling|hunter x hunter|cowboy bebop|steins gate|your name|spirited away|princess mononoke)/i;
@@ -1056,11 +1074,32 @@ body{background:#05070b!important}
     </article>`;
   }
 
+  function paginationMarkup(current, total, attr) {
+    if (total <= 1) return '';
+    const pages = new Set([1,total,current-1,current,current+1].filter(n => n >= 1 && n <= total));
+    const ordered = [...pages].sort((a,b)=>a-b);
+    const parts = [];
+    if (current > 1) parts.push(`<button type="button" data-${attr}="${current-1}" aria-label="Página anterior">‹</button>`);
+    let previous = 0;
+    for (const page of ordered) {
+      if (previous && page - previous > 1) parts.push('<span class="page-summary">…</span>');
+      parts.push(`<button type="button" data-${attr}="${page}" ${page===current?'aria-current="page"':''}>${page}</button>`);
+      previous = page;
+    }
+    if (current < total) parts.push(`<button type="button" data-${attr}="${current+1}" aria-label="Página siguiente">›</button>`);
+    return parts.join('');
+  }
+
   function renderGrid() {
     const items = getFiltered();
-    $('resultCount').textContent = `${items.length} título${items.length === 1 ? '' : 's'} encontrados`;
+    const totalPages = Math.max(1,Math.ceil(items.length/CINECLUB_PAGE_SIZE));
+    catalogPage = Math.min(Math.max(1,catalogPage),totalPages);
+    const start = (catalogPage-1)*CINECLUB_PAGE_SIZE;
+    const visible = items.slice(start,start+CINECLUB_PAGE_SIZE);
+    $('resultCount').textContent = `${items.length} título${items.length === 1 ? '' : 's'} encontrados · página ${catalogPage} de ${totalPages}`;
     $('gridHeading').textContent = state.type === 'movie' ? 'Películas' : state.type === 'series' ? 'Series' : state.type === 'opportunity' ? 'Dales una oportunidad' : 'Todo el catálogo';
-    $('catalogGrid').innerHTML = items.length ? items.map(cardHTML).join('') : `<div class="empty"><strong>No encontramos títulos con esos filtros.</strong>Probá cambiar el género, la década o el texto de búsqueda.</div>`;
+    $('catalogGrid').innerHTML = visible.length ? visible.map(cardHTML).join('') : `<div class="empty"><strong>No encontramos títulos con esos filtros.</strong>Probá cambiar el género, la década o el texto de búsqueda.</div>`;
+    $('catalogPagination').innerHTML = paginationMarkup(catalogPage,totalPages,'catalog-page');
     observePosters();
     updateRouletteAvailability();
   }
@@ -1511,36 +1550,69 @@ body{background:#05070b!important}
     $('availabilityStatus').textContent = `${label}: ${result.matchedTitle}${result.year ? ` (${result.year})` : ''} · ${COUNTRY_NAMES[country] || country} · consultado ${new Date().toLocaleString('es-AR')}.`;
   }
 
+  function renderSharedAvailability(item, data, country) {
+    const root = $('availabilityResults');
+    const offers = Array.isArray(data?.offers) ? data.offers : [];
+    if (!data || data.matched === false) {
+      $('availabilityStatus').textContent = `No se encontró una coincidencia exacta para ${displayTitle(item)} en ${COUNTRY_NAMES[country] || country}.`;
+      root.innerHTML = `<div class="availability-empty">No hay ofertas verificadas guardadas para este título. Podés consultar el catálogo actualizado de JustWatch.</div>${availabilityFallbackLinks(item,country,data?.justwatchUrl || '')}`;
+      return;
+    }
+    const sections = [
+      {title:'Incluido en suscripción',kinds:['FLATRATE','SUBSCRIPTION']},
+      {title:'Gratis o con anuncios',kinds:['FREE','ADS']},
+      {title:'Alquiler',kinds:['RENT']},
+      {title:'Compra',kinds:['BUY']}
+    ].map(group => ({...group,rows:offers.filter(o=>group.kinds.includes(String(o.monetizationType||'').toUpperCase()))})).filter(group=>group.rows.length);
+    if (!sections.length) {
+      root.innerHTML = '<div class="availability-empty">La producción fue identificada, pero la fuente no informa ofertas vigentes para este país.</div>';
+    } else {
+      root.innerHTML = sections.map(group => `<section class="availability-group"><h4>${esc(group.title)}</h4><div class="offer-list">${group.rows.map(offer => {
+        const provider=offer.providerName||offer.packageName||'Plataforma';
+        const kind=String(offer.monetizationType||'').toUpperCase();
+        const label=kind==='FREE'?'GRATIS':kind==='ADS'?'GRATIS CON ANUNCIOS':kind==='RENT'?'ALQUILER':kind==='BUY'?'COMPRA':'INCLUIDO EN SUSCRIPCIÓN';
+        const href=safeOfferHref(offer.url,data.justwatchUrl||justWatchSearchUrl(item,country));
+        const price=offer.price?` · ${offer.price}`:'';
+        return `<div class="offer-row"><div class="offer-main"><div class="offer-provider">${esc(provider)}</div><span class="offer-kind">${label}${esc(price)}</span></div><a class="offer-link" href="${esc(href)}" target="_blank" rel="noopener noreferrer">IR A LA PLATAFORMA ↗</a></div>`;
+      }).join('')}</div></section>`).join('');
+    }
+    const date=data.updatedAt?new Date(data.updatedAt).toLocaleString('es-AR'):'fecha no informada';
+    $('availabilityStatus').textContent=`Disponibilidad verificada para ${COUNTRY_NAMES[country]||country} · actualizado ${date} · fuente: ${data.source||'catálogo compartido'}.`;
+    root.insertAdjacentHTML('beforeend',availabilityFallbackLinks(item,country,data.justwatchUrl||''));
+  }
+
   async function loadStreamingAvailability(force=true) {
-    const item = state.activeDetail;
-    if (!item) return;
-    const token = ++availabilityState.token;
-    const country = $('availabilityCountry').value || 'AR';
-    const button = $('updateAvailability');
-    button.disabled = true;
-    button.textContent = 'CONSULTANDO JUSTWATCH…';
-    $('availabilityStatus').textContent = `Buscando ofertas actualizadas en ${COUNTRY_NAMES[country] || country}…`;
-    $('availabilityResults').innerHTML = '<div class="availability-empty"><span class="availability-loading"></span>Consultando el catálogo público de JustWatch…</div>';
+    const item=state.activeDetail;
+    if(!item) return;
+    const token=++availabilityState.token;
+    const country=String($('availabilityCountry').value||'AR').toUpperCase();
+    const button=$('updateAvailability');
+    button.disabled=true;
+    button.textContent='CONSULTANDO CATÁLOGO…';
+    $('availabilityStatus').textContent=`Buscando disponibilidad guardada para ${COUNTRY_NAMES[country]||country}…`;
+    $('availabilityResults').innerHTML='<div class="availability-empty"><span class="availability-loading"></span>Consultando el catálogo compartido…</div>';
     try {
-      try {
-        const meta = await getMetadata(item);
-        if (meta?.id && /^tt\d+$/.test(meta.id)) item.imdbId = meta.id;
-      } catch (_) { /* la búsqueda continúa por título/año si no hay IMDb */ }
-      if (token !== availabilityState.token || state.activeDetail?.id !== item.id) return;
-      const result = await getJustWatchAvailability(item,country);
-      if (token !== availabilityState.token || state.activeDetail?.id !== item.id) return;
-      renderJustWatchAvailability(item,result,country);
-    } catch (error) {
-      if (token !== availabilityState.token || state.activeDetail?.id !== item.id) return;
-      console.warn('[Cineclub] Error al consultar JustWatch:', error);
-      const detail = String(error?.message || 'Error de conexión').slice(0, 220);
-      $('availabilityStatus').textContent = `No se pudo completar la consulta de JustWatch: ${detail}`;
-      $('availabilityResults').innerHTML = `<div class="availability-empty">La consulta de disponibilidad falló. No mostramos plataformas sin verificar. Podés reintentar o usar la búsqueda alternativa.</div>${availabilityFallbackLinks(item,country)}`;
-    } finally {
-      if (token === availabilityState.token) {
-        button.disabled = false;
-        button.textContent = '↻ ACTUALIZAR DISPONIBILIDAD';
+      const safeId=String(item.id||'').replace(/[^a-zA-Z0-9_-]/g,'');
+      if(!safeId) throw new Error('El título no tiene un identificador interno válido.');
+      const url=`./data/availability/${country}/${encodeURIComponent(safeId)}.json${force?'?t='+Date.now():''}`;
+      const response=await fetch(url,{cache:'no-store'});
+      if(token!==availabilityState.token||state.activeDetail?.id!==item.id) return;
+      if(response.status===404) {
+        $('availabilityStatus').textContent='Este título todavía no ingresó en la tanda de verificación automática. Se volverá a consultar en la próxima sincronización.';
+        $('availabilityResults').innerHTML=`<div class="availability-empty">La disponibilidad se actualiza centralmente. No se inventan plataformas cuando todavía no hay una coincidencia verificada.</div>${availabilityFallbackLinks(item,country)}`;
+        return;
       }
+      if(!response.ok) throw new Error(`No se pudo leer el registro compartido (HTTP ${response.status}).`);
+      const data=await response.json();
+      if(token!==availabilityState.token||state.activeDetail?.id!==item.id) return;
+      renderSharedAvailability(item,data,country);
+    } catch(error) {
+      if(token!==availabilityState.token||state.activeDetail?.id!==item.id) return;
+      console.warn('[Cineclub] No se pudo leer disponibilidad compartida:',error);
+      $('availabilityStatus').textContent='No pudimos consultar el registro compartido.';
+      $('availabilityResults').innerHTML=`<div class="availability-empty">Se conserva la última información disponible y no se muestran servicios sin verificar.</div>${availabilityFallbackLinks(item,country)}`;
+    } finally {
+      if(token===availabilityState.token) {button.disabled=false;button.textContent='↻ ACTUALIZAR DISPONIBILIDAD';}
     }
   }
 
@@ -2989,6 +3061,7 @@ body{background:#05070b!important}
   }
   function openCatalogView(type = 'all', push = true) {
     state.type = ['movie','series','opportunity'].includes(type) ? type : 'all';
+    catalogPage = 1;
     state.genre = 'all'; state.decade = 'all'; state.sort = 'rating';
     $('searchInput').value = '';
     $('genreFilter').value = 'all'; $('decadeFilter').value = 'all'; $('sortFilter').value = 'rating';
@@ -3000,84 +3073,78 @@ body{background:#05070b!important}
     showRoute('catalog',{push,payload:{type:state.type}});
   }
   function renderPlatformGrid() {
-    const platform = PLATFORMS.find(x => x.id === platformState.key);
-    if (!platform) return;
-    const query = norm(platformState.query);
-    const items = ALL.filter(item => {
-      if (item.special) return false;
-      if (platformState.type !== 'all' && item.type !== platformState.type) return false;
-      const cache = platformCache[platformStorageKey(item,platformState.country)];
-      if (!cache || !Array.isArray(cache.keys) || !cache.keys.includes(platformState.key)) return false;
-      if (query && !norm(`${item.title} ${displayTitle(item)} ${item.genre} ${item.year}`).includes(query)) return false;
+    const platform=PLATFORMS.find(x=>x.id===platformState.key);
+    if(!platform) return;
+    const query=norm(platformState.query);
+    let items=platformCatalogItems.filter(item=>{
+      if(platformState.type!=='all'&&item.type!==platformState.type) return false;
+      if(query&&!norm(`${item.title} ${displayTitle(item)} ${item.genre} ${item.year}`).includes(query)) return false;
       return true;
-    }).sort((a,b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title,'es'));
-    $('platformCatalogGrid').innerHTML = items.length ? items.map(cardHTML).join('') : `<div class="empty"><strong>Todavía no hay coincidencias verificadas.</strong>La consulta puede estar en curso o el catálogo puede no ofrecer títulos de este servicio con las condiciones seleccionadas.</div>`;
-    $('platformResultCount').textContent = `${items.length} título${items.length === 1 ? '' : 's'} encontrados`;
-    $('platformGridHeading').textContent = platformState.type === 'movie' ? 'Películas disponibles' : platformState.type === 'series' ? 'Series disponibles' : 'Películas y series disponibles';
+    }).sort((a,b)=>(b.rating||0)-(a.rating||0)||a.title.localeCompare(b.title,'es'));
+    items=items.slice(0,CINECLUB_PAGE_SIZE);
+    $('platformCatalogGrid').innerHTML=items.length?items.map(cardHTML).join(''):`<div class="empty"><strong>No hay títulos confirmados en esta página.</strong>La próxima sincronización automática volverá a consultar el catálogo del servicio.</div>`;
+    $('platformResultCount').textContent=`${platformState.total} títulos verificados`;
+    $('platformGridHeading').textContent=platformState.type==='movie'?'Películas disponibles':platformState.type==='series'?'Series disponibles':'Películas y series disponibles';
+    $('platformPagination').innerHTML=paginationMarkup(platformPage,platformPageCount,'platform-page');
     observePosters();
   }
-  async function scanPlatformCatalog(key, country, force = false) {
-    const platform = PLATFORMS.find(x => x.id === key);
-    if (!platform) return;
-    const token = ++platformState.token;
-    platformState.key = key; platformState.country = country;
-    const items = ALL.filter(item => !item.special && Number(firstYear(item) || 0) >= 1990);
-    const now = Date.now();
-    const queue = items.filter(item => {
-      const cached = platformCache[platformStorageKey(item,country)];
-      return force || !cached || !cached.at || now - cached.at > PLATFORM_CACHE_TTL;
-    });
-    platformState.scanned = items.length - queue.length;
-    platformState.total = items.length;
-    platformState.errors = 0;
-    renderPlatformGrid();
-    const progress = () => {
-      if (token !== platformState.token || currentView !== 'platform') return;
-      $('platformStatus').textContent = `Disponibilidad en ${COUNTRY_NAMES[country] || country}: ${platformState.scanned} de ${platformState.total} títulos revisados. Los resultados aparecen a medida que se verifican.`;
-    };
-    progress();
-    if (!queue.length) {
-      $('platformStatus').textContent = `Consulta actualizada: ${platformState.total} títulos ya estaban verificados en ${COUNTRY_NAMES[country] || country}. Se volverán a revisar cuando venza la caché.`;
-      renderPlatformGrid();
-      return;
-    }
-    let cursor = 0;
-    const worker = async () => {
-      while (cursor < queue.length) {
-        const item = queue[cursor++];
-        try {
-          const result = await getJustWatchAvailability(item,country);
-          if (token !== platformState.token) return;
-          if (result && result.matched) {
-            platformCache[platformStorageKey(item,country)] = {at:Date.now(),keys:platformKeysFromOffers(result.offers || [])};
-          } else if (result && result.matched === false) {
-            platformCache[platformStorageKey(item,country)] = {at:Date.now(),keys:[]};
-          }
-        } catch (error) {
-          platformState.errors++;
-          console.warn('[Cineclub] Consulta de plataforma no completada:',item.title,error);
-        }
-        platformState.scanned++;
-        if (platformState.scanned % 5 === 0 || cursor >= queue.length) {
-          savePlatformCache();
-          progress();
-          renderPlatformGrid();
-        }
+
+  async function scanPlatformCatalog(key,country,force=false,page=1) {
+    const platform=PLATFORMS.find(x=>x.id===key);
+    if(!platform) return;
+    const token=++platformState.token;
+    platformState.key=key; platformState.country=country; platformPage=Math.max(1,page);
+    $('platformStatus').textContent=`Leyendo disponibilidad compartida de ${platform.name}…`;
+    $('platformCatalogGrid').innerHTML='<div class="empty"><span class="availability-loading"></span> Cargando títulos verificados…</div>';
+    try {
+      const base=`./data/platforms/${encodeURIComponent(country)}/${encodeURIComponent(key)}`;
+      const indexResponse=await fetch(`${base}/index.json?t=${Date.now()}`,{cache:'no-store'});
+      if(token!==platformState.token) return;
+      if(indexResponse.status===404) {
+        platformCatalogItems=[]; platformState.total=0; platformPageCount=1; platformPage=1;
+        renderPlatformGrid();
+        $('platformStatus').textContent='El índice compartido todavía no se generó. La primera ejecución de GitHub Actions lo va a crear automáticamente.';
+        return;
       }
-    };
-    await Promise.all(Array.from({length:Math.min(4,queue.length)},()=>worker()));
-    if (token !== platformState.token || currentView !== 'platform') return;
-    savePlatformCache();
-    renderPlatformGrid();
-    $('platformStatus').textContent = platformState.errors
-      ? `Consulta terminada con ${platformState.errors} errores de conexión. Se muestran coincidencias verificadas; los títulos pendientes se reintentarán al volver a consultar.`
-      : `Consulta terminada: ${$('platformResultCount').textContent} en ${platform.name} · ${COUNTRY_NAMES[country] || country}. Se incluyen suscripción y opciones gratuitas; se excluyen alquiler y compra.`;
+      if(!indexResponse.ok) throw new Error(`Índice HTTP ${indexResponse.status}`);
+      const index=await indexResponse.json();
+      platformState.total=Number(index.total||0);
+      platformPageCount=Math.max(1,Number(index.pages||1));
+      platformPage=Math.min(platformPage,platformPageCount);
+      const pageResponse=await fetch(`${base}/page-${platformPage}.json?t=${Date.now()}`,{cache:'no-store'});
+      if(token!==platformState.token) return;
+      if(!pageResponse.ok) throw new Error(`Página HTTP ${pageResponse.status}`);
+      const pageData=await pageResponse.json();
+      const records=Array.isArray(pageData.items)?pageData.items:[];
+      platformCatalogItems=records.map(record=>{
+        const found=ALL.find(item=>item.id===record.itemId)||
+          (record.imdbId?ALL.find(item=>item.imdbId===record.imdbId):null)||
+          ALL.find(item=>norm(item.title)===norm(record.title)&&Number(firstYear(item))===Number(record.firstYear));
+        return found||{
+          id:record.itemId,imdbId:record.imdbId||null,title:record.title,
+          originalTitle:record.originalTitle||record.title,localizedTitle:record.localizedTitle||'',
+          year:String(record.year||record.firstYear||''),firstYear:Number(record.firstYear||0),
+          genre:record.genre||'Sin clasificar',format:record.type==='movie'?'Película':'Serie',
+          rating:Number(record.rating||0),type:record.type||'movie',poster:record.poster||'',
+          opportunity:false,special:false
+        };
+      }).filter(Boolean);
+      if(token!==platformState.token) return;
+      renderPlatformGrid();
+      $('platformStatus').textContent=`${platformState.total} títulos con disponibilidad confirmada en ${platform.name} · ${COUNTRY_NAMES[country]||country}. Página ${platformPage} de ${platformPageCount}. Datos compartidos; no se consulta JustWatch desde este dispositivo.`;
+    } catch(error) {
+      if(token!==platformState.token) return;
+      console.warn('[Cineclub] No se pudo cargar la página de plataforma:',error);
+      $('platformStatus').textContent='No se pudo leer la disponibilidad compartida. Se conserva la última información disponible.';
+      platformCatalogItems=[]; platformState.total=0; platformPageCount=1;
+      renderPlatformGrid();
+    }
   }
   function openPlatformView(key, push = true) {
     const platform = PLATFORMS.find(x => x.id === key);
     if (!platform) return;
     platformState.key = key; platformState.country = $('platformCountry')?.value || 'AR';
-    platformState.type = 'all'; platformState.query = '';
+    platformState.type = 'all'; platformState.query = ''; platformPage = 1; platformCatalogItems = [];
     $('platformTitle').textContent = platform.name;
     $('platformSubtitle').textContent = `Títulos con disponibilidad verificada en ${COUNTRY_NAMES[platformState.country] || platformState.country}.`;
     $('platformCountry').value = platformState.country;
@@ -3094,22 +3161,30 @@ body{background:#05070b!important}
     else showHome(false);
   }
 
+  document.addEventListener('click',e=>{
+    const cp=e.target.closest('[data-catalog-page]');
+    if(cp){catalogPage=Number(cp.dataset.catalogPage||1);renderGrid();return;}
+    const pp=e.target.closest('[data-platform-page]');
+    if(pp&&platformState.key) scanPlatformCatalog(platformState.key,platformState.country,false,Number(pp.dataset.platformPage||1));
+  });
+
   function resetFilters() {
     $('searchInput').value = '';
     $('genreFilter').value = 'all';
     $('decadeFilter').value = 'all';
     $('sortFilter').value = 'rating';
-    state.type = 'all'; state.genre = 'all'; state.decade = 'all'; state.sort = 'rating';
+    state.type='all'; state.genre='all'; state.decade='all'; state.sort='rating'; catalogPage=1;
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b.dataset.type==='all'));
     renderGrid();
   }
 
-  $('searchInput').addEventListener('input', renderGrid);
-  $('genreFilter').addEventListener('change', e => { state.genre = e.target.value; renderGrid(); });
-  $('decadeFilter').addEventListener('change', e => { state.decade = e.target.value; renderGrid(); });
-  $('sortFilter').addEventListener('change', e => { state.sort = e.target.value; renderGrid(); });
+  $('searchInput').addEventListener('input', () => { catalogPage=1; renderGrid(); });
+  $('genreFilter').addEventListener('change', e => { state.genre=e.target.value; catalogPage=1; renderGrid(); });
+  $('decadeFilter').addEventListener('change', e => { state.decade=e.target.value; catalogPage=1; renderGrid(); });
+  $('sortFilter').addEventListener('change', e => { state.sort=e.target.value; catalogPage=1; renderGrid(); });
   document.querySelectorAll('[data-type]').forEach(button => button.addEventListener('click', () => {
-    state.type = button.dataset.type;
+    state.type=button.dataset.type;
+    catalogPage=1;
     document.querySelectorAll('[data-type]').forEach(b=>b.classList.toggle('active',b===button));
     renderGrid();
   }));
@@ -3145,7 +3220,8 @@ body{background:#05070b!important}
     platformState.country = e.target.value;
     const p = PLATFORMS.find(x => x.id === platformState.key);
     if (p) $('platformSubtitle').textContent = `Títulos con disponibilidad verificada en ${COUNTRY_NAMES[platformState.country] || platformState.country}.`;
-    if (p) scanPlatformCatalog(p.id,platformState.country);
+    platformPage=1;
+    if (p) scanPlatformCatalog(p.id,platformState.country,false,1);
   });
   window.addEventListener('popstate', () => {
     if (history.state?.cineclubDetail) {

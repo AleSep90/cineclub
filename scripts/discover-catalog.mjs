@@ -208,7 +208,7 @@ async function verifyOpportunities(candidates) {
   });
 
   await fs.mkdir(OUTPUT, { recursive: true });
-  await fs.writeFile(OPPORTUNITY_CHECKS_PATH, JSON.stringify(checks) + '\\n');
+  await fs.writeFile(OPPORTUNITY_CHECKS_PATH, JSON.stringify(checks) + '\n');
   console.log('[Dales una oportunidad] Consultas correctas esta vez: ' + checked +
     '; consultas fallidas: ' + failed +
     '; títulos con evidencia positiva acumulada: ' + verified.length +

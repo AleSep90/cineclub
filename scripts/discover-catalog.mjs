@@ -8,6 +8,7 @@ const PAGE_SIZE = 50;
 const SOURCE_PAGE_SIZE = 50;
 const MAX_SOURCE_PAGES_PER_YEAR = 30;
 const CONCURRENCY = 4;
+const JUSTWATCH_ENDPOINT = 'https://apis.justwatch.com/graphql';
 const CURRENT_YEAR = new Date().getUTCFullYear();
 const TYPES = ['movie', 'series'];
 const THRESHOLDS = { movie: 6.0, series: 6.7 };
@@ -36,6 +37,137 @@ function decadeOf(item) {
   return year ? (Math.floor(year / 10) * 10) + 's' : 'Sin década';
 }
 function validImdbId(id) { return /^tt\d+$/.test(String(id || '')); }
+
+const JUSTWATCH_QUERY = `
+query VerifyReception($searchTitlesFilter: TitleFilter!, $country: Country!, $language: Language!, $first: Int!, $filter: OfferFilter!) {
+  popularTitles(country: $country, filter: $searchTitlesFilter, first: $first, sortBy: POPULAR, sortRandomSeed: 0, offset: 0) {
+    edges {
+      node {
+        id objectType
+        content(country: $country, language: $language) {
+          title originalReleaseYear
+          ... on MovieOrShowContent {
+            externalIds { imdbId }
+            scoring { imdbScore imdbVotes tmdbPopularity tmdbScore tomatoMeter certifiedFresh jwRating }
+          }
+        }
+      }
+    }
+  }
+}`;
+
+function receptionEvidence(scoring = {}) {
+  const evidence = [];
+  const tomato = Number(scoring.tomatoMeter);
+  const tmdb = Number(scoring.tmdbScore);
+  const popularity = Number(scoring.tmdbPopularity);
+  const jw = Number(scoring.jwRating);
+  const certified = scoring.certifiedFresh === true ||
+    /certified.?fresh/i.test(String(scoring.certifiedFresh || ''));
+  if (certified) evidence.push('Rotten Tomatoes: Certified Fresh');
+  if (Number.isFinite(tomato) && tomato >= 65) evidence.push('Crítica Rotten Tomatoes: ' + Math.round(tomato) + '%');
+  if (Number.isFinite(tmdb) && tmdb >= 6.8 && Number.isFinite(popularity) && popularity >= 1) {
+    evidence.push('Valoración del público TMDB: ' + tmdb.toFixed(1) + '/10');
+  }
+  if (Number.isFinite(jw) && jw >= 7.0) evidence.push('Valoración de usuarios JustWatch: ' + jw.toFixed(1) + '/10');
+  return [...new Set(evidence)];
+}
+
+function justWatchMatches(item, node) {
+  const content = node?.content || {};
+  const expectedType = item.type === 'movie' ? 'MOVIE' : 'SHOW';
+  if (String(node?.objectType || '').toUpperCase() !== expectedType) return false;
+  const expectedImdb = item.imdbId;
+  const actualImdb = content.externalIds?.imdbId || '';
+  if (expectedImdb && actualImdb === expectedImdb) return true;
+  const actualYear = Number(content.originalReleaseYear || 0);
+  if (yearOf(item) && actualYear && yearOf(item) !== actualYear) return false;
+  return norm(content.title) === norm(item.originalTitle || item.title);
+}
+
+async function verifyOpportunity(item) {
+  const expectedType = item.type === 'movie' ? 'MOVIE' : 'SHOW';
+  const title = item.originalTitle || item.title;
+  const year = yearOf(item);
+  const variables = {
+    searchTitlesFilter: {
+      searchQuery: title,
+      packages: null,
+      includeTitlesWithoutUrl: true,
+      objectTypes: [expectedType],
+      releaseYear: year ? { min: year, max: year } : {}
+    },
+    country: 'AR',
+    language: 'es',
+    first: 20,
+    filter: { bestOnly: false }
+  };
+  let lastError;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const response = await fetch(JUSTWATCH_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'content-type': 'application/json',
+          origin: 'https://www.justwatch.com',
+          referer: 'https://www.justwatch.com/',
+          'user-agent': 'Mozilla/5.0 CineclubCatalogBot/1.0'
+        },
+        body: JSON.stringify({ operationName: 'VerifyReception', query: JUSTWATCH_QUERY, variables }),
+        signal: AbortSignal.timeout(15000)
+      });
+      if (response.status === 429 || response.status >= 500) throw new Error('JustWatch HTTP ' + response.status);
+      if (!response.ok) throw new Error('JustWatch HTTP ' + response.status);
+      const payload = await response.json();
+      if (payload.errors?.length) throw new Error(payload.errors.map(error => error.message).join('; '));
+      const nodes = (payload.data?.popularTitles?.edges || []).map(edge => edge.node).filter(Boolean);
+      const selected = nodes.find(node => justWatchMatches(item, node));
+      if (!selected) return [];
+      return receptionEvidence(selected.content?.scoring || {});
+    } catch (error) {
+      lastError = error;
+      if (attempt < 2) await delay(900 * (attempt + 1));
+    }
+  }
+  throw lastError || new Error('No se pudo verificar recepción positiva.');
+}
+
+async function verifyOpportunities(candidates) {
+  const result = [];
+  let cursor = 0;
+  let checked = 0;
+  let failed = 0;
+  const workers = Array.from({ length: 4 }, async () => {
+    while (cursor < candidates.length) {
+      const item = candidates[cursor++];
+      try {
+        const evidence = await verifyOpportunity(item);
+        checked++;
+        if (evidence.length) {
+          result.push({
+            ...item,
+            opportunity: true,
+            opportunityCandidate: false,
+            positiveReceptionEvidence: evidence,
+            note: 'IMDb ' + Number(item.rating).toFixed(1) +
+              '/10. Recepción positiva verificada: ' + evidence.join('; ') + '.'
+          });
+        }
+      } catch (error) {
+        failed++;
+        console.warn('[JustWatch] No se pudo verificar ' + item.title + ': ' + error.message);
+      }
+      await delay(220);
+      if ((checked + failed) % 25 === 0) {
+        console.log('[Dales una oportunidad] Verificados: ' + checked + ', fallidos: ' + failed + ', pendientes: ' + (candidates.length - checked - failed));
+      }
+    }
+  });
+  await Promise.all(workers);
+  console.log('[Dales una oportunidad] ' + checked + ' candidatos consultados; ' +
+    result.length + ' con señales positivas; ' + failed + ' consultas fallidas.');
+  return result;
+}
 
 async function fetchPage(type, year, skip) {
   const suffix = skip > 0 ? '/skip=' + skip : '';
@@ -210,6 +342,7 @@ async function main() {
     for (let year = 1990; year <= CURRENT_YEAR; year++) jobs.push({ type, year });
   }
   const scanned = [];
+  const lowCandidates = new Map();
   let cursor = 0;
   let failed = 0;
   const workers = Array.from({ length: CONCURRENCY }, async () => {
@@ -219,7 +352,9 @@ async function main() {
         const metas = await scanYear(job.type, job.year);
         for (const meta of metas) {
           const item = normalizeMeta(meta, job.type);
-          if (item && !item.opportunityCandidate) scanned.push(item);
+          if (!item) continue;
+          if (item.opportunityCandidate) lowCandidates.set(item.imdbId, item);
+          else scanned.push(item);
         }
         console.log('[Cinemeta] ' + job.type + ' ' + job.year + ': ' + metas.length + ' registros');
       } catch (error) {
@@ -232,7 +367,9 @@ async function main() {
   if (failed) throw new Error('Fallaron ' + failed + ' consultas anuales. No se publica una base incompleta.');
 
   const seed = await readSeedCatalog();
-  const all = mergeCatalog(scanned, seed);
+  console.log('Candidatos de “Dales una oportunidad” pendientes de verificación: ' + lowCandidates.size);
+  const verifiedOpportunities = await verifyOpportunities([...lowCandidates.values()]);
+  const all = mergeCatalog([...scanned, ...verifiedOpportunities], seed);
   if (all.length < seed.length || all.length < 300) {
     throw new Error('El catálogo resultante (' + all.length + ') parece incompleto frente a la base inicial (' + seed.length + ').');
   }

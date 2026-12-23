@@ -467,43 +467,12 @@ async function writeJson(relativePath, value) {
 }
 
 async function main() {
-  console.log('Descubrimiento histórico completo: 1990–' + CURRENT_YEAR);
-  const imdbPromise = loadImdbCatalog();
-  const jobs = [];
-  for (const type of TYPES) {
-    for (let year = 1990; year <= CURRENT_YEAR; year++) jobs.push({ type, year });
-  }
-  const scanned = [];
-  const lowCandidates = new Map();
-  let cursor = 0;
-  let failed = 0;
-  const workers = Array.from({ length: CONCURRENCY }, async () => {
-    while (cursor < jobs.length) {
-      const job = jobs[cursor++];
-      try {
-        const metas = await scanYear(job.type, job.year);
-        for (const meta of metas) {
-          const item = normalizeMeta(meta, job.type);
-          if (!item) continue;
-          if (item.opportunityCandidate) lowCandidates.set(item.imdbId, item);
-          else scanned.push(item);
-        }
-        console.log('[Cinemeta] ' + job.type + ' ' + job.year + ': ' + metas.length + ' registros');
-      } catch (error) {
-        failed++;
-        console.error('[Cinemeta] ERROR ' + job.type + ' ' + job.year + ': ' + error.message);
-      }
-    }
-  });
-  await Promise.all(workers);
-  if (failed) throw new Error('Fallaron ' + failed + ' consultas anuales. No se publica una base incompleta.');
-
-  const imdbCatalog = await imdbPromise;
-  for (const item of imdbCatalog.low) lowCandidates.set(item.imdbId, item);
-  console.log('Candidatos de “Dales una oportunidad” pendientes de verificación: ' + lowCandidates.size);
-  const verifiedOpportunities = await verifyOpportunities([...lowCandidates.values()]);
+  console.log('Construcción del catálogo completo a partir de IMDb: 1990–' + CURRENT_YEAR);
+  const imdbCatalog = await loadImdbCatalog();
+  console.log('[IMDb] Candidatos de “Dales una oportunidad”: ' + imdbCatalog.low.length);
+  const verifiedOpportunities = await verifyOpportunities(imdbCatalog.low);
   const seed = await readSeedCatalog();
-  const all = mergeCatalog([...scanned, ...imdbCatalog.main, ...verifiedOpportunities], seed);
+  const all = mergeCatalog([...imdbCatalog.main, ...verifiedOpportunities], seed);
   if (all.length < seed.length || all.length < 300) {
     throw new Error('El catálogo resultante (' + all.length + ') parece incompleto frente a la base inicial (' + seed.length + ').');
   }
@@ -518,7 +487,7 @@ async function main() {
   const manifest = {
     schemaVersion: 1,
     updatedAt: new Date().toISOString(),
-    source: 'Cinemeta · puntuaciones IMDb',
+    source: 'IMDb official datasets · puntuaciones y votos; enriquecimiento multimedia complementario de Cinemeta',
     pageSize: PAGE_SIZE,
     minimumYear: 1990,
     maximumYear: CURRENT_YEAR,
@@ -567,7 +536,7 @@ async function main() {
 
   await writeJson('index.json', manifest);
   const opportunities = manifest.counts.opportunities;
-  console.log('Catálogo central creado: ' + all.length + ' títulos (' +
+  console.log('Catálogo central creado desde los datasets oficiales de IMDb: ' + all.length + ' títulos (' +
     manifest.counts.movies + ' películas, ' + manifest.counts.series + ' series, ' + opportunities + ' oportunidades).');
   console.log('Vistas paginadas: ' + Object.keys(manifest.views).length + '.');
 }

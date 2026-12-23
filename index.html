@@ -1181,7 +1181,7 @@ body{background:#05070b!important}
         items = items.slice((catalogPage-1)*CINECLUB_PAGE_SIZE,catalogPage*CINECLUB_PAGE_SIZE);
       } else {
         const key = [state.type,state.decade,state.genre,state.sort].join('|');
-        const view = catalogManifest.views[key] || catalogManifest.views[[state.type,'all','all',state.sort].join('|')];
+        const view = catalogManifest.views[key];
         if (!view) {
           total = 0; items = [];
         } else {

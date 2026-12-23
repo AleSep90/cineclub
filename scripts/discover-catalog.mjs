@@ -276,11 +276,10 @@ async function main() {
         if (!base.length && !(type === 'all' && decade === 'all' && genre === 'all')) continue;
         for (const sort of sorts) {
           const ordered = sortItems(base, sort);
-          const files = [];
+          const directory = 'views/' + slug(type) + '/' + slug(decade) + '/' + slug(genre) + '/' + sort;
           const totalPages = Math.max(1, Math.ceil(ordered.length / PAGE_SIZE));
           for (let page = 1; page <= totalPages; page++) {
-            const relative = 'views/' + slug(type) + '/' + slug(decade) + '/' + slug(genre) + '/' + sort + '/page-' + page + '.json';
-            files.push('data/catalog/' + relative);
+            const relative = directory + '/page-' + page + '.json';
             await writeJson(relative, {
               page,
               pageSize: PAGE_SIZE,
@@ -289,7 +288,7 @@ async function main() {
             });
           }
           const key = [type, decade, genre, sort].join('|');
-          manifest.views[key] = { total: ordered.length, pages: totalPages, files };
+          manifest.views[key] = { total: ordered.length, pages: totalPages, directory: 'data/catalog/' + directory };
         }
       }
     }

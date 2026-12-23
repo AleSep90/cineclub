@@ -261,26 +261,36 @@ async function main() {
   for (const platform of PLATFORMS) {
     const dir = path.join(OUTPUT_PLATFORMS, platform.id);
     await fs.mkdir(dir, { recursive: true });
-    const titles = providerItems.get(platform.id)
+    const allTitles = providerItems.get(platform.id)
       .sort((a, b) => (b.rating || 0) - (a.rating || 0) || a.title.localeCompare(b.title, 'es'));
-    const pages = Math.max(1, Math.ceil(titles.length / PAGE_SIZE));
-    await fs.writeFile(path.join(dir, 'index.json'), JSON.stringify({
-      provider: platform.id,
-      country: COUNTRY,
-      total: titles.length,
-      pageSize: PAGE_SIZE,
-      pages,
-      updatedAt: new Date().toISOString(),
-      source: 'JustWatch'
-    }, null, 2) + '\n');
-    for (let page = 1; page <= pages; page++) {
-      const start = (page - 1) * PAGE_SIZE;
-      await fs.writeFile(path.join(dir, 'page-' + page + '.json'), JSON.stringify({
-        page,
-        pageSize: PAGE_SIZE,
+    const variants = [
+      { suffix: '', titles: allTitles },
+      { suffix: '-movie', titles: allTitles.filter(item => item.type === 'movie') },
+      { suffix: '-series', titles: allTitles.filter(item => item.type === 'series') }
+    ];
+    for (const variant of variants) {
+      const titles = variant.titles;
+      const pages = Math.max(1, Math.ceil(titles.length / PAGE_SIZE));
+      await fs.writeFile(path.join(dir, 'index' + variant.suffix + '.json'), JSON.stringify({
+        provider: platform.id,
+        country: COUNTRY,
+        type: variant.suffix.replace('-', '') || 'all',
         total: titles.length,
-        items: titles.slice(start, start + PAGE_SIZE)
+        pageSize: PAGE_SIZE,
+        pages,
+        updatedAt: new Date().toISOString(),
+        source: 'JustWatch'
       }, null, 2) + '\n');
+      for (let page = 1; page <= pages; page++) {
+        const start = (page - 1) * PAGE_SIZE;
+        const pageName = 'page' + variant.suffix + '-' + page + '.json';
+        await fs.writeFile(path.join(dir, pageName), JSON.stringify({
+          page,
+          pageSize: PAGE_SIZE,
+          total: titles.length,
+          items: titles.slice(start, start + PAGE_SIZE)
+        }, null, 2) + '\n');
+      }
     }
   }
 

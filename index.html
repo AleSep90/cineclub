@@ -3077,7 +3077,6 @@ body{background:#05070b!important}
     if(!platform) return;
     const query=norm(platformState.query);
     let items=platformCatalogItems.filter(item=>{
-      if(platformState.type!=='all'&&item.type!==platformState.type) return false;
       if(query&&!norm(`${item.title} ${displayTitle(item)} ${item.genre} ${item.year}`).includes(query)) return false;
       return true;
     }).sort((a,b)=>(b.rating||0)-(a.rating||0)||a.title.localeCompare(b.title,'es'));
@@ -3098,7 +3097,8 @@ body{background:#05070b!important}
     $('platformCatalogGrid').innerHTML='<div class="empty"><span class="availability-loading"></span> Cargando títulos verificados…</div>';
     try {
       const base=`./data/platforms/${encodeURIComponent(country)}/${encodeURIComponent(key)}`;
-      const indexResponse=await fetch(`${base}/index.json?t=${Date.now()}`,{cache:'no-store'});
+      const typeSuffix=platformState.type==='movie'?'-movie':platformState.type==='series'?'-series':'';
+      const indexResponse=await fetch(`${base}/index${typeSuffix}.json?t=${Date.now()}`,{cache:'no-store'});
       if(token!==platformState.token) return;
       if(indexResponse.status===404) {
         platformCatalogItems=[]; platformState.total=0; platformPageCount=1; platformPage=1;
@@ -3111,7 +3111,7 @@ body{background:#05070b!important}
       platformState.total=Number(index.total||0);
       platformPageCount=Math.max(1,Number(index.pages||1));
       platformPage=Math.min(platformPage,platformPageCount);
-      const pageResponse=await fetch(`${base}/page-${platformPage}.json?t=${Date.now()}`,{cache:'no-store'});
+      const pageResponse=await fetch(`${base}/page${typeSuffix}-${platformPage}.json?t=${Date.now()}`,{cache:'no-store'});
       if(token!==platformState.token) return;
       if(!pageResponse.ok) throw new Error(`Página HTTP ${pageResponse.status}`);
       const pageData=await pageResponse.json();
@@ -3212,8 +3212,9 @@ body{background:#05070b!important}
   document.querySelectorAll('[data-open-catalog]').forEach(button => button.addEventListener('click', () => openCatalogView(button.dataset.openCatalog,true)));
   document.querySelectorAll('[data-platform-type]').forEach(button => button.addEventListener('click', () => {
     platformState.type = button.dataset.platformType;
+    platformPage = 1;
     document.querySelectorAll('[data-platform-type]').forEach(b => b.classList.toggle('active',b === button));
-    renderPlatformGrid();
+    if (platformState.key) scanPlatformCatalog(platformState.key,platformState.country,false,1);
   }));
   $('platformSearch').addEventListener('input', e => { platformState.query = e.target.value; renderPlatformGrid(); });
   $('platformCountry').addEventListener('change', e => {

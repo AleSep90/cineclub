@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-08ae8d98-d0af-454d-a965-0788cc1a0e64",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Jojo Rabbit",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/jojo-rabbit",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:08.565Z",
+  "itemId": "movie-56",
+  "imdbId": null,
+  "title": "Jojo Rabbit",
+  "year": "2019",
+  "type": "movie"
+}

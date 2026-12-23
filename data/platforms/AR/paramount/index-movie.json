@@ -1,0 +1,10 @@
+{
+  "provider": "paramount",
+  "country": "AR",
+  "type": "movie",
+  "total": 2,
+  "pageSize": 50,
+  "pages": 1,
+  "updatedAt": "2026-12-23T07:14:18.949Z",
+  "source": "JustWatch"
+}

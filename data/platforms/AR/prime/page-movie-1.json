@@ -1,0 +1,85 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "total": 6,
+  "items": [
+    {
+      "itemId": "movie-69",
+      "imdbId": null,
+      "title": "Heat",
+      "originalTitle": "Heat",
+      "localizedTitle": "",
+      "year": "1995",
+      "firstYear": 1995,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.3,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-33",
+      "imdbId": null,
+      "title": "1917",
+      "originalTitle": "1917",
+      "localizedTitle": "",
+      "year": "2019",
+      "firstYear": 2019,
+      "genre": "Bélica e histórica",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-36",
+      "imdbId": null,
+      "title": "Hotel Rwanda",
+      "originalTitle": "Hotel Rwanda",
+      "localizedTitle": "",
+      "year": "2004",
+      "firstYear": 2004,
+      "genre": "Bélica e histórica",
+      "type": "movie",
+      "rating": 8.1,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-1",
+      "imdbId": null,
+      "title": "Casino Royale",
+      "originalTitle": "Casino Royale",
+      "localizedTitle": "",
+      "year": "2006",
+      "firstYear": 2006,
+      "genre": "Acción y aventura",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-100",
+      "imdbId": null,
+      "title": "Moonlight",
+      "originalTitle": "Moonlight",
+      "localizedTitle": "",
+      "year": "2016",
+      "firstYear": 2016,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.4,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-101",
+      "imdbId": null,
+      "title": "Nuremberg",
+      "originalTitle": "Nuremberg",
+      "localizedTitle": "",
+      "year": "2025",
+      "firstYear": 2025,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.3,
+      "poster": ""
+    }
+  ]
+}

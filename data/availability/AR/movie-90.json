@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-5bc87ba3-cda0-4f46-b81c-4c3ea170e9d1",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Free Solo",
+  "matchedYear": 2018,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/free-solo",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:10.937Z",
+  "itemId": "movie-90",
+  "imdbId": null,
+  "title": "Free Solo",
+  "year": "2018",
+  "type": "movie"
+}

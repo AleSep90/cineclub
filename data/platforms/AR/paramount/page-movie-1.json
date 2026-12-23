@@ -1,0 +1,33 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "total": 2,
+  "items": [
+    {
+      "itemId": "movie-97",
+      "imdbId": null,
+      "title": "Forrest Gump",
+      "originalTitle": "Forrest Gump",
+      "localizedTitle": "",
+      "year": "1994",
+      "firstYear": 1994,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-15",
+      "imdbId": null,
+      "title": "Top Gun: Maverick",
+      "originalTitle": "Top Gun: Maverick",
+      "localizedTitle": "",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Acción y aventura",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/367c046e-ef22-4b02-9f30-ee1ee72b84d8?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.49b150b1-030d-4ed8-a80b-a0a76bd988e7",
+      "price": "3.400,00 ARS",
+      "priceValue": 3400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/zodiaco/umc.cmc.72ndda4xnbbkiggs8mk8ndpfk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A527042918",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/zodiaco/umc.cmc.72ndda4xnbbkiggs8mk8ndpfk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A527042918",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.49b150b1-030d-4ed8-a80b-a0a76bd988e7",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Zodiac",
+  "matchedYear": 2007,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/zodiac",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:10.865Z",
+  "itemId": "movie-88",
+  "imdbId": null,
+  "title": "Zodiac",
+  "year": "2007",
+  "type": "movie"
+}

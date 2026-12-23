@@ -1,0 +1,46 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "total": 3,
+  "items": [
+    {
+      "itemId": "movie-79",
+      "imdbId": null,
+      "title": "Relatos salvajes",
+      "originalTitle": "Relatos salvajes",
+      "localizedTitle": "",
+      "year": "2014",
+      "firstYear": 2014,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.1,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-39",
+      "imdbId": null,
+      "title": "Blade Runner 2049",
+      "originalTitle": "Blade Runner 2049",
+      "localizedTitle": "",
+      "year": "2017",
+      "firstYear": 2017,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-88",
+      "imdbId": null,
+      "title": "Zodiac",
+      "originalTitle": "Zodiac",
+      "localizedTitle": "",
+      "year": "2007",
+      "firstYear": 2007,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 7.7,
+      "poster": ""
+    }
+  ]
+}

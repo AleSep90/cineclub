@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70124687",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El secreto de sus ojos",
+  "matchedYear": 2009,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-secreto-de-sus-ojos",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:09.372Z",
+  "itemId": "movie-66",
+  "imdbId": null,
+  "title": "El secreto de sus ojos",
+  "year": "2009",
+  "type": "movie"
+}

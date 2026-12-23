@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e91089fa-9f69-427a-876a-c85bb9c121a5",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/nuremberg-el-juicio-del-siglo/umc.cmc.3sg4y0382byupy76bfy7307k4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1883932207",
+      "price": "4.857,19 ARS",
+      "priceValue": 4857.18,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e91089fa-9f69-427a-876a-c85bb9c121a5",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e91089fa-9f69-427a-876a-c85bb9c121a5",
+      "price": "14.900,00 ARS",
+      "priceValue": 14900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/nuremberg-el-juicio-del-siglo/umc.cmc.3sg4y0382byupy76bfy7307k4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1883932207",
+      "price": "16.228,53 ARS",
+      "priceValue": 16228.53,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Núremberg",
+  "matchedYear": 2025,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/nuremberg",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:11.486Z",
+  "itemId": "movie-101",
+  "imdbId": null,
+  "title": "Nuremberg",
+  "year": "2025",
+  "type": "movie"
+}

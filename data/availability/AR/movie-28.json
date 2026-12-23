@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-f6174ebf-cb92-453c-a52b-62bb3576e402",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Toy Story",
+  "matchedYear": 1995,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/toy-story",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:06.892Z",
+  "itemId": "movie-28",
+  "imdbId": null,
+  "title": "Toy Story",
+  "year": "1995",
+  "type": "movie"
+}

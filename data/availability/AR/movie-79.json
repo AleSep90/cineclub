@@ -1,0 +1,69 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/25543720",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/21ab2bed-d76e-4d34-bdab-2caec23ce1b6?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eb37d43-c4d5-ed04-5956-207cdcdef597",
+      "price": "3.400,00 ARS",
+      "priceValue": 3400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/relatos-salvajes/umc.cmc.30rue1a0u206yvmeypkki00l2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A957039820",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/relatos-salvajes/umc.cmc.30rue1a0u206yvmeypkki00l2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A957039820",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1eb37d43-c4d5-ed04-5956-207cdcdef597",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Relatos salvajes",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/relatos-salvajes",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:10.189Z",
+  "itemId": "movie-79",
+  "imdbId": null,
+  "title": "Relatos salvajes",
+  "year": "2014",
+  "type": "movie"
+}

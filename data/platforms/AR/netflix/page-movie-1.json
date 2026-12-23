@@ -1,0 +1,33 @@
+{
+  "page": 1,
+  "pageSize": 50,
+  "total": 2,
+  "items": [
+    {
+      "itemId": "movie-66",
+      "imdbId": null,
+      "title": "El secreto de sus ojos",
+      "originalTitle": "El secreto de sus ojos",
+      "localizedTitle": "",
+      "year": "2009",
+      "firstYear": 2009,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-81",
+      "imdbId": null,
+      "title": "Shutter Island",
+      "originalTitle": "Shutter Island",
+      "localizedTitle": "",
+      "year": "2010",
+      "firstYear": 2010,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    }
+  ]
+}

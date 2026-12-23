@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-ce1ccdca-f468-4960-b67c-026b01ba42ab",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Coco",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/coco",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:06.326Z",
+  "itemId": "movie-16",
+  "imdbId": null,
+  "title": "Coco",
+  "year": "2017",
+  "type": "movie"
+}

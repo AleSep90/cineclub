@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-ab7c4e29-04f1-46dd-931a-d43be1ce0f8c",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Ratatouille",
+  "matchedYear": 2007,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/ratatouille",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:06.583Z",
+  "itemId": "movie-22",
+  "imdbId": null,
+  "title": "Ratatouille",
+  "year": "2007",
+  "type": "movie"
+}

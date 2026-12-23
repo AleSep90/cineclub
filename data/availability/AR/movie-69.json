@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.faadea57-f7ab-26aa-6cda-8d880566e5b3",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/21970911",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Heat",
+  "matchedYear": 1995,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/heat",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:09.618Z",
+  "itemId": "movie-69",
+  "imdbId": null,
+  "title": "Heat",
+  "year": "1995",
+  "type": "movie"
+}

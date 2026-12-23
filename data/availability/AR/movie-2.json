@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a59c42-c3bd-4876-b29a-f84281306e8b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Lionsgate+ Amazon Channel",
+      "packageName": "Lionsgate+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a59c42-c3bd-4876-b29a-f84281306e8b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/dredd/umc.cmc.4r0ftza91bw0fdtxrucp7bmgp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A640180235",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/dredd/umc.cmc.4r0ftza91bw0fdtxrucp7bmgp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A640180235",
+      "price": "16.258,95 ARS",
+      "priceValue": 16258.95,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Dredd",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/dredd",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:05.383Z",
+  "itemId": "movie-2",
+  "imdbId": null,
+  "title": "Dredd",
+  "year": "2012",
+  "type": "movie"
+}

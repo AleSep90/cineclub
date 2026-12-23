@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-38a11b61-19fa-4073-a7e2-7fe42f6e3202",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/23844675",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Nueve reinas",
+  "matchedYear": 2000,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/nueve-reinas",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:09.930Z",
+  "itemId": "movie-74",
+  "imdbId": null,
+  "title": "Nueve reinas",
+  "year": "2000",
+  "type": "movie"
+}

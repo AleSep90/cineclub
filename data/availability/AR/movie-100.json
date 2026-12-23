@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b89ff6-0643-1db7-5558-f23b53f5a7a4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/12148999",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Diamond Films Plus Amazon Channel",
+      "packageName": "Diamond Films Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b89ff6-0643-1db7-5558-f23b53f5a7a4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/luz-de-luna/umc.cmc.p9d5zx37x34vvepbrgtjtfm4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1203097341",
+      "price": "3.232,71 ARS",
+      "priceValue": 3232.71,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b89ff6-0643-1db7-5558-f23b53f5a7a4",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/luz-de-luna/umc.cmc.p9d5zx37x34vvepbrgtjtfm4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1203097341",
+      "price": "8.106,14 ARS",
+      "priceValue": 8106.14,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f6b89ff6-0643-1db7-5558-f23b53f5a7a4",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Moonlight",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/moonlight",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:11.470Z",
+  "itemId": "movie-100",
+  "imdbId": null,
+  "title": "Moonlight",
+  "year": "2016",
+  "type": "movie"
+}

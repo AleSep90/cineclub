@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a696de9f-b62b-41e2-9d51-159561081e41",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a696de9f-b62b-41e2-9d51-159561081e41",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Amelie",
+  "matchedYear": 2001,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/amelie",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:13:08.400Z",
+  "itemId": "movie-54",
+  "imdbId": null,
+  "title": "Amélie",
+  "year": "2001",
+  "type": "movie"
+}

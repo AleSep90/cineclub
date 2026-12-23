@@ -1110,35 +1110,29 @@ body{background:#05070b!important}
   }
 
   async function fetchCentralSearch(query, token) {
-    const queryKey = state.type + '|' + state.genre + '|' + state.decade + '|' + state.sort + '|' + norm(query);
+    const normalized = norm(query);
+    const tokens = [...new Set(normalized.split(' ').filter(term => term.length >= 2))];
+    const queryKey = state.type + '|' + state.genre + '|' + state.decade + '|' + state.sort + '|' + normalized;
     if (catalogSearchCache.has(queryKey)) return catalogSearchCache.get(queryKey);
-    const types = state.type === 'movie' ? ['movie'] : state.type === 'series' ? ['series'] : ['movie','series'];
-    const opportunityMap = new Map((catalogManifest?.opportunityTitles || []).map(item => [item.imdbId, item]));
-    const found = new Map();
-    for (const type of types) {
-      for (let page = 0; page < 20; page++) {
-        if (token !== catalogRenderToken) return { items: [], total: 0 };
-        const skip = page * 50;
-        const suffix = skip ? '/skip=' + skip : '';
-        const url = `${CINEMETA}/catalog/${type}/top/search=${encodeURIComponent(query)}${suffix}.json`;
-        const result = await fetchJSON(url, 14000);
-        const metas = Array.isArray(result.metas) ? result.metas : [];
-        for (const meta of metas) {
-          const id = meta?.id;
-          if (!/^tt\d+$/.test(id || '') || found.has(id)) continue;
-          if (state.type === 'opportunity') {
-            const opportunity = opportunityMap.get(id);
-            if (opportunity) found.set(id, opportunity);
-          } else {
-            const item = normalizeCinemetaItem(meta, type);
-            if (item && !item.opportunityCandidate) found.set(id, item);
-            else if (item?.opportunityCandidate && opportunityMap.has(id)) found.set(id, opportunityMap.get(id));
-          }
-        }
-        if (metas.length < 50) break;
-      }
-    }
-    let items = [...found.values()].filter(item => {
+    if (!tokens.length) return { items: [], total: 0 };
+
+    const shardKeys = [...new Set(tokens.map(term => /^[0-9]/.test(term) ? '0-9' : term[0]))];
+    const shards = new Map();
+    await Promise.all(shardKeys.map(async key => {
+      const data = await fetchJSON(`./data/catalog/search/${key}.json?v=${encodeURIComponent(catalogManifest?.updatedAt || '')}`,18000);
+      shards.set(key,data.terms || {});
+    }));
+    if (token !== catalogRenderToken) return { items: [], total: 0 };
+
+    const lists = tokens.map(term => {
+      const key = /^[0-9]/.test(term) ? '0-9' : term[0];
+      return shards.get(key)?.[term] || [];
+    });
+    if (lists.some(list => !list.length)) return { items: [], total: 0 };
+    lists.sort((a,b) => a.length-b.length);
+    const otherSets = lists.slice(1).map(list => new Set(list.map(item => item.imdbId)));
+    let items = lists[0].filter(item => otherSets.every(set => set.has(item.imdbId)));
+    items = items.filter(item => {
       if (state.type === 'opportunity' && !item.opportunity) return false;
       if (state.type === 'movie' && (item.type !== 'movie' || item.opportunity)) return false;
       if (state.type === 'series' && (item.type !== 'series' || item.opportunity)) return false;
@@ -1149,9 +1143,10 @@ body{background:#05070b!important}
     if (state.sort === 'title') items.sort((a,b) => a.title.localeCompare(b.title,'es'));
     else if (state.sort === 'year') items.sort((a,b) => (firstYear(b)||0)-(firstYear(a)||0) || a.title.localeCompare(b.title,'es'));
     else items.sort((a,b) => (b.rating||0)-(a.rating||0) || a.title.localeCompare(b.title,'es'));
-    catalogSearchCache.set(queryKey, { items, total: items.length });
-    if (catalogSearchCache.size > 80) catalogSearchCache.delete(catalogSearchCache.keys().next().value);
-    return { items, total: items.length };
+    const result = { items, total: items.length };
+    catalogSearchCache.set(queryKey, result);
+    if (catalogSearchCache.size > 20) catalogSearchCache.delete(catalogSearchCache.keys().next().value);
+    return result;
   }
 
   async function renderGrid() {

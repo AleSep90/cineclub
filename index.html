@@ -6,7 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#101521" name="theme-color"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
-<meta name="cineclub-build" content="2026-12-23-cineclub-shared-availability-v9"/>
+<meta name="cineclub-build" content="2026-12-23-cineclub-central-catalog-v10"/>
 <title>Cineclub — Explorador de películas y series</title>
 <style>
 :root{--bg:#0b1018;--panel:#121b29;--panel2:#172235;--line:#29364b;--text:#f5f7fb;--muted:#a7b2c5;--gold:#f2c46d;--cyan:#7ed6d1;--red:#ed9b93;--shadow:0 20px 60px rgba(0,0,0,.32);--radius:22px}
@@ -544,7 +544,7 @@ body{background:#05070b!important}
 </main>
 <footer>
 <span>Las portadas, fondos, sinopsis y galerías se consultan en línea. Los trailers de YouTube se reproducen dentro de cada ficha mediante el reproductor oficial en HTTPS.</span>
-<span>El catálogo conserva los títulos importados y suma novedades indexadas por Cinemeta. Los resultados por plataforma se comprueban en JustWatch para el país elegido; puede haber demoras o límites de indexación.</span>
+<span>El catálogo histórico se actualiza centralmente desde Cinemeta y se publica en páginas de 50 títulos. Cada visitante consulta solo los resultados necesarios para sus filtros.</span>
 </footer>
 </section>
 <section class="app-view platform-view" id="platformView" hidden>
@@ -611,6 +611,12 @@ body{background:#05070b!important}
   const CINEMETA = 'https://v3-cinemeta.strem.io';
   const $ = (id) => document.getElementById(id);
   const DYNAMIC_KEY = 'cineclub-dynamic-titles-v4';
+  const CATALOG_INDEX_URL = './data/catalog/index.json';
+  let catalogManifest = null;
+  let catalogRenderToken = 0;
+  let catalogSearchTimer = null;
+  const catalogPageCache = new Map();
+  const catalogSearchCache = new Map();
   const OPPORTUNITY_CHECKED_KEY = 'cineclub-opportunity-checked-v1';
   const HISTORIC_SCAN_KEY = 'cineclub-historic-scan-year-v1';
   const seenKey = 'cineclub-roulette-seen-v1';
@@ -1035,18 +1041,18 @@ body{background:#05070b!important}
   };
 
   function populateFilters() {
-    const genres = [...new Set(ALL.map(x => x.genre).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'es'));
+    const genres = catalogManifest?.genres || [...new Set(ALL.map(x => x.genre).filter(Boolean))].sort((a,b) => a.localeCompare(b, 'es'));
     const selectedGenre = $('genreFilter').value || 'all';
     $('genreFilter').innerHTML = '<option value="all">Todos los géneros</option>' + genres.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join('');
     $('genreFilter').value = genres.includes(selectedGenre) ? selectedGenre : 'all';
-    const decades = [...new Set(ALL.map(decade).filter(x => x !== 'Sin año'))].sort((a,b) => Number(a.slice(0,4)) - Number(b.slice(0,4)));
+    const decades = catalogManifest?.decades || [...new Set(ALL.map(decade).filter(x => x !== 'Sin año'))].sort((a,b) => Number(a.slice(0,4)) - Number(b.slice(0,4)));
     const selectedDecade = $('decadeFilter').value || 'all';
     $('decadeFilter').innerHTML = '<option value="all">Todas las décadas</option>' + decades.map(d => `<option value="${d}">${d}</option>`).join('');
     $('decadeFilter').value = decades.includes(selectedDecade) ? selectedDecade : 'all';
     $('rouletteGenre').innerHTML = '<option value="random">Aleatorio · todos los géneros</option>' + genres.map(g => `<option value="${esc(g)}">${esc(g)}</option>`).join('');
-    $('movieCount').textContent = ALL.filter(x => x.type === 'movie' && !x.special && !x.opportunity).length;
-    $('seriesCount').textContent = ALL.filter(x => x.type === 'series' && !x.special && !x.opportunity).length;
-    $('specialCount').textContent = ALL.filter(x => x.opportunity).length;
+    $('movieCount').textContent = catalogManifest?.counts?.movies ?? ALL.filter(x => x.type === 'movie' && !x.special && !x.opportunity).length;
+    $('seriesCount').textContent = catalogManifest?.counts?.series ?? ALL.filter(x => x.type === 'series' && !x.special && !x.opportunity).length;
+    $('specialCount').textContent = catalogManifest?.counts?.opportunities ?? ALL.filter(x => x.opportunity).length;
   }
 
   function getFiltered() {
@@ -1090,18 +1096,142 @@ body{background:#05070b!important}
     return parts.join('');
   }
 
-  function renderGrid() {
-    const items = getFiltered();
-    const totalPages = Math.max(1,Math.ceil(items.length/CINECLUB_PAGE_SIZE));
-    catalogPage = Math.min(Math.max(1,catalogPage),totalPages);
-    const start = (catalogPage-1)*CINECLUB_PAGE_SIZE;
-    const visible = items.slice(start,start+CINECLUB_PAGE_SIZE);
-    $('resultCount').textContent = `${items.length} título${items.length === 1 ? '' : 's'} encontrados · página ${catalogPage} de ${totalPages}`;
-    $('gridHeading').textContent = state.type === 'movie' ? 'Películas' : state.type === 'series' ? 'Series' : state.type === 'opportunity' ? 'Dales una oportunidad' : 'Todo el catálogo';
-    $('catalogGrid').innerHTML = visible.length ? visible.map(cardHTML).join('') : `<div class="empty"><strong>No encontramos títulos con esos filtros.</strong>Probá cambiar el género, la década o el texto de búsqueda.</div>`;
-    $('catalogPagination').innerHTML = paginationMarkup(catalogPage,totalPages,'catalog-page');
-    observePosters();
-    updateRouletteAvailability();
+  async function fetchCatalogViewPage(view, page) {
+    const relative = view?.files?.[page - 1];
+    if (!relative) return { items: [], total: view?.total || 0 };
+    const cacheKey = relative + '|' + (catalogManifest?.updatedAt || '');
+    if (catalogPageCache.has(cacheKey)) return catalogPageCache.get(cacheKey);
+    const url = './' + relative + '?v=' + encodeURIComponent(catalogManifest?.updatedAt || '');
+    const data = await fetchJSON(url, 18000);
+    catalogPageCache.set(cacheKey, data);
+    return data;
+  }
+
+  async function fetchCentralSearch(query, token) {
+    const queryKey = state.type + '|' + state.genre + '|' + state.decade + '|' + state.sort + '|' + norm(query);
+    if (catalogSearchCache.has(queryKey)) return catalogSearchCache.get(queryKey);
+    const types = state.type === 'movie' ? ['movie'] : state.type === 'series' ? ['series'] : ['movie','series'];
+    const opportunityMap = new Map((catalogManifest?.opportunityTitles || []).map(item => [item.imdbId, item]));
+    const found = new Map();
+    for (const type of types) {
+      for (let page = 0; page < 10; page++) {
+        if (token !== catalogRenderToken) return { items: [], total: 0 };
+        const skip = page * 100;
+        const suffix = skip ? '/skip=' + skip : '';
+        const url = `${CINEMETA}/catalog/${type}/top/search=${encodeURIComponent(query)}${suffix}.json`;
+        const result = await fetchJSON(url, 14000);
+        const metas = Array.isArray(result.metas) ? result.metas : [];
+        for (const meta of metas) {
+          const id = meta?.id;
+          if (!/^tt\d+$/.test(id || '') || found.has(id)) continue;
+          if (state.type === 'opportunity') {
+            const opportunity = opportunityMap.get(id);
+            if (opportunity) found.set(id, opportunity);
+          } else {
+            const item = normalizeCinemetaItem(meta, type);
+            if (item && !item.opportunityCandidate) found.set(id, item);
+            else if (item?.opportunityCandidate && opportunityMap.has(id)) found.set(id, opportunityMap.get(id));
+          }
+        }
+        if (metas.length < 100) break;
+      }
+    }
+    let items = [...found.values()].filter(item => {
+      if (state.type === 'opportunity' && !item.opportunity) return false;
+      if (state.type === 'movie' && (item.type !== 'movie' || item.opportunity)) return false;
+      if (state.type === 'series' && (item.type !== 'series' || item.opportunity)) return false;
+      if (state.genre !== 'all' && item.genre !== state.genre) return false;
+      if (state.decade !== 'all' && decade(item) !== state.decade) return false;
+      return true;
+    });
+    if (state.sort === 'title') items.sort((a,b) => a.title.localeCompare(b.title,'es'));
+    else if (state.sort === 'year') items.sort((a,b) => (firstYear(b)||0)-(firstYear(a)||0) || a.title.localeCompare(b.title,'es'));
+    else items.sort((a,b) => (b.rating||0)-(a.rating||0) || a.title.localeCompare(b.title,'es'));
+    catalogSearchCache.set(queryKey, { items, total: items.length });
+    if (catalogSearchCache.size > 80) catalogSearchCache.delete(catalogSearchCache.keys().next().value);
+    return { items, total: items.length };
+  }
+
+  async function renderGrid() {
+    const token = ++catalogRenderToken;
+    if (!catalogManifest) {
+      const fallback = getFiltered();
+      const pages = Math.max(1,Math.ceil(fallback.length/CINECLUB_PAGE_SIZE));
+      catalogPage = Math.min(Math.max(1,catalogPage),pages);
+      const visible = fallback.slice((catalogPage-1)*CINECLUB_PAGE_SIZE,catalogPage*CINECLUB_PAGE_SIZE);
+      $('resultCount').textContent = `${fallback.length} títulos · catálogo local de respaldo`;
+      $('catalogGrid').innerHTML = visible.length ? visible.map(cardHTML).join('') : '<div class="empty">El catálogo central todavía no se publicó. Se muestra la selección local de respaldo.</div>';
+      $('catalogPagination').innerHTML = paginationMarkup(catalogPage,pages,'catalog-page');
+      observePosters(); updateRouletteAvailability(); return;
+    }
+    const query = $('searchInput').value.trim();
+    $('resultCount').textContent = query ? 'Buscando en el catálogo…' : 'Cargando página…';
+    $('catalogGrid').innerHTML = '<div class="empty">Consultando el catálogo central de Cineclub…</div>';
+    try {
+      let items = [];
+      let total = 0;
+      let totalPages = 1;
+      if (query) {
+        const result = await fetchCentralSearch(query, token);
+        if (token !== catalogRenderToken) return;
+        items = result.items;
+        total = result.total;
+        totalPages = Math.max(1,Math.ceil(total/CINECLUB_PAGE_SIZE));
+        catalogPage = Math.min(Math.max(1,catalogPage),totalPages);
+        items = items.slice((catalogPage-1)*CINECLUB_PAGE_SIZE,catalogPage*CINECLUB_PAGE_SIZE);
+      } else {
+        const key = [state.type,state.decade,state.genre,state.sort].join('|');
+        const view = catalogManifest.views[key] || catalogManifest.views[[state.type,'all','all',state.sort].join('|')];
+        if (!view) {
+          total = 0; items = [];
+        } else {
+          total = view.total;
+          totalPages = view.pages;
+          catalogPage = Math.min(Math.max(1,catalogPage),totalPages);
+          const data = await fetchCatalogViewPage(view,catalogPage);
+          if (token !== catalogRenderToken) return;
+          items = data.items || [];
+        }
+      }
+      if (token !== catalogRenderToken) return;
+      const known = new Set(ALL.map(item => item.id));
+      for (const item of items) if (!known.has(item.id)) { ALL.push(item); known.add(item.id); }
+      $('resultCount').textContent = `${total} título${total === 1 ? '' : 's'} encontrados · página ${catalogPage} de ${totalPages}`;
+      $('gridHeading').textContent = state.type === 'movie' ? 'Películas' : state.type === 'series' ? 'Series' : state.type === 'opportunity' ? 'Dales una oportunidad' : 'Todo el catálogo';
+      $('catalogGrid').innerHTML = items.length ? items.map(cardHTML).join('') : '<div class="empty"><strong>No encontramos títulos con esos filtros.</strong>Probá cambiar el género, la década o el texto de búsqueda.</div>';
+      $('catalogPagination').innerHTML = paginationMarkup(catalogPage,totalPages,'catalog-page');
+      observePosters();
+      updateRouletteAvailability();
+    } catch (error) {
+      if (token !== catalogRenderToken) return;
+      $('resultCount').textContent = 'No se pudo consultar el catálogo central';
+      $('catalogGrid').innerHTML = '<div class="empty"><strong>No pudimos cargar esta página.</strong>La base central no respondió. Se conservará la selección local y se podrá volver a intentar.</div>';
+      $('catalogPagination').innerHTML = '';
+      console.error('[Cineclub] Error cargando catálogo central:',error);
+    }
+  }
+
+  async function loadCentralCatalog() {
+    try {
+      const manifest = await fetchJSON(CATALOG_INDEX_URL + '?v=' + Date.now(),18000);
+      if (!manifest || manifest.schemaVersion !== 1 || !manifest.views) throw new Error('El índice central no tiene el formato esperado.');
+      catalogManifest = manifest;
+      catalogPageCache.clear();
+      catalogSearchCache.clear();
+      const known = new Set(ALL.map(item => item.id));
+      for (const item of (manifest.rouletteItems || [])) {
+        if (item && !known.has(item.id)) { ALL.push(item); known.add(item.id); }
+      }
+      populateFilters();
+      const countText = (manifest.counts?.all || 0).toLocaleString('es-AR');
+      const updated = manifest.updatedAt ? new Date(manifest.updatedAt).toLocaleString('es-AR') : 'fecha no informada';
+      $('syncStatus').textContent = `Catálogo central actualizado: ${countText} títulos elegibles · última revisión ${updated}.`;
+      renderGrid();
+    } catch (error) {
+      console.warn('[Cineclub] Catálogo central todavía no disponible:',error);
+      $('syncStatus').textContent = 'Catálogo central en preparación. Mientras tanto se muestra la selección local de respaldo.';
+      renderGrid();
+    }
   }
 
   async function fetchJSON(url, timeoutMs = 10000) {
@@ -3178,7 +3308,11 @@ body{background:#05070b!important}
     renderGrid();
   }
 
-  $('searchInput').addEventListener('input', () => { catalogPage=1; renderGrid(); });
+  $('searchInput').addEventListener('input', () => {
+    catalogPage=1;
+    clearTimeout(catalogSearchTimer);
+    catalogSearchTimer=setTimeout(() => renderGrid(),320);
+  });
   $('genreFilter').addEventListener('change', e => { state.genre=e.target.value; catalogPage=1; renderGrid(); });
   $('decadeFilter').addEventListener('change', e => { state.decade=e.target.value; catalogPage=1; renderGrid(); });
   $('sortFilter').addEventListener('change', e => { state.sort=e.target.value; catalogPage=1; renderGrid(); });
@@ -3255,12 +3389,8 @@ body{background:#05070b!important}
   renderFeaturedCarousel();
   updateHistory();
   startRecentCarousel();
-  // La revisión de estrenos y puntuaciones se ejecuta automáticamente al abrir el HTML.
-  syncNewTitles();
-  syncTimer = setInterval(() => { if (!document.hidden) syncNewTitles(); }, 6 * 60 * 60 * 1000);
-  document.addEventListener('visibilitychange', () => {
-    if (!document.hidden && Date.now() - lastSyncAt > 6 * 60 * 60 * 1000) syncNewTitles();
-  });
+  // La exploración histórica corre centralmente en GitHub Actions; cada visitante descarga solo páginas de 50 títulos.
+  loadCentralCatalog();
 })();
 
 </script>

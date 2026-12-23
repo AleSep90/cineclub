@@ -1,6 +1,12 @@
 name: Actualizar disponibilidad de Cineclub
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "scripts/sync-availability.mjs"
+      - ".github/workflows/sync-availability.yml"
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"

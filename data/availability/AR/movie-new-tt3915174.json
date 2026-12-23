@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/51126781",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/53546617",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/6e498fce-86c6-4d2a-9c17-10c9b5532115?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.348e8e77-73d8-4692-a0e7-1814bfc45fd8",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/gato-con-botas-el-ultimo-deseo/umc.cmc.3ysvrfdjp7h6q8dt73t3bq23i?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1656216882",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.348e8e77-73d8-4692-a0e7-1814bfc45fd8",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/gato-con-botas-el-ultimo-deseo/umc.cmc.3ysvrfdjp7h6q8dt73t3bq23i?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1656216882",
+      "price": "13.003,91 ARS",
+      "priceValue": 13003.91,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El Gato con Botas: El último deseo",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/puss-in-boots-the-last-wish",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:59.858Z",
+  "itemId": "movie-new-tt3915174",
+  "imdbId": "tt3915174",
+  "title": "Puss in Boots: The Last Wish",
+  "year": "2022",
+  "type": "movie"
+}

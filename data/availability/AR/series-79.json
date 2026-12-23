@@ -1,0 +1,69 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70136117",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9632f7ac-d196-4a36-b664-d424e7d038ad",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-28137d88-b95f-4fc7-8545-31162ebe63a7",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/d3b9d800-09bc-4012-b555-24ff8f0b9bed?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9632f7ac-d196-4a36-b664-d424e7d038ad",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.16df5224-ffab-4752-83df-dd5a078d4481",
+      "price": "157.200,00 ARS",
+      "priceValue": 157200,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "House",
+  "matchedYear": 2004,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/house",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:15.948Z",
+  "itemId": "series-79",
+  "imdbId": null,
+  "title": "House",
+  "year": "2004–2012",
+  "type": "series"
+}

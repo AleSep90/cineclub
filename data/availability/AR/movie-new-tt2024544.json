@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ff2a6d91-ad00-4db8-9cfa-f3a70993476a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MUBI",
+      "packageName": "MUBI",
+      "monetizationType": "FLATRATE",
+      "url": "https://mubi.com/films/12-years-a-slave",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MUBI Amazon Channel",
+      "packageName": "MUBI Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.b1f88191-7b89-4fd5-8923-9705e4f9ace7",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "12 años de esclavitud",
+  "matchedYear": 2013,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/12-anos-de-esclavitud",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.670Z",
+  "itemId": "movie-new-tt2024544",
+  "imdbId": "tt2024544",
+  "title": "12 Years a Slave",
+  "year": "2013",
+  "type": "movie"
+}

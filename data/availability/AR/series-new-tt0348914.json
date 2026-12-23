@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/shows/deadwood/video/2FzsRQ_kI2yopYNN8B_Fbd2UA_qJjuEX/deadwood-deadwood?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/serie/39500236",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus Apple TV channel",
+      "packageName": "Paramount Plus Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.37d68eea-a8ce-4a34-bca1-b570a56db188",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Deadwood",
+  "matchedYear": 2004,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/deadwood",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:22.138Z",
+  "itemId": "series-new-tt0348914",
+  "imdbId": "tt0348914",
+  "title": "Deadwood",
+  "year": "2004–2006",
+  "type": "series"
+}

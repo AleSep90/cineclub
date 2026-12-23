@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1a19c5ff-8ee1-4a97-88b4-e07bdf8692de",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "The Great Courses Signature Collection Amazon Channel",
+      "packageName": "The Great Courses Signature Collection Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.42bb3ca3-d254-49ab-b516-04e8647bc100",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a99265f7-21ae-4d9c-b6ba-0e4af5c45f4e",
+      "price": "17.062,00 ARS",
+      "priceValue": 17062,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Hannibal",
+  "matchedYear": 2013,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/hannibal",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.264Z",
+  "itemId": "series-new-tt2243973",
+  "imdbId": "tt2243973",
+  "title": "Hannibal",
+  "year": "2013–2015",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-529e29ea-9b8a-481b-859a-b10aeaea6904",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Los Tenenbaums. Una familia de genios",
+  "matchedYear": 2001,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/los-tenenbaums-una-familia-de-genios",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:03.399Z",
+  "itemId": "movie-new-tt0265666",
+  "imdbId": "tt0265666",
+  "title": "The Royal Tenenbaums",
+  "year": "2001",
+  "type": "movie"
+}

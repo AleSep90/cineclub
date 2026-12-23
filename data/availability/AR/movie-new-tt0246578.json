@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.ed2f0874-99d1-4533-a6a6-388478aff923",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/4991993",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Pluto TV",
+      "packageName": "Pluto TV",
+      "monetizationType": "ADS",
+      "url": "https://pluto.tv/on-demand/movies/donnie-darko-2000-1-1?utm_medium=deeplink&utm_source=justwatch",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Donnie Darko",
+  "matchedYear": 2001,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/donnie-darko",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.831Z",
+  "itemId": "movie-new-tt0246578",
+  "imdbId": "tt0246578",
+  "title": "Donnie Darko",
+  "year": "2001",
+  "type": "movie"
+}

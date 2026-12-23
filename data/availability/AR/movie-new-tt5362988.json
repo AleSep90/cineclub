@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Adrenalina Pura Amazon channel",
+      "packageName": "Adrenalina Pura Amazon channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.08b680fe-a28f-108d-dc67-9fe5c1cacd82",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Adrenalina Pura Apple TV channel",
+      "packageName": "Adrenalina Pura Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/viento-salvaje/umc.cmc.4dta3bgx0g3mym4ukzhjc95rp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1369516154",
+      "price": "4.857,19 ARS",
+      "priceValue": 4857.18,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/viento-salvaje/umc.cmc.4dta3bgx0g3mym4ukzhjc95rp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1369516154",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Wind River",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/wind-river",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:58.212Z",
+  "itemId": "movie-new-tt5362988",
+  "imdbId": "tt5362988",
+  "title": "Wind River",
+  "year": "2017",
+  "type": "movie"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80994082",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Lupin",
+  "matchedYear": 2021,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/lupin",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:17.722Z",
+  "itemId": "series-93",
+  "imdbId": null,
+  "title": "Lupin",
+  "year": "2021–",
+  "type": "series"
+}

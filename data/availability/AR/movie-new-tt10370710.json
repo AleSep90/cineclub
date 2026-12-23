@@ -1,0 +1,69 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87566469-83e1-435d-a3a2-abad08b42ed7",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Diamond Films Plus Amazon Channel",
+      "packageName": "Diamond Films Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87566469-83e1-435d-a3a2-abad08b42ed7",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/la-peor-persona-del-mundo/umc.cmc.2hnkifuob5arwcg23hx1khztd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1632543850",
+      "price": "3.238,77 ARS",
+      "priceValue": 3238.77,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87566469-83e1-435d-a3a2-abad08b42ed7",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/la-peor-persona-del-mundo/umc.cmc.2hnkifuob5arwcg23hx1khztd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1632543850",
+      "price": "8.121,34 ARS",
+      "priceValue": 8121.34,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.87566469-83e1-435d-a3a2-abad08b42ed7",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La peor persona del mundo",
+  "matchedYear": 2021,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/verdens-verste-menneske",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:02.677Z",
+  "itemId": "movie-new-tt10370710",
+  "imdbId": "tt10370710",
+  "title": "The Worst Person in the World",
+  "year": "2021",
+  "type": "movie"
+}

@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/c8b6375a-061d-4c29-89fc-775ff6ac5105?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "DIRECTV GO",
+      "packageName": "DIRECTV GO",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.directvgo.com/ar/serie/true-detective/a2e5bdb18ef98efb5738a5d6da037e93?gclid=Cj0KCQjw7MGJBhD-ARIsAMZ0eeufANxQTaeAmoRgbGQnHK17veTLbRicZpZ8m4xC7Ca3q1l13hC4JkEaAtfBEALw_wcB",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c30b1ae4-92ce-4daa-8dfe-78ca614a9e41",
+      "price": "44.700,00 ARS",
+      "priceValue": 44700,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/f61493d3-3adf-4b4a-b87d-563d377a88ac?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "True Detective: Noche polar",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/true-detective",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.103Z",
+  "itemId": "series-new-tt2356777",
+  "imdbId": "tt2356777",
+  "title": "True Detective",
+  "year": "2014–",
+  "type": "series"
+}

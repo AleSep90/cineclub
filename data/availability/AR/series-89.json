@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80115297",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El marginal",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/el-marginal",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:17.209Z",
+  "itemId": "series-89",
+  "imdbId": null,
+  "title": "El marginal",
+  "year": "2016–2022",
+  "type": "series"
+}

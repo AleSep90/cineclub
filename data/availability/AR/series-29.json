@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.0f687fc9-904c-4fa9-857b-d56932e78bcb",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Expanse",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-expanse",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:06.957Z",
+  "itemId": "series-29",
+  "imdbId": null,
+  "title": "The Expanse",
+  "year": "2015–2022",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80095241",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Castlevania",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/castlevania",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:21.803Z",
+  "itemId": "series-new-tt6517102",
+  "imdbId": "tt6517102",
+  "title": "Castlevania",
+  "year": "2017–2021",
+  "type": "series"
+}

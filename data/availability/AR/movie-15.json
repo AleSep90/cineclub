@@ -60,8 +60,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/top-gun-maverick/umc.cmc.670544bajp6s4pysx4rvctczz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1622175422",
-      "price": "6.481,66 ARS",
-      "priceValue": 6481.66,
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
       "currency": "ARS"
     },
     {
@@ -78,8 +78,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/top-gun-maverick/umc.cmc.670544bajp6s4pysx4rvctczz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1622175422",
-      "price": "24.350,92 ARS",
-      "priceValue": 24350.92,
+      "price": "24.396,57 ARS",
+      "priceValue": 24396.57,
       "currency": "ARS"
     }
   ],
@@ -87,7 +87,7 @@
   "matchedYear": 2022,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/top-gun-maverick",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:13:06.323Z",
+  "updatedAt": "2026-12-23T07:34:32.716Z",
   "itemId": "movie-15",
   "imdbId": null,
   "title": "Top Gun: Maverick",

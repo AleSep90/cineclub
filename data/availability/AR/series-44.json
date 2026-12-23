@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Apple TV",
+      "packageName": "Apple TV",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar/episode/piloto/umc.cmc.zb0yksqtym68hasbq8mj4jwp?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AVTEDL0560101&showId=umc.cmc.vtoh0mn0xn7t3c643xqonfzy",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Amazon Channel",
+      "packageName": "Apple TV Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2f897020-c26d-4e5b-a0cc-6b123749692e",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Ted Lasso",
+  "matchedYear": 2020,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/ted-lasso",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:09.147Z",
+  "itemId": "series-44",
+  "imdbId": null,
+  "title": "Ted Lasso",
+  "year": "2020–2023",
+  "type": "series"
+}

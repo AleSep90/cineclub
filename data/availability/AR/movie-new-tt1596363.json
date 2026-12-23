@@ -1,0 +1,114 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91fa2028-4247-4c62-bfe4-1bc58b8e12f4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/movies/big-short/P1FYAwagOKBjtLct6xwz5Ac3uLVNkq5_?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "ADS",
+      "url": "https://www.play.movistar.com.ar/details/movie/52322156",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/50248262",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/14181617",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91fa2028-4247-4c62-bfe4-1bc58b8e12f4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91fa2028-4247-4c62-bfe4-1bc58b8e12f4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91fa2028-4247-4c62-bfe4-1bc58b8e12f4",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/la-gran-apuesta/umc.cmc.7bpp98k5o2jxx401fwfddi5zg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1061320456",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.91fa2028-4247-4c62-bfe4-1bc58b8e12f4",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/la-gran-apuesta/umc.cmc.7bpp98k5o2jxx401fwfddi5zg?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1061320456",
+      "price": "16.228,53 ARS",
+      "priceValue": 16228.53,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La gran apuesta",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/la-gran-apuesta",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:58.376Z",
+  "itemId": "movie-new-tt1596363",
+  "imdbId": "tt1596363",
+  "title": "The Big Short",
+  "year": "2015",
+  "type": "movie"
+}

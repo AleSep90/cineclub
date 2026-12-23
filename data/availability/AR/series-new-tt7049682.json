@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/9560f34d-7b39-4206-bad8-d6479b6fe9f9?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Watchmen",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/watchmen",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:24.955Z",
+  "itemId": "series-new-tt7049682",
+  "imdbId": "tt7049682",
+  "title": "Watchmen",
+  "year": "2019",
+  "type": "series"
+}

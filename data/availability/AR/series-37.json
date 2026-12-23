@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70155589",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Sony One Amazon Channel",
+      "packageName": "Sony One Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6aa9f672-9e81-e74d-1478-0c70a22366b7",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": " Community",
+  "matchedYear": 2009,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/community",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:08.511Z",
+  "itemId": "series-37",
+  "imdbId": null,
+  "title": "Community",
+  "year": "2009–2015",
+  "type": "series"
+}

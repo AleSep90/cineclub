@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-943f5577-caad-4e34-a8d3-4a9a816d078a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Modern Family",
+  "matchedYear": 2009,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/modern-family",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:08.670Z",
+  "itemId": "series-40",
+  "imdbId": null,
+  "title": "Modern Family",
+  "year": "2009–2020",
+  "type": "series"
+}

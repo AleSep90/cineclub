@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-0c198187-f948-4ccd-b2b4-f5930ca4ac2f",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Mr. Inbetween",
+  "matchedYear": 2018,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/mr-inbetween",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:22.299Z",
+  "itemId": "series-new-tt7472896",
+  "imdbId": "tt7472896",
+  "title": "Mr Inbetween",
+  "year": "2018–2021",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/81937398",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Pantheon",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/pantheon",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:20.930Z",
+  "itemId": "series-new-tt11680642",
+  "imdbId": "tt11680642",
+  "title": "Pantheon",
+  "year": "2022–2023",
+  "type": "series"
+}

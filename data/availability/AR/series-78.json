@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70213223",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.26a9f6de-0846-3dbf-7899-7b58a6216864",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c2a9f6de-a7f4-636c-c06e-6e0efe5069dc",
+      "price": "47.400,00 ARS",
+      "priceValue": 47400,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Downton Abbey",
+  "matchedYear": 2010,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/downton-abbey",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:15.788Z",
+  "itemId": "series-78",
+  "imdbId": null,
+  "title": "Downton Abbey",
+  "year": "2010–2015",
+  "type": "series"
+}

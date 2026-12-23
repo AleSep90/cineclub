@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/8417faec-2bd0-4135-a066-1d312b800694?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Leftovers",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-leftovers",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.586Z",
+  "itemId": "series-new-tt2699128",
+  "imdbId": "tt2699128",
+  "title": "The Leftovers",
+  "year": "2014–2017",
+  "type": "series"
+}

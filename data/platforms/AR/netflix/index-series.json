@@ -2,9 +2,9 @@
   "provider": "netflix",
   "country": "AR",
   "type": "series",
-  "total": 0,
+  "total": 21,
   "pageSize": 50,
   "pages": 1,
-  "updatedAt": "2026-12-23T07:14:18.945Z",
+  "updatedAt": "2026-12-23T07:35:25.015Z",
   "source": "JustWatch"
 }

@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/25376119",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a9f72f-97cd-4ff6-76c5-8643fc78ee2a",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/casino/umc.cmc.380lsgqwg7rir3c5pjon7hzl8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A850761822",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a9f72f-97cd-4ff6-76c5-8643fc78ee2a",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/casino/umc.cmc.380lsgqwg7rir3c5pjon7hzl8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A850761822",
+      "price": "13.003,91 ARS",
+      "priceValue": 13003.91,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Casino, de Scorsese",
+  "matchedYear": 1995,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/casino",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.004Z",
+  "itemId": "movie-new-tt0112641",
+  "imdbId": "tt0112641",
+  "title": "Casino",
+  "year": "1995",
+  "type": "movie"
+}

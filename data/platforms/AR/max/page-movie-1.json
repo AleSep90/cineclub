@@ -1,8 +1,21 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 3,
+  "total": 10,
   "items": [
+    {
+      "itemId": "movie-new-tt0208092",
+      "imdbId": "tt0208092",
+      "title": "Snatch",
+      "originalTitle": "Snatch",
+      "localizedTitle": "Snatch: cerdos y diamantes",
+      "year": "2000",
+      "firstYear": 2000,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
     {
       "itemId": "movie-79",
       "imdbId": null,
@@ -27,6 +40,84 @@
       "genre": "Ciencia ficción y fantasía",
       "type": "movie",
       "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1663202",
+      "imdbId": "tt1663202",
+      "title": "The Revenant",
+      "originalTitle": "The Revenant",
+      "localizedTitle": "El renacido",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0327056",
+      "imdbId": "tt0327056",
+      "title": "Mystic River",
+      "originalTitle": "Mystic River",
+      "localizedTitle": "Río místico",
+      "year": "2003",
+      "firstYear": 2003,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 7.9,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0126029",
+      "imdbId": "tt0126029",
+      "title": "Shrek",
+      "originalTitle": "Shrek",
+      "localizedTitle": "",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 7.9,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt3915174",
+      "imdbId": "tt3915174",
+      "title": "Puss in Boots: The Last Wish",
+      "originalTitle": "Puss in Boots: The Last Wish",
+      "localizedTitle": "Gato con botas: el último deseo",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 7.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0139654",
+      "imdbId": "tt0139654",
+      "title": "Training Day",
+      "originalTitle": "Training Day",
+      "localizedTitle": "Día de entrenamiento",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 7.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0119177",
+      "imdbId": "tt0119177",
+      "title": "Gattaca",
+      "originalTitle": "Gattaca",
+      "localizedTitle": "",
+      "year": "1997",
+      "firstYear": 1997,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 7.7,
       "poster": ""
     },
     {

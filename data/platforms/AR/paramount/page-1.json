@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 2,
+  "total": 10,
   "items": [
     {
       "itemId": "movie-97",
@@ -17,6 +17,84 @@
       "poster": ""
     },
     {
+      "itemId": "series-12",
+      "imdbId": null,
+      "title": "South Park",
+      "originalTitle": "South Park",
+      "localizedTitle": "",
+      "year": "1997–",
+      "firstYear": 1997,
+      "genre": "Animación adulta",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-88",
+      "imdbId": null,
+      "title": "This Is Us",
+      "originalTitle": "This Is Us",
+      "localizedTitle": "",
+      "year": "2016–2022",
+      "firstYear": 2016,
+      "genre": "Drama",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt0348914",
+      "imdbId": "tt0348914",
+      "title": "Deadwood",
+      "originalTitle": "Deadwood",
+      "localizedTitle": "",
+      "year": "2004–2006",
+      "firstYear": 2004,
+      "genre": "Drama histórico",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-53",
+      "imdbId": null,
+      "title": "Dexter",
+      "originalTitle": "Dexter",
+      "localizedTitle": "",
+      "year": "2006–2013",
+      "firstYear": 2006,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0268978",
+      "imdbId": "tt0268978",
+      "title": "A Beautiful Mind",
+      "originalTitle": "A Beautiful Mind",
+      "localizedTitle": "Una mente brillante",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0469494",
+      "imdbId": "tt0469494",
+      "title": "There Will Be Blood",
+      "originalTitle": "There Will Be Blood",
+      "localizedTitle": "Petróleo sangriento",
+      "year": "2007",
+      "firstYear": 2007,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
       "itemId": "movie-15",
       "imdbId": null,
       "title": "Top Gun: Maverick",
@@ -27,6 +105,32 @@
       "genre": "Acción y aventura",
       "type": "movie",
       "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1663202",
+      "imdbId": "tt1663202",
+      "title": "The Revenant",
+      "originalTitle": "The Revenant",
+      "localizedTitle": "El renacido",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1596363",
+      "imdbId": "tt1596363",
+      "title": "The Big Short",
+      "originalTitle": "The Big Short",
+      "localizedTitle": "La gran apuesta",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.8,
       "poster": ""
     }
   ]

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80183187",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La leyenda de Klaus",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/la-leyenda-de-klaus",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:59.696Z",
+  "itemId": "movie-new-tt4729430",
+  "imdbId": "tt4729430",
+  "title": "Klaus",
+  "year": "2019",
+  "type": "movie"
+}

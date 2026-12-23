@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80175798",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El irlandés",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-irlandes",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:58.052Z",
+  "itemId": "movie-new-tt1302006",
+  "imdbId": "tt1302006",
+  "title": "The Irishman",
+  "year": "2019",
+  "type": "movie"
+}

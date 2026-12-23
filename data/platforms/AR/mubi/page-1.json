@@ -1,6 +1,46 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 0,
-  "items": []
+  "total": 3,
+  "items": [
+    {
+      "itemId": "series-33",
+      "imdbId": null,
+      "title": "Twin Peaks",
+      "originalTitle": "Twin Peaks",
+      "localizedTitle": "",
+      "year": "1990–1991",
+      "firstYear": 1990,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt2024544",
+      "imdbId": "tt2024544",
+      "title": "12 Years a Slave",
+      "originalTitle": "12 Years a Slave",
+      "localizedTitle": "12 años de esclavitud",
+      "year": "2013",
+      "firstYear": 2013,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.1,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt7984734",
+      "imdbId": "tt7984734",
+      "title": "The Lighthouse",
+      "originalTitle": "The Lighthouse",
+      "localizedTitle": "El faro",
+      "year": "2019",
+      "firstYear": 2019,
+      "genre": "Terror y suspenso",
+      "type": "movie",
+      "rating": 7.4,
+      "poster": ""
+    }
+  ]
 }

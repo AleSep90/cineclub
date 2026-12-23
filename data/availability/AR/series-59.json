@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80025172",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Narcos",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/narcos",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:12.232Z",
+  "itemId": "series-59",
+  "imdbId": null,
+  "title": "Narcos",
+  "year": "2015–2017",
+  "type": "series"
+}

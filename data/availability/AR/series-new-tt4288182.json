@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80123779",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-3529d0f1-acaf-476d-8be3-66cd6bf12530",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Atlanta",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/atlanta",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:23.381Z",
+  "itemId": "series-new-tt4288182",
+  "imdbId": "tt4288182",
+  "title": "Atlanta",
+  "year": "2016–2022",
+  "type": "series"
+}

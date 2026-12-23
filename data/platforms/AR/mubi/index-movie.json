@@ -2,9 +2,9 @@
   "provider": "mubi",
   "country": "AR",
   "type": "movie",
-  "total": 0,
+  "total": 2,
   "pageSize": 50,
   "pages": 1,
-  "updatedAt": "2026-12-23T07:14:18.949Z",
+  "updatedAt": "2026-12-23T07:35:25.023Z",
   "source": "JustWatch"
 }

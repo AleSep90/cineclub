@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/6eb1dbc5-6b70-429c-926d-c66f0f41eb6f?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/bdb58442-3ef6-4cdf-829d-7fff6c120710?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El Pingüino",
+  "matchedYear": 2024,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/pinguino",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:21.170Z",
+  "itemId": "series-new-tt15435876",
+  "imdbId": "tt15435876",
+  "title": "The Penguin",
+  "year": "2024",
+  "type": "series"
+}

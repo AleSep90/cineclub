@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70143836",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Breaking Bad",
+  "matchedYear": 2008,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/breaking-bad",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:16.726Z",
+  "itemId": "series-76",
+  "imdbId": null,
+  "title": "Breaking Bad",
+  "year": "2008–2013",
+  "type": "series"
+}

@@ -1,6 +1,98 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 0,
-  "items": []
+  "total": 7,
+  "items": [
+    {
+      "itemId": "series-54",
+      "imdbId": null,
+      "title": "Fargo",
+      "originalTitle": "Fargo",
+      "localizedTitle": "",
+      "year": "2014–",
+      "firstYear": 2014,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.9,
+      "poster": ""
+    },
+    {
+      "itemId": "series-44",
+      "imdbId": null,
+      "title": "Ted Lasso",
+      "originalTitle": "Ted Lasso",
+      "localizedTitle": "",
+      "year": "2020–2023",
+      "firstYear": 2020,
+      "genre": "Comedia",
+      "type": "series",
+      "rating": 8.8,
+      "poster": ""
+    },
+    {
+      "itemId": "series-12",
+      "imdbId": null,
+      "title": "South Park",
+      "originalTitle": "South Park",
+      "localizedTitle": "",
+      "year": "1997–",
+      "firstYear": 1997,
+      "genre": "Animación adulta",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-88",
+      "imdbId": null,
+      "title": "This Is Us",
+      "originalTitle": "This Is Us",
+      "localizedTitle": "",
+      "year": "2016–2022",
+      "firstYear": 2016,
+      "genre": "Drama",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt0348914",
+      "imdbId": "tt0348914",
+      "title": "Deadwood",
+      "originalTitle": "Deadwood",
+      "localizedTitle": "",
+      "year": "2004–2006",
+      "firstYear": 2004,
+      "genre": "Drama histórico",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-53",
+      "imdbId": null,
+      "title": "Dexter",
+      "originalTitle": "Dexter",
+      "localizedTitle": "",
+      "year": "2006–2013",
+      "firstYear": 2006,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt4301160",
+      "imdbId": "tt4301160",
+      "title": "Black Bird",
+      "originalTitle": "Black Bird",
+      "localizedTitle": "Pájaro negro",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.1,
+      "poster": ""
+    }
+  ]
 }

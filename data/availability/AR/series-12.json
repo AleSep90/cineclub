@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/shows/south-park/video/Qj3i7Ne_et1UXVtU66Vy_e6II6aofrEg/south-park-cartman-gets-an-anal-probe?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/serie/21752532",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus Apple TV channel",
+      "packageName": "Paramount Plus Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/0f93c7cd-bccf-4694-9142-7b9d5c6ce656?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "South Park",
+  "matchedYear": 1997,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/south-park",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:04.033Z",
+  "itemId": "series-12",
+  "imdbId": null,
+  "title": "South Park",
+  "year": "1997–",
+  "type": "series"
+}

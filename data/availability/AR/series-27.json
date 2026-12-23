@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-3e036eda-55eb-4ca1-ac86-dcad1626fd35",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Terra Nova",
+  "matchedYear": 2011,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/terra-nova",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:06.629Z",
+  "itemId": "series-27",
+  "imdbId": null,
+  "title": "Terra Nova",
+  "year": "2011",
+  "type": "series"
+}

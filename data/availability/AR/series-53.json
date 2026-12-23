@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/shows/dexter/video/_1ssUsDXSuoUUyItv1b5sLDoihEEC6v0/dexter-dexter?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus Apple TV channel",
+      "packageName": "Paramount Plus Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Dexter",
+  "matchedYear": 2006,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/dexter",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:11.661Z",
+  "itemId": "series-53",
+  "imdbId": null,
+  "title": "Dexter",
+  "year": "2006–2013",
+  "type": "series"
+}

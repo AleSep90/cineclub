@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80174608",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Love, Death & Robots",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/love-death-robots",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:21.979Z",
+  "itemId": "series-new-tt9561862",
+  "imdbId": "tt9561862",
+  "title": "Love, Death & Robots",
+  "year": "2019–",
+  "type": "series"
+}

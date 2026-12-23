@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/285b6384-ec35-473c-a698-2d21f1a37301?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Banshee",
+  "matchedYear": 2013,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/banshee",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:23.698Z",
+  "itemId": "series-new-tt2017109",
+  "imdbId": "tt2017109",
+  "title": "Banshee",
+  "year": "2013–2016",
+  "type": "series"
+}

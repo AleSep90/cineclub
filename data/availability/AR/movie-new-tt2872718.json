@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Diamond Films Plus Amazon Channel",
+      "packageName": "Diamond Films Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bb34771-7956-4370-877a-08d190dea93a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/primicia-mortal-cada-noche-tiene-su-precio/umc.cmc.1h8fjzqshxpg22pa0bm7iho27?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A940848835",
+      "price": "3.232,71 ARS",
+      "priceValue": 3232.71,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bb34771-7956-4370-877a-08d190dea93a",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/primicia-mortal-cada-noche-tiene-su-precio/umc.cmc.1h8fjzqshxpg22pa0bm7iho27?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A940848835",
+      "price": "8.106,14 ARS",
+      "priceValue": 8106.14,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.2bb34771-7956-4370-877a-08d190dea93a",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Primicia mortal (Nightcrawler)",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/nightcrawler",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:58.896Z",
+  "itemId": "movie-new-tt2872718",
+  "imdbId": "tt2872718",
+  "title": "Nightcrawler",
+  "year": "2014",
+  "type": "movie"
+}

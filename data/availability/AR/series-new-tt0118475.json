@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/5c8a8ad7-28fa-448a-aeb4-2427f3d26d41?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Spawn",
+  "matchedYear": 1997,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/spawn",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:22.744Z",
+  "itemId": "series-new-tt0118475",
+  "imdbId": "tt0118475",
+  "title": "Spawn",
+  "year": "1997–1999",
+  "type": "series"
+}

@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Sony One Amazon Channel",
+      "packageName": "Sony One Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.749449c4-8e67-46cf-be70-a6438ab1944e",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.749449c4-8e67-46cf-be70-a6438ab1944e",
+      "price": "400,00 ARS",
+      "priceValue": 400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/casi-famosos/umc.cmc.4kq179ptoclaqwt8ffmv7xqxk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A694573450",
+      "price": "8.106,14 ARS",
+      "priceValue": 8106.14,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.749449c4-8e67-46cf-be70-a6438ab1944e",
+      "price": "10.900,00 ARS",
+      "priceValue": 10900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/casi-famosos/umc.cmc.4kq179ptoclaqwt8ffmv7xqxk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A694573450",
+      "price": "21.101,96 ARS",
+      "priceValue": 21101.96,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Casi famosos",
+  "matchedYear": 2000,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/casi-famosos",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.994Z",
+  "itemId": "movie-new-tt0181875",
+  "imdbId": "tt0181875",
+  "title": "Almost Famous",
+  "year": "2000",
+  "type": "movie"
+}

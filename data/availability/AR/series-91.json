@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80192098",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La casa de papel",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/la-casa-de-papel",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:18.779Z",
+  "itemId": "series-91",
+  "imdbId": null,
+  "title": "La casa de papel",
+  "year": "2017–2021",
+  "type": "series"
+}

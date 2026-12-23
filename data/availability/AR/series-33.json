@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MUBI",
+      "packageName": "MUBI",
+      "monetizationType": "FLATRATE",
+      "url": "https://mubi.com/films/northwest-passage-david-lynch",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MUBI Amazon Channel",
+      "packageName": "MUBI Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.979adef3-47f7-46cf-bbe9-d0e8dead98af",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Twin Peaks",
+  "matchedYear": 1990,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/twin-peaks",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:07.120Z",
+  "itemId": "series-33",
+  "imdbId": null,
+  "title": "Twin Peaks",
+  "year": "1990–1991",
+  "type": "series"
+}

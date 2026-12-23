@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/aad30ec2-455a-4312-abcf-47768ad6d2ad?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Veep",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/veep",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:11.373Z",
+  "itemId": "series-49",
+  "imdbId": null,
+  "title": "Veep",
+  "year": "2012–2019",
+  "type": "series"
+}

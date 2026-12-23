@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70177057",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-00ce33a9-a7da-45bb-99d0-1e2fbf975b40",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "ADS",
+      "url": "https://www.play.movistar.com.ar/details/serie/48231292",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Walking Dead",
+  "matchedYear": 2010,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-walking-dead",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:16.888Z",
+  "itemId": "series-86",
+  "imdbId": null,
+  "title": "The Walking Dead",
+  "year": "2010–2022",
+  "type": "series"
+}

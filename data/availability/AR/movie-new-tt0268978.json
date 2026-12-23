@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/movies/a-beautiful-mind/WLPznV_128sBkcYy3Ko6_NiFiNGl0BRK?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/49003764",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.690ebf01-222d-4172-bb7e-046489471ae5",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.690ebf01-222d-4172-bb7e-046489471ae5",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/una-mente-brillante/umc.cmc.2iqk0c0jh9ocfk2jtv2yda0k1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A394645472",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.690ebf01-222d-4172-bb7e-046489471ae5",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/una-mente-brillante/umc.cmc.2iqk0c0jh9ocfk2jtv2yda0k1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A394645472",
+      "price": "16.258,95 ARS",
+      "priceValue": 16258.95,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Una mente maravillosa",
+  "matchedYear": 2001,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/una-mente-maravillosa",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:57.548Z",
+  "itemId": "movie-new-tt0268978",
+  "imdbId": "tt0268978",
+  "title": "A Beautiful Mind",
+  "year": "2001",
+  "type": "movie"
+}

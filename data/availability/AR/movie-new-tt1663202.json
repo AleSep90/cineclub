@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f736-a18f-83c8-38ed-16842539359b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/movies/revenant/JrUAyZhe_ICdZTDMvEiU_IGnwcjTXFEs?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/50226487",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "DIRECTV GO",
+      "packageName": "DIRECTV GO",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.directvgo.com/ar/pelicula/el-renacido/3611c105-a656-4f62-a863-2e9aafa6acf9?showBack=true",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/175d821c-276e-4b5f-9cfd-b2f89db35631?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f736-a18f-83c8-38ed-16842539359b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f736-a18f-83c8-38ed-16842539359b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El renacido",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-renacido",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.505Z",
+  "itemId": "movie-new-tt1663202",
+  "imdbId": "tt1663202",
+  "title": "The Revenant",
+  "year": "2015",
+  "type": "movie"
+}

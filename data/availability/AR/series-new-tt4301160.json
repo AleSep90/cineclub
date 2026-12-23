@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Apple TV",
+      "packageName": "Apple TV",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar/episode/piloto/umc.cmc.19b2u26zjf7iro7wn4dhat8ol?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0054401001&showId=umc.cmc.30gx1y8nwthydkrvhqu156p3",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Amazon Channel",
+      "packageName": "Apple TV Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9ba16151-fe65-4d5b-bdbd-1ab2a8d11689",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Encerrado con el diablo",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/black-bird",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:20.610Z",
+  "itemId": "series-new-tt4301160",
+  "imdbId": "tt4301160",
+  "title": "Black Bird",
+  "year": "2022",
+  "type": "series"
+}

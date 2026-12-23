@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80002479",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Peaky Blinders",
+  "matchedYear": 2013,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/peaky-blinders",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:13.801Z",
+  "itemId": "series-61",
+  "imdbId": null,
+  "title": "Peaky Blinders",
+  "year": "2013–2022",
+  "type": "series"
+}

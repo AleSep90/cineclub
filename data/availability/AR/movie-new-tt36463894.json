@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-5ded19e6-73f5-4c65-a4f8-759bce8d1114",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Predator: Asesino de asesinos",
+  "matchedYear": 2025,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/predator-asesino-de-asesinos",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:00.504Z",
+  "itemId": "movie-new-tt36463894",
+  "imdbId": "tt36463894",
+  "title": "Predator: Killer of Killers",
+  "year": "2025",
+  "type": "movie"
+}

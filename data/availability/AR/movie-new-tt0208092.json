@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/25313229",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/5673e349-c356-47b7-af43-7478d03f92ef?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Sony One Amazon Channel",
+      "packageName": "Sony One Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32bc0f89-0971-22a8-c822-901db4f25642",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32bc0f89-0971-22a8-c822-901db4f25642",
+      "price": "400,00 ARS",
+      "priceValue": 400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/snatch-cerdos-y-diamantes/umc.cmc.52ds3rgwysa2qq3f1ve5vsed5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A427913718",
+      "price": "8.121,34 ARS",
+      "priceValue": 8121.34,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.32bc0f89-0971-22a8-c822-901db4f25642",
+      "price": "10.900,00 ARS",
+      "priceValue": 10900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/snatch-cerdos-y-diamantes/umc.cmc.52ds3rgwysa2qq3f1ve5vsed5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A427913718",
+      "price": "21.141,52 ARS",
+      "priceValue": 21141.52,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Snatch. Cerdos y diamantes",
+  "matchedYear": 2000,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/snatch-cerdos-y-diamantes",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.169Z",
+  "itemId": "movie-new-tt0208092",
+  "imdbId": "tt0208092",
+  "title": "Snatch",
+  "year": "2000",
+  "type": "movie"
+}

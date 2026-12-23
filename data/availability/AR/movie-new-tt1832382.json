@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a7ef4f82-8ebe-47a0-ac39-d2c5412b47a9",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Nader y Simin. Una separación",
+  "matchedYear": 2011,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/nader-y-simin-una-separacion",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:00.666Z",
+  "itemId": "movie-new-tt1832382",
+  "imdbId": "tt1832382",
+  "title": "A Separation",
+  "year": "2011",
+  "type": "movie"
+}

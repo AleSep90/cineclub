@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80113612",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Fauda",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/fauda",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:17.367Z",
+  "itemId": "series-90",
+  "imdbId": null,
+  "title": "Fauda",
+  "year": "2015–",
+  "type": "series"
+}

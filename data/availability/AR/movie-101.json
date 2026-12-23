@@ -15,8 +15,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/nuremberg-el-juicio-del-siglo/umc.cmc.3sg4y0382byupy76bfy7307k4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1883932207",
-      "price": "4.857,19 ARS",
-      "priceValue": 4857.18,
+      "price": "4.866,29 ARS",
+      "priceValue": 4866.29,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/nuremberg-el-juicio-del-siglo/umc.cmc.3sg4y0382byupy76bfy7307k4?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1883932207",
-      "price": "16.228,53 ARS",
-      "priceValue": 16228.53,
+      "price": "16.258,95 ARS",
+      "priceValue": 16258.95,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 2025,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/nuremberg",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:13:11.486Z",
+  "updatedAt": "2026-12-23T07:34:44.093Z",
   "itemId": "movie-101",
   "imdbId": null,
   "title": "Nuremberg",

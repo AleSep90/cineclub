@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/f48d0843-84d3-456b-a763-4d21981b42bc?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": " Barry",
+  "matchedYear": 2018,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/barry",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:24.163Z",
+  "itemId": "series-new-tt5348176",
+  "imdbId": "tt5348176",
+  "title": "Barry",
+  "year": "2018–2023",
+  "type": "series"
+}

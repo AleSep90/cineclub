@@ -1,6 +1,98 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 0,
-  "items": []
+  "total": 7,
+  "items": [
+    {
+      "itemId": "series-54",
+      "imdbId": null,
+      "title": "Fargo",
+      "originalTitle": "Fargo",
+      "localizedTitle": "",
+      "year": "2014–",
+      "firstYear": 2014,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.9,
+      "poster": ""
+    },
+    {
+      "itemId": "series-78",
+      "imdbId": null,
+      "title": "Downton Abbey",
+      "originalTitle": "Downton Abbey",
+      "localizedTitle": "",
+      "year": "2010–2015",
+      "firstYear": 2010,
+      "genre": "Drama",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-79",
+      "imdbId": null,
+      "title": "House",
+      "originalTitle": "House",
+      "localizedTitle": "",
+      "year": "2004–2012",
+      "firstYear": 2004,
+      "genre": "Drama",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-28",
+      "imdbId": null,
+      "title": "The Boys",
+      "originalTitle": "The Boys",
+      "localizedTitle": "",
+      "year": "2019–",
+      "firstYear": 2019,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-29",
+      "imdbId": null,
+      "title": "The Expanse",
+      "originalTitle": "The Expanse",
+      "localizedTitle": "",
+      "year": "2015–2022",
+      "firstYear": 2015,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.5,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt11247158",
+      "imdbId": "tt11247158",
+      "title": "The Legend of Vox Machina",
+      "originalTitle": "The Legend of Vox Machina",
+      "localizedTitle": "La leyenda de Vox Machina",
+      "year": "2022–",
+      "firstYear": 2022,
+      "genre": "Animación adulta",
+      "type": "series",
+      "rating": 8.4,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt33204697",
+      "imdbId": "tt33204697",
+      "title": "Secret Level",
+      "originalTitle": "Secret Level",
+      "localizedTitle": "",
+      "year": "2024–",
+      "firstYear": 2024,
+      "genre": "Animación adulta",
+      "type": "series",
+      "rating": 7.3,
+      "poster": ""
+    }
+  ]
 }

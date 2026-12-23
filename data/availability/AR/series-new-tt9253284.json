@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-faba988a-a9f5-45f2-a074-0775a7d6f67a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Andor",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/andor",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:20.087Z",
+  "itemId": "series-new-tt9253284",
+  "imdbId": "tt9253284",
+  "title": "Andor",
+  "year": "2022–2025",
+  "type": "series"
+}

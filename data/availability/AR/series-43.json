@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/a42fb42c-2f91-4f09-8ccc-4ea75d348792?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Silicon Valley",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/silicon-valley",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:08.988Z",
+  "itemId": "series-43",
+  "imdbId": null,
+  "title": "Silicon Valley",
+  "year": "2014–2019",
+  "type": "series"
+}

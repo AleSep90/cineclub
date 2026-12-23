@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80117552",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Ozark",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/ozark",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:12.390Z",
+  "itemId": "series-60",
+  "imdbId": null,
+  "title": "Ozark",
+  "year": "2017–2022",
+  "type": "series"
+}

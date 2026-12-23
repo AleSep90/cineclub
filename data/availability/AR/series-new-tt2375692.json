@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Lionsgate+ Amazon Channel",
+      "packageName": "Lionsgate+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04a68fdb-7b39-4f9a-b1fd-5dc57d6ab05b",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Velas negras",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/black-sails",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.425Z",
+  "itemId": "series-new-tt2375692",
+  "imdbId": "tt2375692",
+  "title": "Black Sails",
+  "year": "2014–2017",
+  "type": "series"
+}

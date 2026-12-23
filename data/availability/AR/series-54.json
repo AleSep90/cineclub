@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70285785",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f7ba-7328-4bc4-422f-a20ba2ad9584",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MGM+ Apple TV Channel",
+      "packageName": "MGM+ Apple TV Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MGM Plus Amazon Channel",
+      "packageName": "MGM Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.3aa9f7ba-7328-4bc4-422f-a20ba2ad9584",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Fargo",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/fargo",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:12.641Z",
+  "itemId": "series-54",
+  "imdbId": null,
+  "title": "Fargo",
+  "year": "2014–",
+  "type": "series"
+}

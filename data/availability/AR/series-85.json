@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/53a9678a-c84f-44ff-89af-7184571f7c31?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Newsroom",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-newsroom",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:18.095Z",
+  "itemId": "series-85",
+  "imdbId": null,
+  "title": "The Newsroom",
+  "year": "2012–2014",
+  "type": "series"
+}

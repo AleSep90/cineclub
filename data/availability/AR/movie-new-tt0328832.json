@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/51014550",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f78c-5361-7334-019a-c32374b24828",
+      "price": "3.400,00 ARS",
+      "priceValue": 3400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/the-animatrix/umc.cmc.4h6fc2rhmaw95u87x3mbdalw5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A575781229",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f78c-5361-7334-019a-c32374b24828",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/the-animatrix/umc.cmc.4h6fc2rhmaw95u87x3mbdalw5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A575781229",
+      "price": "13.003,91 ARS",
+      "priceValue": 13003.91,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Animatrix",
+  "matchedYear": 2003,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/animatrix",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:00.343Z",
+  "itemId": "movie-new-tt0328832",
+  "imdbId": "tt0328832",
+  "title": "The Animatrix",
+  "year": "2003",
+  "type": "movie"
+}

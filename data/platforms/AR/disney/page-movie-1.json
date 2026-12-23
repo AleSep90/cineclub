@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 7,
+  "total": 12,
   "items": [
     {
       "itemId": "movie-16",
@@ -69,6 +69,32 @@
       "poster": ""
     },
     {
+      "itemId": "movie-new-tt3659388",
+      "imdbId": "tt3659388",
+      "title": "The Martian",
+      "originalTitle": "The Martian",
+      "localizedTitle": "Misión rescate",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt2948356",
+      "imdbId": "tt2948356",
+      "title": "Zootopia",
+      "originalTitle": "Zootopia",
+      "localizedTitle": "",
+      "year": "2016",
+      "firstYear": 2016,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
       "itemId": "movie-56",
       "imdbId": null,
       "title": "Jojo Rabbit",
@@ -92,6 +118,45 @@
       "genre": "Crimen y misterio",
       "type": "movie",
       "rating": 7.9,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0181689",
+      "imdbId": "tt0181689",
+      "title": "Minority Report",
+      "originalTitle": "Minority Report",
+      "localizedTitle": "Sentencia previa",
+      "year": "2002",
+      "firstYear": 2002,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 7.6,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0265666",
+      "imdbId": "tt0265666",
+      "title": "The Royal Tenenbaums",
+      "originalTitle": "The Royal Tenenbaums",
+      "localizedTitle": "Los excéntricos Tenenbaum",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Comedia",
+      "type": "movie",
+      "rating": 7.6,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt36463894",
+      "imdbId": "tt36463894",
+      "title": "Predator: Killer of Killers",
+      "originalTitle": "Predator: Killer of Killers",
+      "localizedTitle": "Depredador: cazador de asesinos",
+      "year": "2025",
+      "firstYear": 2025,
+      "genre": "Acción y aventura",
+      "type": "movie",
+      "rating": 7.4,
       "poster": ""
     }
   ]

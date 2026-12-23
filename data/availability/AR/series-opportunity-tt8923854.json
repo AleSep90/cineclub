@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80198988",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Black Summer",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/black-summer",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.928Z",
+  "itemId": "series-opportunity-tt8923854",
+  "imdbId": "tt8923854",
+  "title": "Black Summer",
+  "year": "2019–2021",
+  "type": "series"
+}

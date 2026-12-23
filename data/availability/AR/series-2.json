@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-422f6dcc-226f-44e7-98d4-22de69b31cf3",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Mandalorian",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-mandalorian",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:02.999Z",
+  "itemId": "series-2",
+  "imdbId": null,
+  "title": "The Mandalorian",
+  "year": "2019–",
+  "type": "series"
+}

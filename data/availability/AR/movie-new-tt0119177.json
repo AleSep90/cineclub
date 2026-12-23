@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/b7f2170d-95b3-4f53-89be-38a731e8035e?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4a9f716-7ca9-21cd-5d86-18e79cb36d15",
+      "price": "400,00 ARS",
+      "priceValue": 400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/gattaca-experimento-genetico/umc.cmc.5ezqaeo0qqkflzp5ofr6s33ny?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A422669846",
+      "price": "8.106,14 ARS",
+      "priceValue": 8106.14,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.f4a9f716-7ca9-21cd-5d86-18e79cb36d15",
+      "price": "10.900,00 ARS",
+      "priceValue": 10900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/gattaca-experimento-genetico/umc.cmc.5ezqaeo0qqkflzp5ofr6s33ny?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A422669846",
+      "price": "21.101,96 ARS",
+      "priceValue": 21101.96,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Gattaca",
+  "matchedYear": 1997,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/gattaca",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:59.214Z",
+  "itemId": "movie-new-tt0119177",
+  "imdbId": "tt0119177",
+  "title": "Gattaca",
+  "year": "1997",
+  "type": "movie"
+}

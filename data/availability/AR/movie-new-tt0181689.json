@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Apple TV",
+      "packageName": "Apple TV",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar/movie/minority-report-sentencia-previa/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-d7a33237-f308-4e2f-b453-2f2b85cea651",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/20470237",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Amazon Channel",
+      "packageName": "Apple TV Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.cab96ec2-d16f-62b5-f6e6-aa10a07333a9",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4947b37c-a722-4e64-8d8e-e399b3b61ec2",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/minority-report-sentencia-previa/umc.cmc.4e8pvt0eezl2rnq71x4nx3atn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A573718569",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Minority Report: Sentencia previa",
+  "matchedYear": 2002,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/minority-report",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:59.374Z",
+  "itemId": "movie-new-tt0181689",
+  "imdbId": "tt0181689",
+  "title": "Minority Report",
+  "year": "2002",
+  "type": "movie"
+}

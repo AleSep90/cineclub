@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70264888",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Black Mirror",
+  "matchedYear": 2011,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/black-mirror",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:04.484Z",
+  "itemId": "series-16",
+  "imdbId": null,
+  "title": "Black Mirror",
+  "year": "2011–",
+  "type": "series"
+}

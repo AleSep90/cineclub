@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05a4b489-b151-49b2-8ce1-a6d109e02bf9",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Boys",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-boys",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:06.794Z",
+  "itemId": "series-28",
+  "imdbId": null,
+  "title": "The Boys",
+  "year": "2019–",
+  "type": "series"
+}

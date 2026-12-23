@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-9dc170da-85db-475d-9df4-6572f15ffb00",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/shows/this-is-us/video/ALVE01M33082RJEVFR6ZNYAVM0FST6/this-is-us-pilot?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/serie/52874490",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount Plus Apple TV channel",
+      "packageName": "Paramount Plus Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.da2a6238-8602-4e6b-b342-0fdf031efa54",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "This is Us",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/this-is-us",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:17.049Z",
+  "itemId": "series-88",
+  "imdbId": null,
+  "title": "This Is Us",
+  "year": "2016–2022",
+  "type": "series"
+}

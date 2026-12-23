@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Pluto TV",
+      "packageName": "Pluto TV",
+      "monetizationType": "ADS",
+      "url": "https://pluto.tv/on-demand/series/broadchurch-las-2/season/1/episode/episodio-1-2013-1-1-ptv3?utm_medium=deeplink&utm_source=justwatch",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Broadchurch",
+  "matchedYear": 2013,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/broadchurch",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:10.207Z",
+  "itemId": "series-52",
+  "imdbId": null,
+  "title": "Broadchurch",
+  "year": "2013–2017",
+  "type": "series"
+}

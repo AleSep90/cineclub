@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/serie/43475739",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "DIRECTV GO",
+      "packageName": "DIRECTV GO",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.directvgo.com/ar/serie/mare-of-easttown/6fcf0034-e89c-4f0d-8b72-466f47bfcc76?showBack=true",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/e2611e2e-a962-4a66-b493-10ebc3d8f79e?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Yegua de Easttown",
+  "matchedYear": 2021,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/mare-of-easttown",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:20.449Z",
+  "itemId": "series-new-tt10155688",
+  "imdbId": "tt10155688",
+  "title": "Mare of Easttown",
+  "year": "2021",
+  "type": "series"
+}

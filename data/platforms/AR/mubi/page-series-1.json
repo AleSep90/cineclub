@@ -1,6 +1,20 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 0,
-  "items": []
+  "total": 1,
+  "items": [
+    {
+      "itemId": "series-33",
+      "imdbId": null,
+      "title": "Twin Peaks",
+      "originalTitle": "Twin Peaks",
+      "localizedTitle": "",
+      "year": "1990–1991",
+      "firstYear": 1990,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    }
+  ]
 }

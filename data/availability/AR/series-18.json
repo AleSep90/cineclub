@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80100172",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Dark",
+  "matchedYear": 2017,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/dark",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:04.643Z",
+  "itemId": "series-18",
+  "imdbId": null,
+  "title": "Dark",
+  "year": "2017–2020",
+  "type": "series"
+}

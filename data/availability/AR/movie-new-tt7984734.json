@@ -1,0 +1,87 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d84ebe7-e6d5-45a1-b7a8-e04cf4c996dc",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/20194603",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MUBI",
+      "packageName": "MUBI",
+      "monetizationType": "FLATRATE",
+      "url": "https://mubi.com/films/the-lighthouse-2018",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MUBI Amazon Channel",
+      "packageName": "MUBI Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d84ebe7-e6d5-45a1-b7a8-e04cf4c996dc",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d84ebe7-e6d5-45a1-b7a8-e04cf4c996dc",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/el-faro/umc.cmc.2gh13feg8tcy7lr2fzv2q09b7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1502119197",
+      "price": "6.493,82 ARS",
+      "priceValue": 6493.82,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.4d84ebe7-e6d5-45a1-b7a8-e04cf4c996dc",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/el-faro/umc.cmc.2gh13feg8tcy7lr2fzv2q09b7?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1502119197",
+      "price": "13.003,91 ARS",
+      "priceValue": 13003.91,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El faro",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-faro",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:02.513Z",
+  "itemId": "movie-new-tt7984734",
+  "imdbId": "tt7984734",
+  "title": "The Lighthouse",
+  "year": "2019",
+  "type": "movie"
+}

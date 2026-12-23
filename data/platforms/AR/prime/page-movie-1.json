@@ -1,8 +1,21 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 6,
+  "total": 15,
   "items": [
+    {
+      "itemId": "movie-new-tt1832382",
+      "imdbId": "tt1832382",
+      "title": "A Separation",
+      "originalTitle": "A Separation",
+      "localizedTitle": "La separación",
+      "year": "2011",
+      "firstYear": 2011,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.3,
+      "poster": ""
+    },
     {
       "itemId": "movie-69",
       "imdbId": null,
@@ -12,6 +25,19 @@
       "year": "1995",
       "firstYear": 1995,
       "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.3,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt2106476",
+      "imdbId": "tt2106476",
+      "title": "The Hunt",
+      "originalTitle": "The Hunt",
+      "localizedTitle": "La cacería",
+      "year": "2012",
+      "firstYear": 2012,
+      "genre": "Drama",
       "type": "movie",
       "rating": 8.3,
       "poster": ""
@@ -27,6 +53,19 @@
       "genre": "Bélica e histórica",
       "type": "movie",
       "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt2024544",
+      "imdbId": "tt2024544",
+      "title": "12 Years a Slave",
+      "originalTitle": "12 Years a Slave",
+      "localizedTitle": "12 años de esclavitud",
+      "year": "2013",
+      "firstYear": 2013,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.1,
       "poster": ""
     },
     {
@@ -56,6 +95,71 @@
       "poster": ""
     },
     {
+      "itemId": "movie-new-tt0246578",
+      "imdbId": "tt0246578",
+      "title": "Donnie Darko",
+      "originalTitle": "Donnie Darko",
+      "localizedTitle": "",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1663202",
+      "imdbId": "tt1663202",
+      "title": "The Revenant",
+      "originalTitle": "The Revenant",
+      "localizedTitle": "El renacido",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0126029",
+      "imdbId": "tt0126029",
+      "title": "Shrek",
+      "originalTitle": "Shrek",
+      "localizedTitle": "",
+      "year": "2001",
+      "firstYear": 2001,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 7.9,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1596363",
+      "imdbId": "tt1596363",
+      "title": "The Big Short",
+      "originalTitle": "The Big Short",
+      "localizedTitle": "La gran apuesta",
+      "year": "2015",
+      "firstYear": 2015,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt10370710",
+      "imdbId": "tt10370710",
+      "title": "The Worst Person in the World",
+      "originalTitle": "The Worst Person in the World",
+      "localizedTitle": "La peor persona del mundo",
+      "year": "2021",
+      "firstYear": 2021,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.7,
+      "poster": ""
+    },
+    {
       "itemId": "movie-100",
       "imdbId": null,
       "title": "Moonlight",
@@ -64,6 +168,19 @@
       "year": "2016",
       "firstYear": 2016,
       "genre": "Drama",
+      "type": "movie",
+      "rating": 7.4,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt7984734",
+      "imdbId": "tt7984734",
+      "title": "The Lighthouse",
+      "originalTitle": "The Lighthouse",
+      "localizedTitle": "El faro",
+      "year": "2019",
+      "firstYear": 2019,
+      "genre": "Terror y suspenso",
       "type": "movie",
       "rating": 7.4,
       "poster": ""

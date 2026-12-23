@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Paramount Plus",
+      "packageName": "Paramount Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.paramountplus.com/movies/there-will-be-blood/MHTjAc5E8FquLtHRNL_T7AUM33Voq__N?searchReferral=&amp;utm_source=publisher",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/48955301",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Paramount+ Amazon Channel",
+      "packageName": "Paramount+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c315b6c4-ab14-41c2-afbe-84873b3e00cc",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c315b6c4-ab14-41c2-afbe-84873b3e00cc",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/there-will-be-blood/umc.cmc.45s5e33zqu277lcdym5taili?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520774222",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c315b6c4-ab14-41c2-afbe-84873b3e00cc",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/there-will-be-blood/umc.cmc.45s5e33zqu277lcdym5taili?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520774222",
+      "price": "16.228,53 ARS",
+      "priceValue": 16228.53,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Pozos de ambición",
+  "matchedYear": 2007,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/pozos-de-ambicion",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:57.387Z",
+  "itemId": "movie-new-tt0469494",
+  "imdbId": "tt0469494",
+  "title": "There Will Be Blood",
+  "year": "2007",
+  "type": "movie"
+}

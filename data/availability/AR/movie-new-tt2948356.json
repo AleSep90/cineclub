@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-ee6e9e33-4b25-443f-8431-9c6eeeca0dc2",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Zootrópolis",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/zootropolis",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:59.533Z",
+  "itemId": "movie-new-tt2948356",
+  "imdbId": "tt2948356",
+  "title": "Zootopia",
+  "year": "2016",
+  "type": "movie"
+}

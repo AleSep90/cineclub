@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.84eff34d-c0f6-434d-ac5f-46a9ec27b1dc",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La caza",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/la-caza-2012",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:00.830Z",
+  "itemId": "movie-new-tt2106476",
+  "imdbId": "tt2106476",
+  "title": "The Hunt",
+  "year": "2012",
+  "type": "movie"
+}

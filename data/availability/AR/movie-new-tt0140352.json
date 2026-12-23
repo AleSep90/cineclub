@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/4991814",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El dilema",
+  "matchedYear": 1999,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-dilema-the-insider",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:02.166Z",
+  "itemId": "movie-new-tt0140352",
+  "imdbId": "tt0140352",
+  "title": "The Insider",
+  "year": "1999",
+  "type": "movie"
+}

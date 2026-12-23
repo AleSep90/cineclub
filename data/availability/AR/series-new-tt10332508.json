@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/81e56a75-cd48-41d8-a97b-26c9071581fb?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Primal",
+  "matchedYear": 2019,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/primal",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:21.327Z",
+  "itemId": "series-new-tt10332508",
+  "imdbId": "tt10332508",
+  "title": "Primal",
+  "year": "2019–",
+  "type": "series"
+}

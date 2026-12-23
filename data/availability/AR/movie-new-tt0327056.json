@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/6f98fbeb-3bd5-4685-87b5-2a3c63119c11?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23b6196e-2169-4a67-80db-fd718b4bca97",
+      "price": "3.400,00 ARS",
+      "priceValue": 3400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/rio-mistico/umc.cmc.283gpo45xzl57fp4tsgjiqbgk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A540717367",
+      "price": "6.481,66 ARS",
+      "priceValue": 6481.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.23b6196e-2169-4a67-80db-fd718b4bca97",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/rio-mistico/umc.cmc.283gpo45xzl57fp4tsgjiqbgk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A540717367",
+      "price": "12.979,57 ARS",
+      "priceValue": 12979.57,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Río místico",
+  "matchedYear": 2003,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/mystic-river",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:34:57.710Z",
+  "itemId": "movie-new-tt0327056",
+  "imdbId": "tt0327056",
+  "title": "Mystic River",
+  "year": "2003",
+  "type": "movie"
+}

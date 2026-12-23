@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.8944b97e-0dac-4af6-9343-fd9014786a6a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La leyenda de Vox Machina",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-legend-of-vox-machina",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:23.220Z",
+  "itemId": "series-new-tt11247158",
+  "imdbId": "tt11247158",
+  "title": "The Legend of Vox Machina",
+  "year": "2022–",
+  "type": "series"
+}

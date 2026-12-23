@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/464fd65a-b295-499a-b3c6-a77238d1ecd5?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Knick",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-knick",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:23.860Z",
+  "itemId": "series-new-tt3824458",
+  "imdbId": "tt3824458",
+  "title": "The Knick",
+  "year": "2014–2015",
+  "type": "series"
+}

@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-8168295d-636e-42a5-95fa-865ab3fd21d5",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Lionsgate+ Amazon Channel",
+      "packageName": "Lionsgate+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.195aaefc-b27c-4346-9fc1-f25bfe3cff9a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": " Mad Men",
+  "matchedYear": 2007,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/mad-men",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:16.107Z",
+  "itemId": "series-80",
+  "imdbId": null,
+  "title": "Mad Men",
+  "year": "2007–2015",
+  "type": "series"
+}

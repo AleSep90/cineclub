@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-5422a5f9-e4f1-475e-9217-65e8249388d0",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Shogun",
+  "matchedYear": 2024,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/shogun-2024",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:19.748Z",
+  "itemId": "series-new-tt2788316",
+  "imdbId": "tt2788316",
+  "title": "Shogun",
+  "year": "2024–2026",
+  "type": "series"
+}

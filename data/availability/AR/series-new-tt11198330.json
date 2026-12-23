@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/847404c3-4390-4195-bf4b-465a8935fd04?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/serie/45900985",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "La casa del dragón",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/la-casa-del-dragon",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:21.645Z",
+  "itemId": "series-new-tt11198330",
+  "imdbId": "tt11198330",
+  "title": "House of the Dragon",
+  "year": "2022–",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.1ad7d08f-1403-43ef-bce4-cd0b47c1c80e",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El nivel secreto",
+  "matchedYear": 2024,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/secret-level",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:20.772Z",
+  "itemId": "series-new-tt33204697",
+  "imdbId": "tt33204697",
+  "title": "Secret Level",
+  "year": "2024–",
+  "type": "series"
+}

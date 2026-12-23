@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/8ec8fe58-6939-46a8-8307-082505317869?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El tercer día",
+  "matchedYear": 2020,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/el-tercer-dia",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:18.942Z",
+  "itemId": "series-opportunity-tt10482370",
+  "imdbId": "tt10482370",
+  "title": "The Third Day",
+  "year": "2020",
+  "type": "series"
+}

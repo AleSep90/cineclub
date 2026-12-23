@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/12387911",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Escondidos en Brujas",
+  "matchedYear": 2008,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/escondidos-en-brujas",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:01.333Z",
+  "itemId": "movie-new-tt0780536",
+  "imdbId": "tt0780536",
+  "title": "In Bruges",
+  "year": "2008",
+  "type": "movie"
+}

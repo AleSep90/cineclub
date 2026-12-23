@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Sony One Amazon Channel",
+      "packageName": "Sony One Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.15055961-1765-4ce7-9235-19943585a4a8",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Schitt's Creek",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/schitts-creek",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-23T07:35:08.829Z",
+  "itemId": "series-42",
+  "imdbId": null,
+  "title": "Schitt's Creek",
+  "year": "2015–2020",
+  "type": "series"
+}

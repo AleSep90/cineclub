@@ -6,6 +6,7 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="#101521" name="theme-color"/>
 <meta name="referrer" content="strict-origin-when-cross-origin"/>
+<meta name="cineclub-build" content="2026-12-23-platforms-youtube-es-v4"/>
 <title>Cineclub — Explorador de películas y series</title>
 <style>
 :root{--bg:#0b1018;--panel:#121b29;--panel2:#172235;--line:#29364b;--text:#f5f7fb;--muted:#a7b2c5;--gold:#f2c46d;--cyan:#7ed6d1;--red:#ed9b93;--shadow:0 20px 60px rgba(0,0,0,.32);--radius:22px}
@@ -440,7 +441,7 @@ body{background:#05070b!important}
 <section aria-live="polite" class="catalog-grid" id="catalogGrid"></section>
 </main>
 <footer>
-<span>Las portadas, fondos, sinopsis y galerías se consultan en línea. Los trailers se muestran en el reproductor de cada ficha cuando el proveedor permite incrustarlos.</span>
+<span>Las portadas, fondos, sinopsis y galerías se consultan en línea. Los trailers de YouTube se reproducen dentro de cada ficha mediante el reproductor oficial en HTTPS.</span>
 <span>El catálogo conserva los títulos importados y suma novedades indexadas por Cinemeta. La carga de contenido multimedia depende de los servicios externos.</span>
 </footer>
 </div>
@@ -464,14 +465,14 @@ body{background:#05070b!important}
 <div>
 <section class="detail-section"><h3>Sinopsis</h3><p class="synopsis" id="detailSynopsis"><span class="loading-line">Buscando descripción…</span></p></section>
 <section aria-label="Disponibilidad en plataformas" class="detail-section availability-box">
-<div class="availability-info">La consulta se realiza directamente en el catálogo público de JustWatch, sin clave API. Las ofertas se muestran dentro de esta ficha y se separan por suscripción base, canal adicional, gratis, alquiler y compra. Si JustWatch no encuentra el título o no responde, vas a tener una búsqueda de Google como respaldo.</div>
+<div class="availability-info">La disponibilidad se consulta automáticamente al abrir esta ficha. El botón solo sirve para repetir la consulta si los datos parecen incorrectos o desactualizados. Las ofertas se muestran dentro de esta ficha y se separan por suscripción base, canal adicional, gratis, alquiler y compra. Si JustWatch no encuentra el título o no responde, vas a tener una búsqueda de Google como respaldo.</div>
 <div class="availability-toolbar">
 <div class="field"><label for="availabilityCountry">País de disponibilidad</label><select id="availabilityCountry"><option selected="" value="AR">Argentina</option><option value="UY">Uruguay</option><option value="CL">Chile</option><option value="MX">México</option><option value="ES">España</option></select></div>
-<button class="availability-btn" id="updateAvailability" type="button">↻ ACTUALIZAR PLATAFORMAS</button>
+<button class="availability-btn" id="updateAvailability" type="button">↻ ACTUALIZAR DISPONIBILIDAD</button>
 </div>
-<div aria-live="polite" class="availability-status" id="availabilityStatus">La disponibilidad aparecerá acá, dentro de esta ficha.</div>
+<div aria-live="polite" class="availability-status" id="availabilityStatus">Consultando automáticamente la disponibilidad para este título…</div>
 <div class="availability-groups" id="availabilityResults"></div>
-<div class="availability-foot">Fuente principal: catálogo público de JustWatch, sin clave API. Si no hay coincidencia u ofertas, podés buscar disponibilidad en Google desde esta misma ficha. Las modalidades se separan en suscripción base, canal adicional, gratis, alquiler y compra.</div>
+<div class="availability-foot">Fuente principal: catálogo público de JustWatch. Cada oferta enlaza con el título en la plataforma cuando JustWatch proporciona un enlace directo. Si no hay coincidencia u ofertas, podés buscar disponibilidad en Google desde esta misma ficha. Las modalidades se separan en suscripción base, canal adicional, gratis, alquiler y compra.</div>
 </section>
 <section class="detail-section"><h3>Información y enlaces</h3><div class="detail-actions" id="detailActions"></div><div class="meta-extra" id="detailExtra"></div></section>
 </div>
@@ -489,7 +490,9 @@ body{background:#05070b!important}
   const DATA = JSON.parse(document.getElementById('catalog-data').textContent);
   const CINEMETA = 'https://v3-cinemeta.strem.io';
   const $ = (id) => document.getElementById(id);
-  const DYNAMIC_KEY = 'cineclub-dynamic-titles-v2';
+  const DYNAMIC_KEY = 'cineclub-dynamic-titles-v4';
+  const OPPORTUNITY_CHECKED_KEY = 'cineclub-opportunity-checked-v1';
+  const HISTORIC_SCAN_KEY = 'cineclub-historic-scan-year-v1';
   const seenKey = 'cineclub-roulette-seen-v1';
   const ratingThreshold = { movie: 6.0, series: 6.7 };
   let dynamicItems = [];
@@ -498,8 +501,10 @@ body{background:#05070b!important}
   dynamicItems = dynamicItems.filter(item => {
     if (!item || !['movie','series'].includes(item.type) || !/^tt\d+$/.test(item.imdbId || '')) return false;
     const yr = Number(item.firstYear || (String(item.year || '').match(/(19|20)\d{2}/) || [])[0]);
-    const rating = Number(item.imdbRating);
-    return yr >= 1990 && yr <= new Date().getFullYear() && Number.isFinite(rating) && rating >= ratingThreshold[item.type];
+    const rating = Number(item.imdbRating ?? item.rating);
+    const mainPick = Number.isFinite(rating) && rating >= ratingThreshold[item.type];
+    const opportunityPick = !!item.opportunity && Number.isFinite(rating) && rating >= 5.5 && rating < ratingThreshold[item.type] && Array.isArray(item.positiveReceptionEvidence) && item.positiveReceptionEvidence.length > 0;
+    return yr >= 1990 && yr <= new Date().getFullYear() && (mainPick || opportunityPick);
   });
   let ALL = [...DATA.movies, ...DATA.series, ...dynamicItems];
   const state = { type: 'all', genre: 'all', decade: 'all', sort: 'rating', activeDetail: null, detailToken: 0, detailHistoryPushed: false };
@@ -518,26 +523,68 @@ body{background:#05070b!important}
   let posterObserver = null;
   const availabilityState = { token: 0 };
   const JUSTWATCH_GRAPHQL = 'https://apis.justwatch.com/graphql';
-  const JUSTWATCH_SEARCH_QUERY = `query GetSearchTitles(
-    $searchTitlesFilter: TitleFilter!,
-    $country: Country!,
-    $language: Language!,
-    $first: Int!,
-    $formatOfferIcon: ImageFormat,
-    $filter: OfferFilter!,
-    $offset: Int = 0
-  ) {
-    popularTitles(country: $country, filter: $searchTitlesFilter, first: $first, sortBy: POPULAR, sortRandomSeed: 0, offset: $offset) {
-      edges { node {
-        id objectType
-        content(country: $country, language: $language) { title originalReleaseYear fullPath externalIds { imdbId tmdbId } }
-        offers(country: $country, platform: WEB, filter: $filter) {
-          id monetizationType presentationType retailPrice(language: $language) retailPriceValue currency standardWebURL
-          package { id packageId clearName technicalName shortName slug monetizationTypes icon(profile: S100, format: $formatOfferIcon) }
+  const JUSTWATCH_SEARCH_QUERY = `
+    query GetSearchTitles(
+      $searchTitlesFilter: TitleFilter!,
+      $country: Country!,
+      $language: Language!,
+      $first: Int!,
+      $formatPoster: ImageFormat,
+      $formatOfferIcon: ImageFormat,
+      $profile: PosterProfile,
+      $backdropProfile: BackdropProfile,
+      $filter: OfferFilter!,
+      $offset: Int = 0
+    ) {
+      popularTitles(
+        country: $country,
+        filter: $searchTitlesFilter,
+        first: $first,
+        sortBy: POPULAR,
+        sortRandomSeed: 0,
+        offset: $offset
+      ) {
+        edges {
+          cursor
+          node { ...TitleDetails }
         }
-      } }
+        pageInfo { hasNextPage endCursor }
+      }
     }
-  }`;
+
+    fragment PackageDetails on Package {
+      id packageId clearName technicalName shortName slug monetizationTypes
+      icon(profile: S100, format: $formatOfferIcon)
+    }
+
+    fragment TitleOffer on Offer {
+      id monetizationType presentationType
+      retailPrice(language: $language)
+      retailPriceValue currency lastChangeRetailPriceValue type standardWebURL
+      elementCount availableTo subtitleLanguages videoTechnology audioTechnology audioLanguages
+      package { ...PackageDetails }
+    }
+
+    fragment TitleDetails on MovieOrShowOrSeasonOrEpisode {
+      id objectId objectType
+      content(country: $country, language: $language) {
+        title originalReleaseYear originalReleaseDate runtime shortDescription
+        ... on MovieOrShowContent {
+          fullPath ageCertification
+          posterUrl(profile: $profile, format: $formatPoster)
+          backdrops(profile: $backdropProfile, format: $formatPoster) { backdropUrl }
+          genres { shortName technicalName }
+          externalIds { imdbId tmdbId }
+          scoring {
+            imdbScore imdbVotes tmdbPopularity tmdbScore tomatoMeter certifiedFresh jwRating
+          }
+        }
+        ... on SeasonContent { seasonNumber }
+        ... on EpisodeContent { seasonNumber episodeNumber }
+      }
+      offers(country: $country, platform: WEB, filter: $filter) { ...TitleOffer }
+    }
+  `;
   const COUNTRY_SLUGS = { AR:'ar', UY:'uy', CL:'cl', MX:'mx', ES:'es' };
 
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -614,11 +661,175 @@ body{background:#05070b!important}
     'the core':'El núcleo','jennifers body':'Diabólica tentación','revolution':'Revolución',
     'under the dome':'Bajo el domo','the purge':'La purga'
   };
+  const EXTRA_LOCAL_TITLE_OVERRIDES = {
+    'nuremberg':'Núremberg',
+    'dune part two':'Duna: Parte dos',
+    'the glory':'La gloria',
+    'squid game':'El juego del calamar',
+    'the queens gambit':'Gambito de dama',
+    'demon slayer kimetsu no yaiba the movie mugen train':'Guardianes de la noche: Tren infinito',
+    'my octopus teacher':'Mi maestro el pulpo',
+    'the father':'El padre',
+    'our planet':'Nuestro planeta',
+    'jojo rabbit':'Jojo Rabbit: Una noche en el fin del mundo',
+    'midsommar':'Midsommar: El terror no espera la noche',
+    'the handmaids tale':'El cuento de la criada',
+    'planet earth ii':'Planeta Tierra II',
+    'blue planet ii':'Planeta azul II',
+    'the last of us':'The Last of Us',
+    'the boys':'The Boys',
+    'the mandalorian':'The Mandalorian',
+    'the crown':'The Crown',
+    'stranger things':'Stranger Things',
+    'steel ball run jojos bizarre adventure':"JoJo's Bizarre Adventure: Steel Ball Run",
+    'avengers doomsday':'Avengers: Doomsday',
+    'the bourne identity':'Identidad desconocida',
+    'the raid redemption':'La redada',
+    'finding nemo':'Buscando a Nemo',
+    'how to train your dragon':'Cómo entrenar a tu dragón',
+    'inside out':'Intensa-Mente',
+    'princess mononoke':'La princesa Mononoke',
+    'spider man across the spider verse':'Spider-Man: A través del Spider-Verso',
+    'spider man into the spider verse':'Spider-Man: Un nuevo universo',
+    'spirited away':'El viaje de Chihiro',
+    'the incredibles':'Los increíbles',
+    'the lion king':'El rey león',
+    'up':'Up: Una aventura de altura',
+    'your name':'Your Name',
+    'saving private ryan':'Rescatando al soldado Ryan',
+    'arrival':'La llegada',
+    'children of men':'Hijos de los hombres',
+    'district 9':'Sector 9',
+    'dune part two':'Duna: Parte dos',
+    'edge of tomorrow':'Al filo del mañana',
+    'eternal sunshine of the spotless mind':'Eterno resplandor de una mente sin recuerdos',
+    'everything everywhere all at once':'Todo en todas partes al mismo tiempo',
+    'her':'Ella',
+    'inception':'El origen',
+    'interstellar':'Interestelar',
+    'source code':'8 minutos antes de morir',
+    'the fifth element':'El quinto elemento',
+    'amelie':'El fabuloso destino de Amélie Poulain',
+    'groundhog day':'El día de la marmota',
+    'little miss sunshine':'Pequeña Miss Sunshine',
+    'superbad':'Supercool',
+    'the big lebowski':'El gran Lebowski',
+    'the grand budapest hotel':'El gran hotel Budapest',
+    'the hangover':'¿Qué pasó ayer?',
+    'the intouchables':'Amigos intocables',
+    'the truman show':'El show de Truman',
+    'the wolf of wall street':'El lobo de Wall Street',
+    'gone girl':'Perdida',
+    'goodfellas':'Buenos muchachos',
+    'heat':'Fuego contra fuego',
+    'la confidential':'Los Ángeles al desnudo',
+    'memento':'Amnesia',
+    'memories of murder':'Crónica de un asesino en serie',
+    'no country for old men':'Sin lugar para los débiles',
+    'parasite':'Parásitos',
+    'prisoners':'Prisioneros',
+    'pulp fiction':'Tiempos violentos',
+    'se7en':'Seven: Los siete pecados capitales',
+    'shutter island':'La isla siniestra',
+    'the departed':'Los infiltrados',
+    'the prestige':'El gran truco',
+    'the silence of the lambs':'El silencio de los inocentes',
+    'the usual suspects':'Los sospechosos de siempre',
+    'unforgiven':'Los imperdonables',
+    'zodiac':'Zodíaco',
+    'march of the penguins':'La marcha de los pingüinos',
+    'my octopus teacher':'Mi maestro el pulpo',
+    'the act of killing':'El acto de matar',
+    'boyhood':'Boyhood: Momentos de una vida',
+    'life is beautiful':'La vida es bella',
+    'manchester by the sea':'Manchester junto al mar',
+    'moonlight':'Luz de luna',
+    'room':'La habitación',
+    'spotlight':'En primera plana',
+    'the curious case of benjamin button':'El curioso caso de Benjamin Button',
+    'the father':'El padre',
+    'the imitation game':'El código enigma',
+    'the kings speech':'El discurso del rey',
+    'the pianist':'El pianista',
+    'the pursuit of happyness':'En busca de la felicidad',
+    'the social network':'Red social',
+    'the whale':'La ballena',
+    '500 days of summer':'500 días con ella',
+    'about time':'Cuestión de tiempo',
+    'atonement':'Expiación, deseo y pecado',
+    'before sunrise':'Antes del amanecer',
+    'before sunset':'Antes del atardecer',
+    'pride prejudice':'Orgullo y prejuicio',
+    '28 days later':'Exterminio',
+    'a quiet place':'Un lugar en silencio',
+    'deep blue sea':'Alerta en lo profundo',
+    'get out':'¡Huye!',
+    'hereditary':'El legado del diablo',
+    'it follows':'Está detrás de ti',
+    'scream':'Scream: Grita antes de morir',
+    'shaun of the dead':'El desesperar de los muertos',
+    'the conjuring':'El conjuro',
+    'the others':'Los otros',
+    'the witch':'La bruja',
+    'train to busan':'Invasión zombie',
+    'the core':'El núcleo',
+    'jennifers body':'Diabólica tentación',
+    'spartacus':'Espartaco',
+    'vikings':'Vikingos',
+    'attack on titan':'Ataque a los titanes',
+    'avatar the last airbender':'Avatar: La leyenda de Aang',
+    'invincible':'Invencible',
+    'rick and morty':'Rick y Morty',
+    'buffy the vampire slayer':'Buffy, la cazavampiros',
+    'game of thrones':'Juego de tronos',
+    'severance':'Separación',
+    'supernatural':'Sobrenatural',
+    'the expanse':'La expansión',
+    'the haunting of hill house':'La maldición de Hill House',
+    'the x files':'Los expedientes secretos X',
+    'brooklyn nine nine':'Brooklyn Nine-Nine',
+    'schitts creek':"Schitt's Creek: Bienvenidos a Schitt's Creek",
+    'the bear':'El oso',
+    'the marvelous mrs maisel':'La maravillosa Sra. Maisel',
+    'boardwalk empire':'El imperio del contrabando',
+    'line of duty':'Línea de deber',
+    'mindhunter':'Cazador de mentes',
+    'the americans':'Los americanos',
+    'the night of':'La noche de',
+    'the shield':'El escudo',
+    'the sopranos':'Los Soprano',
+    'the wire':'Bajo escucha',
+    'blue planet ii':'Planeta azul II',
+    'cosmos a spacetime odyssey':'Cosmos: Una odisea en el espacio-tiempo',
+    'our planet':'Nuestro planeta',
+    'planet earth':'Planeta Tierra',
+    'planet earth ii':'Planeta Tierra II',
+    'band of brothers':'Hermanos de sangre',
+    'six feet under':'A dos metros bajo tierra',
+    'the crown':'The Crown (La corona)',
+    'the handmaids tale':'El cuento de la criada',
+    'the newsroom':'La sala de redacción',
+    'the walking dead':'The Walking Dead (Los muertos vivientes)',
+    'the west wing':'El ala oeste de la Casa Blanca',
+    'this is us':'Así somos',
+    'squid game':'El juego del calamar',
+    'the glory':'La gloria',
+    'extant':'Extant',
+    'revolution':'Revolución',
+    'roswell new mexico':'Roswell, Nuevo México',
+    'the mist':'La niebla',
+    'under the dome':'Bajo el domo',
+    '7th heaven':'Siete en el paraíso',
+    'the purge':'La purga',
+    'the rain':'La lluvia'
+  };
   function displayTitle(item) {
     const original = String(item?.originalTitle || item?.title || '').trim();
     // Se prioriza el nombre localizado devuelto para el país/idioma seleccionado.
     // El diccionario local queda como respaldo cuando no hay metadatos online.
-    const local = String(item?.localizedTitle || LOCAL_TITLE_OVERRIDES[norm(original)] || original).trim();
+    const mappedLocal = LOCAL_TITLE_OVERRIDES[norm(original)] || EXTRA_LOCAL_TITLE_OVERRIDES[norm(original)];
+    const metadataLocal = String(item?.localizedTitle || '').trim();
+    const local = String(mappedLocal || (metadataLocal && norm(metadataLocal) !== norm(original) ? metadataLocal : original)).trim();
     return local && original && norm(local) !== norm(original) ? `${local} (${original})` : (local || original);
   }
   const firstYear = (item) => item.firstYear || Number((String(item.year).match(/(19|20)\d{2}/) || [])[0]) || null;
@@ -931,7 +1142,7 @@ body{background:#05070b!important}
     try {
       const response = await fetch(JUSTWATCH_GRAPHQL, {
         method: 'POST', mode: 'cors', referrerPolicy: 'strict-origin-when-cross-origin',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ operationName: 'GetSearchTitles', query, variables }),
         signal: controller.signal
       });
@@ -946,7 +1157,9 @@ body{background:#05070b!important}
     return [...new Set([
       item.title, item.originalTitle, item.localizedTitle,
       LOCAL_TITLE_OVERRIDES[norm(item.title)],
-      LOCAL_TITLE_OVERRIDES[norm(item.originalTitle)]
+      EXTRA_LOCAL_TITLE_OVERRIDES[norm(item.title)],
+      LOCAL_TITLE_OVERRIDES[norm(item.originalTitle)],
+      EXTRA_LOCAL_TITLE_OVERRIDES[norm(item.originalTitle)]
     ].filter(Boolean).map(value => String(value).trim()).filter(Boolean))];
   }
 
@@ -962,12 +1175,21 @@ body{background:#05070b!important}
       for (const withYear of [true, false]) {
         const variables = {
           searchTitlesFilter: {
-            searchQuery: queryTitle, packages: null, includeTitlesWithoutUrl: true,
+            searchQuery: queryTitle,
+            packages: null,
+            includeTitlesWithoutUrl: true,
             objectTypes: [expectedType],
-            releaseYear: withYear && expectedYear ? { min: expectedYear, max: expectedYear } : null
+            releaseYear: withYear && expectedYear ? { min: expectedYear, max: expectedYear } : {}
           },
-          country, language: 'es', first: 20, offset: 0,
-          formatOfferIcon: 'PNG', filter: { bestOnly: false }
+          country: String(country || 'AR').toUpperCase(),
+          language: 'es',
+          first: 20,
+          offset: 0,
+          formatPoster: 'JPG',
+          formatOfferIcon: 'PNG',
+          profile: 'S718',
+          backdropProfile: 'S1920',
+          filter: { bestOnly: false }
         };
         const data = await justWatchGraphQL(JUSTWATCH_SEARCH_QUERY, variables);
         const edges = data?.popularTitles?.edges || [];
@@ -980,9 +1202,9 @@ body{background:#05070b!important}
         const likelyExact = [...candidatesById.values()].some(({node,content}) => {
           const typeOk = String(node.objectType || '').toUpperCase() === expectedType;
           const resultYear = Number(content.originalReleaseYear || 0);
+          const imdbOk = !!expectedImdb && content.externalIds?.imdbId === expectedImdb;
           const yearOk = !expectedYear || resultYear === expectedYear || imdbOk;
           const titleOk = variants.some(value => norm(value) === norm(content.title || ''));
-          const imdbOk = !!expectedImdb && content.externalIds?.imdbId === expectedImdb;
           return typeOk && yearOk && (titleOk || imdbOk);
         });
         if (likelyExact) break;
@@ -990,9 +1212,9 @@ body{background:#05070b!important}
       if ([...candidatesById.values()].some(({node,content}) => {
         const typeOk = String(node.objectType || '').toUpperCase() === expectedType;
         const resultYear = Number(content.originalReleaseYear || 0);
+        const imdbOk = !!expectedImdb && content.externalIds?.imdbId === expectedImdb;
         const yearOk = !expectedYear || resultYear === expectedYear || imdbOk;
         const titleOk = variants.some(value => norm(value) === norm(content.title || ''));
-        const imdbOk = !!expectedImdb && content.externalIds?.imdbId === expectedImdb;
         return typeOk && yearOk && (titleOk || imdbOk);
       })) break;
     }
@@ -1033,6 +1255,7 @@ body{background:#05070b!important}
       matchedTitle:best.content.title || displayTitle(item),
       year:best.content.originalReleaseYear || expectedYear || null,
       offers:[...uniqueOffers.values()],
+      scoring: best.content.scoring || null,
       url:titleUrl,
       googleUrl:googleAvailabilityUrl(item,country)
     };
@@ -1055,6 +1278,13 @@ body{background:#05070b!important}
     return '';
   }
 
+  function safeOfferHref(value, fallback) {
+    try {
+      const url = new URL(String(value || ''));
+      return ['https:', 'http:'].includes(url.protocol) ? url.href : fallback;
+    } catch (_) { return fallback; }
+  }
+
   function justWatchOfferMarkup(offer,item,titleUrl) {
     const pkg = offer.package || {};
     const provider = pkg.clearName || pkg.shortName || pkg.technicalName || 'Plataforma';
@@ -1072,8 +1302,11 @@ body{background:#05070b!important}
     else if (monetization === 'RENT') detail = `Requiere pagar un alquiler.${price ? ` Precio informado: ${price}.` : ''}`;
     else if (monetization === 'BUY') detail = `Requiere comprar el título.${price ? ` Precio informado: ${price}.` : ''}`;
     else if (price && ['FLATRATE','SUBSCRIPTION'].includes(monetization)) detail = `Precio indicado por JustWatch: ${price}.`;
-    const href = offer.standardWebURL || titleUrl || justWatchSearchUrl(item,$('availabilityCountry').value || 'AR');
-    return `<div class="offer-row"><div class="offer-main"><div class="offer-provider">${esc(provider)}</div>${detail ? `<div class="offer-detail">${esc(detail)}</div>` : ''}<span class="offer-kind">${esc(kind)}</span></div><a class="offer-link" href="${esc(href)}" target="_blank" rel="noopener">VER OFERTA ↗</a></div>`;
+    const fallback = titleUrl || justWatchSearchUrl(item,$('availabilityCountry').value || 'AR');
+    const direct = safeOfferHref(offer.standardWebURL, fallback);
+    const hasDirect = direct !== fallback;
+    const action = hasDirect ? `IR A ${provider}` : 'VER EN JUSTWATCH';
+    return `<div class="offer-row"><div class="offer-main"><div class="offer-provider">${esc(provider)}</div>${detail ? `<div class="offer-detail">${esc(detail)}</div>` : ''}<span class="offer-kind">${esc(kind)}</span></div><a class="offer-link" href="${esc(direct)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(action)} para ${esc(displayTitle(item))}">${esc(action)} ↗</a></div>`;
   }
 
   function availabilityFallbackLinks(item,country,justWatchUrl='') {
@@ -1130,12 +1363,14 @@ body{background:#05070b!important}
       renderJustWatchAvailability(item,result,country);
     } catch (error) {
       if (token !== availabilityState.token || state.activeDetail?.id !== item.id) return;
-      $('availabilityStatus').textContent = 'JustWatch no respondió o el navegador bloqueó la consulta directa. No se muestran plataformas sin verificar.';
-      $('availabilityResults').innerHTML = `<div class="availability-empty">No se pudo conectar con el catálogo público de JustWatch. Podés intentar nuevamente o buscar la disponibilidad en Google.</div>${availabilityFallbackLinks(item,country)}`;
+      console.warn('[Cineclub] Error al consultar JustWatch:', error);
+      const detail = String(error?.message || 'Error de conexión').slice(0, 220);
+      $('availabilityStatus').textContent = `No se pudo completar la consulta de JustWatch: ${detail}`;
+      $('availabilityResults').innerHTML = `<div class="availability-empty">La consulta de disponibilidad falló. No mostramos plataformas sin verificar. Podés reintentar o usar la búsqueda alternativa.</div>${availabilityFallbackLinks(item,country)}`;
     } finally {
       if (token === availabilityState.token) {
         button.disabled = false;
-        button.textContent = '↻ ACTUALIZAR PLATAFORMAS';
+        button.textContent = '↻ ACTUALIZAR DISPONIBILIDAD';
       }
     }
   }
@@ -1151,6 +1386,103 @@ body{background:#05070b!important}
     const bb = new Set(b.split(' ').filter(Boolean));
     const inter = [...aa].filter(x => bb.has(x)).length;
     return inter / Math.max(aa.size, bb.size, 1);
+  }
+
+
+  const SPANISH_TITLE_CACHE_KEY = 'cineclub-spanish-title-cache-v3';
+  let spanishTitleCache = {};
+  try { spanishTitleCache = JSON.parse(localStorage.getItem(SPANISH_TITLE_CACHE_KEY) || '{}') || {}; } catch (_) { spanishTitleCache = {}; }
+
+  async function resolveSpanishTitle(item) {
+    if (!item) return '';
+    const original = String(item.originalTitle || item.title || '').trim();
+    const mapped = LOCAL_TITLE_OVERRIDES[norm(original)] || EXTRA_LOCAL_TITLE_OVERRIDES[norm(original)];
+    if (mapped) return displayTitle(item);
+    const existing = String(item.localizedTitle || '').trim();
+    if (existing && norm(existing) !== norm(original) && looksSpanish(existing)) return displayTitle(item);
+    if (!original || looksSpanish(original)) return displayTitle(item);
+
+    const cacheKey = `${item.type}|${norm(original)}|${firstYear(item) || ''}`;
+    if (Object.prototype.hasOwnProperty.call(spanishTitleCache, cacheKey)) {
+      const cached = spanishTitleCache[cacheKey];
+      if (cached && norm(cached) !== norm(original)) item.localizedTitle = cached;
+      return displayTitle(item);
+    }
+
+    try {
+      // Primero buscamos el título oficial de la edición en español mediante el enlace interlingüístico de Wikipedia.
+      // Esto evita dejar automáticamente en inglés los nombres del carrusel principal.
+      try {
+        const langUrl = `https://en.wikipedia.org/w/api.php?action=query&redirects=1&titles=${encodeURIComponent(original)}&prop=langlinks%7Cpageprops&lllang=es&lllimit=1&format=json&origin=*`;
+        const langData = await fetchJSON(langUrl, 6500);
+        const page = Object.values(langData?.query?.pages || {})[0];
+        const spanishLink = page?.langlinks?.[0]?.title || '';
+        const isDisambiguation = !!page?.pageprops?.disambiguation;
+        if (spanishLink && !isDisambiguation && norm(spanishLink) !== norm(original)) {
+          item.localizedTitle = spanishLink;
+          spanishTitleCache[cacheKey] = spanishLink;
+          try { localStorage.setItem(SPANISH_TITLE_CACHE_KEY, JSON.stringify(spanishTitleCache)); } catch (_) {}
+          return displayTitle(item);
+        }
+      } catch (_) { /* si falla el enlace interlingüístico, se intenta la búsqueda en Wikipedia en español */ }
+
+      const year = String(firstYear(item) || '');
+      const kind = item.type === 'movie' ? 'película' : 'serie';
+      const queries = [
+        `${original} ${year} ${kind}`.trim(),
+        `${original} ${year}`.trim(),
+        `${original} ${kind}`.trim()
+      ];
+      let best = '';
+      let bestScore = 0;
+      for (const q of queries) {
+        const api = `https://es.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(q)}&srnamespace=0&srlimit=8&srprop=snippet&format=json&origin=*`;
+        const data = await fetchJSON(api, 7000);
+        const hits = data?.query?.search || [];
+        const originalNorm = norm(original);
+        for (const hit of hits) {
+          const candidate = String(hit.title || '').replace(/\s*\((?:pel[ií]cula|serie de televisi[oó]n|serie|film|tv series)[^)]*\)\s*$/i, '').trim();
+          const candidateNorm = norm(candidate);
+          if (!candidate || !candidateNorm || candidateNorm === originalNorm) continue;
+          const snippet = decodeHtmlText(String(hit.snippet || '').replace(/<[^>]*>/g, ' '));
+          const snippetNorm = norm(snippet);
+          const originalMentioned = originalNorm.length > 3 && snippetNorm.includes(originalNorm);
+          const yearMentioned = !!year && snippet.includes(year);
+          const typeMentioned = item.type === 'movie'
+            ? /pel[ií]cula|filme|largometraje|cine/i.test(snippet)
+            : /serie de televisi[oó]n|serie televisiva|serie web|serie de drama|serie de comedia/i.test(snippet);
+          const titleSimilarity = similarity(originalNorm, candidateNorm);
+          const plausible = (originalMentioned && (yearMentioned || typeMentioned)) ||
+            (yearMentioned && typeMentioned) ||
+            (titleSimilarity >= 0.72 && (yearMentioned || typeMentioned));
+          if (!plausible) continue;
+          // Prioriza resultados que identifican la obra original y el año.
+          const score = (originalMentioned ? 5 : 0) + (yearMentioned ? 4 : 0) + (typeMentioned ? 2 : 0) + titleSimilarity;
+          if (score > bestScore) { best = candidate; bestScore = score; }
+        }
+        if (bestScore >= 7) break;
+      }
+      if (best) {
+        item.localizedTitle = best;
+        spanishTitleCache[cacheKey] = best;
+      } else {
+        spanishTitleCache[cacheKey] = '';
+      }
+      try { localStorage.setItem(SPANISH_TITLE_CACHE_KEY, JSON.stringify(spanishTitleCache)); } catch (_) {}
+    } catch (_) { /* Si Wikipedia no responde, se conserva el título oficial o el diccionario regional. */ }
+    return displayTitle(item);
+  }
+
+  function refreshItemTitlePresentation(item) {
+    const title = displayTitle(item);
+    if ($('featuredOpen')?.dataset.open === item.id) $('featuredTitle').textContent = title;
+    if (state.activeDetail?.id === item.id) $('detailTitle').textContent = title;
+    document.querySelectorAll('[data-title-for]').forEach(node => {
+      if (node.dataset.titleFor === item.id) node.textContent = title;
+    });
+    document.querySelectorAll('.upnext-card').forEach(node => {
+      if (node.dataset.itemId === item.id) node.setAttribute('aria-label', `Destacar ${title}`);
+    });
   }
 
   async function getMetadata(item) {
@@ -1609,14 +1941,14 @@ body{background:#05070b!important}
     $('detailPosterFallback').textContent = 'Buscando póster…';
     $('detailHero').style.backgroundImage = 'linear-gradient(90deg,#101927 4%,rgba(16,25,39,.93) 38%,rgba(16,25,39,.55)),linear-gradient(0deg,#101927 0%,transparent 55%)';
     $('detailExtra').textContent = item.note || '';
-    $('availabilityStatus').textContent = 'La disponibilidad aparecerá acá, dentro de esta ficha.';
+    $('availabilityStatus').textContent = 'Consultando automáticamente la disponibilidad para este título…';
     $('availabilityResults').innerHTML = '';
     $('updateAvailability').disabled = false;
-    $('updateAvailability').textContent = '↻ ACTUALIZAR PLATAFORMAS';
+    $('updateAvailability').textContent = '↻ ACTUALIZAR DISPONIBILIDAD';
     $('detailActions').innerHTML = `<a href="${esc(googleUrl(item))}" target="_blank" rel="noopener">Google · información ↗</a><a href="${esc(imdbUrl(item))}" target="_blank" rel="noopener">IMDb ↗</a><a href="${esc(posterSearchUrl(item))}" target="_blank" rel="noopener">Ver pósters ↗</a>`;
     $('trailerFrame').innerHTML = '<div class="trailer-empty"><strong>Buscando trailer disponible…</strong>Priorizamos español latino y dejamos inglés como alternativa.</div>';
     $('trailerLinks').innerHTML = '';
-    $('trailerNote').textContent = 'Los trailers de YouTube se reproducen dentro de esta ficha mediante una fuente multimedia alternativa.';
+    $('trailerNote').textContent = 'Los trailers se reproducen dentro de esta ficha mediante el reproductor oficial de YouTube.';
     resetDetailGallery(item);
     fetchDetailMeta(item, token);
     loadStreamingAvailability(false);
@@ -1679,199 +2011,126 @@ body{background:#05070b!important}
     return candidates[0] || null;
   }
 
-  // Reproductor de trailers de YouTube sin iframe oficial.
-  // Se obtiene el flujo multimedia a través de instancias públicas de Invidious
-  // y se reproduce con el elemento HTML5 <video>, evitando el error 153 (Referer).
-  const INVIDIOUS_PLAYERS = [
-    'inv.nadeko.net',
-    'invidious.nerdvpn.de',
-    'yt.chocolatemoo53.com',
-    'invidious.tiekoetter.com'
-  ];
-  const INVIDIOUS_FORMATS = [
-    { itag: 18, label: 'MP4 · 360p' },
-    { itag: 22, label: 'MP4 · 720p' },
-    { itag: null, label: 'Calidad automática' }
-  ];
-
-  function invidiousStreamUrl(host, videoId, itag) {
-    const params = new URLSearchParams({ id: videoId, local: 'true', region: 'AR' });
-    if (itag) params.set('itag', String(itag));
-    return `https://${host}/latest_version?${params.toString()}`;
+  // Carga compartida de la API oficial de YouTube para poder detectar errores reales del iframe.
+  let cineclubYouTubeApiPromise = null;
+  function loadYouTubeIframeApi() {
+    if (window.YT && typeof window.YT.Player === 'function') return Promise.resolve(window.YT);
+    if (cineclubYouTubeApiPromise) return cineclubYouTubeApiPromise;
+    cineclubYouTubeApiPromise = new Promise((resolve, reject) => {
+      const previousReady = window.onYouTubeIframeAPIReady;
+      const timeout = window.setTimeout(() => reject(new Error('YouTube no respondió al cargar su reproductor.')), 12000);
+      window.onYouTubeIframeAPIReady = () => {
+        window.clearTimeout(timeout);
+        try { if (typeof previousReady === 'function') previousReady(); } catch (_) {}
+        if (window.YT && typeof window.YT.Player === 'function') resolve(window.YT);
+        else reject(new Error('La API de YouTube cargó sin inicializar el reproductor.'));
+      };
+      let script = document.querySelector('script[data-cineclub-youtube-api]');
+      if (!script) {
+        script = document.createElement('script');
+        script.src = 'https://www.youtube.com/iframe_api';
+        script.async = true;
+        script.dataset.cineclubYoutubeApi = 'true';
+        script.onerror = () => { window.clearTimeout(timeout); reject(new Error('No se pudo cargar la API de YouTube.')); };
+        document.head.appendChild(script);
+      }
+    }).catch(error => {
+      cineclubYouTubeApiPromise = null;
+      throw error;
+    });
+    return cineclubYouTubeApiPromise;
   }
 
-  function showInvidiousPlayer(videoId, item, reason, startIndex = 0) {
+  function showTrailerError(message) {
+    $('trailerFrame').innerHTML = `<div class="trailer-empty"><strong>No se pudo reproducir este trailer dentro de Cineclub.</strong>${esc(message)}</div>`;
+  }
+
+  function playYouTubeInFicha(videoId, item, token, privacyMode = false) {
+    if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
+    if (!/^[A-Za-z0-9_-]{11}$/.test(String(videoId || ''))) {
+      showTrailerError('El identificador del video no es válido.');
+      return;
+    }
+
     const root = $('trailerFrame');
     const wrap = document.createElement('div');
     wrap.className = 'trailer-alt-wrap';
-    wrap.style.cssText = 'width:100%;height:100%;min-height:230px;display:flex;flex-direction:column;gap:9px';
-
-    const video = document.createElement('video');
-    video.className = 'cineclub-youtube-stream';
-    video.controls = true;
-    video.playsInline = true;
-    video.preload = 'metadata';
-    video.setAttribute('webkit-playsinline', 'true');
-    video.style.cssText = 'display:block;width:100%;height:auto;min-height:210px;max-height:520px;aspect-ratio:16/9;object-fit:contain;background:#000;border-radius:12px';
-    video.poster = `https://i.ytimg.com/vi/${encodeURIComponent(videoId)}/hqdefault.jpg`;
-
-    const status = document.createElement('div');
-    status.className = 'trailer-note';
-    status.setAttribute('aria-live', 'polite');
-    status.textContent = 'Preparando reproducción del trailer dentro de Cineclub…';
-
-    const controls = document.createElement('div');
-    controls.className = 'trailer-alt-controls';
-    controls.style.cssText = 'display:flex;align-items:center;flex-wrap:wrap;gap:6px';
-    const label = document.createElement('span');
-    label.textContent = 'Servidor de video:';
-    label.style.cssText = 'color:#9eacc0;font-size:10px;margin-right:4px';
-    controls.appendChild(label);
-
-    const serverButtons = [];
-    let activeHostIndex = Math.max(0, Math.min(startIndex, INVIDIOUS_PLAYERS.length - 1));
-    let attemptToken = 0;
-    let timeoutId = null;
-    let readyToPlay = false;
-    let retryButton = null;
-    let activeHandlers = null;
-
-    function clearAttemptTimer() {
-      if (timeoutId) window.clearTimeout(timeoutId);
-      timeoutId = null;
-    }
-
-    function buildAttempts(fromHost = activeHostIndex) {
-      const orderedHosts = INVIDIOUS_PLAYERS.map((_, i) => (fromHost + i) % INVIDIOUS_PLAYERS.length);
-      return orderedHosts.flatMap(hostIndex => INVIDIOUS_FORMATS.map(format => ({
-        hostIndex,
-        host: INVIDIOUS_PLAYERS[hostIndex],
-        itag: format.itag,
-        label: format.label
-      })));
-    }
-
-    let attempts = buildAttempts();
-    let attemptIndex = 0;
-
-    function updateButtons(hostIndex) {
-      serverButtons.forEach((button, i) => button.classList.toggle('active', i === hostIndex));
-    }
-
-    function showExhausted() {
-      clearAttemptTimer();
-      attemptToken++;
-      if (activeHandlers) {
-        video.removeEventListener('error', activeHandlers.error);
-        video.removeEventListener('loadedmetadata', activeHandlers.metadata);
-        video.removeEventListener('canplay', activeHandlers.ready);
-        activeHandlers = null;
-      }
-      status.textContent = 'No se pudo obtener el video desde los servidores públicos disponibles. Puede ser una restricción del video o una caída temporal. Elegí otro servidor o volvé a intentar.';
-      if (!retryButton) {
-        retryButton = document.createElement('button');
-        retryButton.type = 'button';
-        retryButton.textContent = '↻ Reintentar reproducción';
-        retryButton.addEventListener('click', () => {
-          readyToPlay = false;
-          attempts = buildAttempts(activeHostIndex);
-          attemptIndex = 0;
-          loadAttempt();
-        });
-        controls.appendChild(retryButton);
-      }
-    }
-
-    function loadAttempt() {
-      clearAttemptTimer();
-      if (attemptIndex >= attempts.length) {
-        showExhausted();
-        return;
-      }
-      const currentIndex = attemptIndex;
-      const attempt = attempts[currentIndex];
-      const thisToken = ++attemptToken;
-      readyToPlay = false;
-      activeHostIndex = attempt.hostIndex;
-      updateButtons(activeHostIndex);
-      status.textContent = `Probando ${attempt.host} · ${attempt.label}. Si no responde, Cineclub probará automáticamente otro servidor.`;
-
-      // Los eventos de una fuente anterior se desconectan antes de cambiar de servidor.
-      if (activeHandlers) {
-        video.removeEventListener('error', activeHandlers.error);
-        video.removeEventListener('loadedmetadata', activeHandlers.metadata);
-        video.removeEventListener('canplay', activeHandlers.ready);
-        activeHandlers = null;
-      }
-      const advance = message => {
-        if (thisToken !== attemptToken || currentIndex !== attemptIndex) return;
-        clearAttemptTimer();
-        status.textContent = message || `No respondió ${attempt.host}. Probando otro servidor…`;
-        attemptIndex++;
-        loadAttempt();
-      };
-      const onError = () => advance(`El servidor ${attempt.host} no pudo entregar el video. Probando una alternativa…`);
-      const onMetadata = () => {
-        if (thisToken !== attemptToken || currentIndex !== attemptIndex) return;
-        status.textContent = `Video localizado en ${attempt.host} · ${attempt.label}. Preparando reproducción…`;
-      };
-      const onReady = () => {
-        if (thisToken !== attemptToken || currentIndex !== attemptIndex) return;
-        readyToPlay = true;
-        clearAttemptTimer();
-        status.textContent = `Trailer listo para reproducir dentro de la ficha · ${attempt.host}.`;
-      };
-      // Se limpia la fuente anterior antes de conectar los eventos del nuevo intento,
-      // para que el evento 'error' del vaciado no se interprete como un fallo del servidor.
-      video.pause();
-      video.removeAttribute('src');
-      video.load();
-      video.src = invidiousStreamUrl(attempt.host, videoId, attempt.itag);
-
-      activeHandlers = { error: onError, metadata: onMetadata, ready: onReady };
-      video.addEventListener('error', onError, { once: true });
-      video.addEventListener('loadedmetadata', onMetadata, { once: true });
-      video.addEventListener('canplay', onReady, { once: true });
-      video.load();
-
-      timeoutId = window.setTimeout(() => {
-        if (thisToken !== attemptToken || currentIndex !== attemptIndex || readyToPlay) return;
-        advance(`Tiempo de espera agotado en ${attempt.host}. Probando otro servidor…`);
-      }, 15000);
-    }
-
-    INVIDIOUS_PLAYERS.forEach((host, index) => {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = `Servidor ${index + 1}`;
-      button.title = host;
-      button.addEventListener('click', () => {
-        activeHostIndex = index;
-        readyToPlay = false;
-        attempts = buildAttempts(index);
-        attemptIndex = 0;
-        if (retryButton) { retryButton.remove(); retryButton = null; }
-        loadAttempt();
-      });
-      serverButtons.push(button);
-      controls.appendChild(button);
-    });
-
-    wrap.append(video, status, controls);
+    wrap.style.cssText = 'width:100%;height:100%;min-height:260px;display:flex;flex-direction:column;gap:8px;background:#000';
+    const mount = document.createElement('div');
+    mount.id = `cineclub-youtube-player-${token}-${privacyMode ? 'privacy' : 'standard'}`;
+    mount.style.cssText = 'width:100%;height:100%;min-height:250px;aspect-ratio:16/9;background:#000';
+    const hint = document.createElement('div');
+    hint.style.cssText = 'padding:7px 10px;color:#a7b2c5;font-size:11px';
+    hint.textContent = 'El trailer se reproduce acá mismo. Si aparece un error, Cineclub indicará si el video tiene la inserción bloqueada o si falta el identificador del sitio.';
+    wrap.append(mount, hint);
     root.replaceChildren(wrap);
-    $('trailerNote').textContent = `${reason} El trailer se transmite dentro de Cineclub mediante un reproductor HTML5; no utiliza el iframe de YouTube que provoca el error 153.`;
-    updateButtons(activeHostIndex);
-    loadAttempt();
-  }
+    $('trailerLinks').replaceChildren();
+    $('trailerNote').textContent = 'Cargando el reproductor oficial dentro de la ficha…';
 
-  function playYouTubeInFicha(videoId, item, token) {
-    if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
-    showInvidiousPlayer(
-      videoId,
-      item,
-      'Fuente del trailer: YouTube. Para evitar el error 153 al abrir el catálogo como archivo HTML local, Cineclub usa una ruta de reproducción alternativa dentro de la misma ficha.',
-      0
-    );
+    loadYouTubeIframeApi().then(YT => {
+      if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
+      try {
+        new YT.Player(mount.id, {
+          width: '100%',
+          height: '100%',
+          videoId,
+          host: privacyMode ? 'https://www.youtube-nocookie.com' : 'https://www.youtube.com',
+          playerVars: {
+            autoplay: 0,
+            controls: 1,
+            rel: 0,
+            playsinline: 1,
+            enablejsapi: 1,
+            origin: location.origin,
+            widget_referrer: location.href,
+            hl: 'es',
+            cc_lang_pref: 'es',
+            cc_load_policy: 1
+          },
+          events: {
+            onReady: event => {
+              if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
+              const frame = event.target.getIframe?.();
+              if (frame) {
+                frame.referrerPolicy = 'strict-origin-when-cross-origin';
+                frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+                frame.title = `Trailer de ${displayTitle(item)}`;
+                frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+                frame.allowFullscreen = true;
+              }
+              $('trailerNote').textContent = 'Reproductor de YouTube cargado dentro de Cineclub. Pulsá reproducir en el video.';
+            },
+            onError: event => {
+              if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
+              const code = Number(event.data);
+              if (code === 153 && !privacyMode) {
+                $('trailerNote').textContent = 'YouTube rechazó la identificación del sitio en el primer intento. Probando el reproductor de privacidad mejorada…';
+                window.setTimeout(() => playYouTubeInFicha(videoId, item, token, true), 350);
+                return;
+              }
+              if (code === 101 || code === 150) {
+                showTrailerError('El propietario del video deshabilitó la reproducción en sitios externos. No existe una corrección desde Cineclub para ese video; se necesita otro trailer que permita inserción.');
+                $('trailerNote').textContent = `YouTube devolvió el error ${code}: inserción deshabilitada por el propietario.`;
+                return;
+              }
+              if (code === 153) {
+                showTrailerError('YouTube no recibió un encabezado HTTP Referer válido. Comprobá que la página se abra desde su dirección HTTPS de GitHub Pages y que el navegador o alguna extensión no elimine el encabezado Referer.');
+                $('trailerNote').textContent = 'Error 153 persistente incluso en modo privacidad. El navegador o la política del sitio está bloqueando el identificador del origen.';
+                return;
+              }
+              showTrailerError(`YouTube devolvió el error ${code}. Probá otro trailer para esta producción.`);
+              $('trailerNote').textContent = `Error del reproductor de YouTube: ${code}.`;
+            }
+          }
+        });
+      } catch (error) {
+        showTrailerError(error?.message || 'No se pudo inicializar el reproductor de YouTube.');
+      }
+    }).catch(error => {
+      if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
+      showTrailerError(error?.message || 'No se pudo cargar la API oficial de YouTube.');
+      $('trailerNote').textContent = 'Verificá tu conexión o bloqueadores de contenido y volvé a pulsar reproducir.';
+    });
   }
 
   function renderTrailerPreview(item,trailer,token) {
@@ -1926,10 +2185,13 @@ body{background:#05070b!important}
     });
     $('trailerFrame').replaceChildren(preview);
     $('trailerLinks').innerHTML = '';
-    $('trailerNote').textContent = 'Pulsá reproducir para ver el trailer dentro de la ficha. Cineclub lo reproduce mediante un reproductor HTML5 alternativo para evitar el error 153 de YouTube.';
+    $('trailerNote').textContent = 'Pulsá reproducir para ver el trailer dentro de esta ficha con el reproductor oficial de YouTube.';
   }
 
   async function fetchDetailMeta(item, token) {
+    resolveSpanishTitle(item).then(() => {
+      if (token === state.detailToken && state.activeDetail?.id === item.id) refreshItemTitlePresentation(item);
+    });
     let meta = null;
     try { meta = await getMetadata(item); } catch (_) { meta = null; }
     if (token !== state.detailToken || state.activeDetail?.id !== item.id) return;
@@ -2150,19 +2412,72 @@ body{background:#05070b!important}
     const yearMatch = String(releaseInfo).match(/(19|20)\d{2}/);
     const first = yearMatch ? Number(yearMatch[0]) : null;
     if (!title || !imdbId || !Number.isFinite(rating) || !first) return null;
-    if (first < 1990 || first > new Date().getFullYear()) return null;
-    if (rating < ratingThreshold[type]) return null;
+    if (first < 1990 || first > new Date().getFullYear() || rating < 5.5) return null;
+    const threshold = ratingThreshold[type];
+    const opportunityCandidate = rating < threshold;
     const genres = Array.isArray(meta.genres) ? meta.genres : [];
     const genre = genres[0] || 'Sin clasificar';
     const y = String(releaseInfo || first);
     return {
-      id: `auto-${imdbId}`, imdbId, title, year: y, firstYear: first,
+      id: `auto-${imdbId}`, imdbId, title, originalTitle: title,
+      year: y, firstYear: first,
       genre, genres, format: type === 'movie' ? 'Película' : 'Serie', rating,
       google: makeGoogleUrl(title, y), imdb: makeImdbUrl(imdbId, title),
       posterSearch: makePosterSearchUrl(title, y), poster: meta.poster || '',
-      note: 'Incorporado automáticamente desde el catálogo anual de Cinemeta.',
-      type, special: false, released: meta.released || '', imdbRating: rating
+      note: opportunityCandidate ? 'Candidato de baja calificación pendiente de comprobar recepción del público y la crítica.' : 'Incorporado automáticamente desde el catálogo de Cinemeta.',
+      type, special: false, opportunity: false, opportunityCandidate,
+      released: meta.released || '', imdbRating: rating
     };
+  }
+
+  function positiveReceptionEvidence(scoring) {
+    if (!scoring || typeof scoring !== 'object') return [];
+    const evidence = [];
+    const tomatoRaw = Number(scoring.tomatoMeter);
+    const tomato = Number.isFinite(tomatoRaw) ? (tomatoRaw > 0 && tomatoRaw <= 1 ? tomatoRaw * 100 : tomatoRaw) : NaN;
+    const tmdb = Number(scoring.tmdbScore);
+    const tmdbPopularity = Number(scoring.tmdbPopularity);
+    const jw = Number(scoring.jwRating);
+    const certified = scoring.certifiedFresh === true || /certified.?fresh/i.test(String(scoring.certifiedFresh || ''));
+    if (certified) evidence.push('Rotten Tomatoes: Certified Fresh');
+    if (Number.isFinite(tomato) && tomato >= 65) evidence.push(`Crítica Rotten Tomatoes: ${Math.round(tomato)}%`);
+    if (Number.isFinite(tmdb) && tmdb >= 6.8 && (!Number.isFinite(tmdbPopularity) || tmdbPopularity >= 1)) evidence.push(`Valoración del público TMDB: ${tmdb.toFixed(1)}/10`);
+    if (Number.isFinite(jw) && jw >= 7.0) evidence.push(`Valoración de usuarios JustWatch: ${jw.toFixed(1)}/10`);
+    return [...new Set(evidence)];
+  }
+
+  async function getJustWatchReceptionEvidence(item) {
+    const expectedType = item.type === 'movie' ? 'MOVIE' : 'SHOW';
+    const expectedYear = Number(firstYear(item) || 0);
+    const expectedImdb = item.imdbId || '';
+    const queryTitle = item.originalTitle || item.title;
+    const variables = {
+      searchTitlesFilter: {
+        searchQuery: queryTitle,
+        packages: null,
+        includeTitlesWithoutUrl: true,
+        objectTypes: [expectedType],
+        releaseYear: expectedYear ? { min: expectedYear, max: expectedYear } : {}
+      },
+      country: 'AR', language: 'es', first: 15, offset: 0,
+      formatPoster: 'JPG', formatOfferIcon: 'PNG', profile: 'S718', backdropProfile: 'S1920',
+      filter: { bestOnly: false }
+    };
+    const data = await justWatchGraphQL(JUSTWATCH_SEARCH_QUERY, variables, 12000);
+    const edges = data?.popularTitles?.edges || [];
+    const variants = justWatchTitleVariants(item).map(norm);
+    const matches = edges.map(edge => edge.node || {}).filter(node => {
+      const content = node.content || {};
+      const typeOk = String(node.objectType || '').toUpperCase() === expectedType;
+      const year = Number(content.originalReleaseYear || 0);
+      const imdbExact = !!expectedImdb && content.externalIds?.imdbId === expectedImdb;
+      const yearOk = !expectedYear || year === expectedYear || imdbExact;
+      const titleOk = variants.includes(norm(content.title || ''));
+      return typeOk && yearOk && (imdbExact || titleOk);
+    });
+    if (!matches.length) return { checked: true, evidence: [] };
+    const selected = matches.find(node => expectedImdb && node.content?.externalIds?.imdbId === expectedImdb) || matches[0];
+    return { checked: true, evidence: positiveReceptionEvidence(selected.content?.scoring), scoring: selected.content?.scoring || null };
   }
 
   async function fetchYearCatalog(type, year, skip = 0) {
@@ -2202,13 +2517,18 @@ body{background:#05070b!important}
   async function syncNewTitles() {
     const status = $('syncStatus');
     if (!status) return;
-    status.textContent = 'Consultando estrenos y calificaciones IMDb…';
+    status.textContent = 'Actualizando películas, series y recomendaciones…';
     const currentYear = new Date().getFullYear();
-    const years = [currentYear, currentYear - 1].filter(y => y >= 1990);
+    let historicYear = currentYear - 2;
+    try {
+      const savedYear = Number(localStorage.getItem(HISTORIC_SCAN_KEY));
+      if (savedYear >= 1990 && savedYear < currentYear - 1) historicYear = savedYear;
+    } catch (_) {}
+    const years = [...new Set([currentYear, currentYear - 1, historicYear].filter(y => y >= 1990))];
     const jobs = [];
     for (const type of ['movie','series']) {
       for (const year of years) {
-        // Pagina el catálogo reciente: cinco lotes del año corriente y dos del anterior.
+        // Cinco lotes para el año corriente, dos para el anterior y dos para el año histórico rotativo.
         const maxPages = year === currentYear ? 5 : 2;
         for (let page = 0; page < maxPages; page++) {
           jobs.push(fetchYearCatalog(type, year, page * 100).then(metas => ({ type, year, metas })));
@@ -2216,7 +2536,8 @@ body{background:#05070b!important}
       }
     }
     const settled = await Promise.allSettled(jobs);
-    const candidates = [];
+    const mainCandidates = [];
+    const lowCandidates = [];
     let successful = 0;
     for (const result of settled) {
       if (result.status !== 'fulfilled') continue;
@@ -2224,13 +2545,72 @@ body{background:#05070b!important}
       const { type, year, metas } = result.value;
       for (const meta of metas) {
         const item = normalizeCinemetaItem(meta, type);
-        if (item && item.firstYear === year) candidates.push(item);
+        if (!item || item.firstYear !== year) continue;
+        if (item.opportunityCandidate) lowCandidates.push(item);
+        else mainCandidates.push(item);
       }
     }
-    const added = addDynamicCandidates(candidates);
+
+    // Procesa en tandas los títulos por debajo del umbral. Solo los agrega si hay señal positiva de público o crítica.
+    let checked = {};
+    try { checked = JSON.parse(localStorage.getItem(OPPORTUNITY_CHECKED_KEY) || '{}') || {}; } catch (_) { checked = {}; }
+    const alreadyKnown = new Set(ALL.flatMap(catalogKeys));
+    const toVerify = lowCandidates
+      .filter(item => {
+        const checkedAt = Number(checked[item.imdbId] || 0);
+        const checkExpired = !checkedAt || (Date.now() - checkedAt) > 30 * 24 * 60 * 60 * 1000;
+        return !catalogKeys(item).some(key => alreadyKnown.has(key)) && checkExpired;
+      })
+      .sort((a,b) => (Date.parse(b.released || '') || 0) - (Date.parse(a.released || '') || 0) || b.rating - a.rating)
+      .slice(0, 18);
+
+    const verifiedOpportunities = [];
+    let verifiedCount = 0;
+    let failedChecks = 0;
+    let cursor = 0;
+    const worker = async () => {
+      while (cursor < toVerify.length) {
+        const index = cursor++;
+        const item = toVerify[index];
+        try {
+          const result = await getJustWatchReceptionEvidence(item);
+          if (result.checked) {
+            checked[item.imdbId] = Date.now();
+            verifiedCount++;
+            if (result.evidence.length) {
+              item.opportunity = true;
+              item.opportunityCandidate = false;
+              item.positiveReceptionEvidence = result.evidence;
+              item.note = `IMDb ${item.rating.toFixed(1)}/10. Recomendación editorial automática por recepción favorable: ${result.evidence.join('; ')}.`;
+              verifiedOpportunities.push(item);
+            }
+          }
+        } catch (error) {
+          failedChecks++;
+          console.warn('[Cineclub] No se pudo validar recepción positiva:', item.title, error);
+        }
+      }
+    };
+    await Promise.all(Array.from({length: Math.min(3, toVerify.length)}, () => worker()));
+    try {
+      const checkedEntries = Object.entries(checked).sort((a,b) => Number(b[1]) - Number(a[1])).slice(0, 2500);
+      localStorage.setItem(OPPORTUNITY_CHECKED_KEY, JSON.stringify(Object.fromEntries(checkedEntries)));
+    } catch (_) {}
+
+    const addedMain = addDynamicCandidates(mainCandidates);
+    const addedOpportunity = addDynamicCandidates(verifiedOpportunities);
+    const added = addedMain + addedOpportunity;
+    // Avanza la revisión histórica de 1990 hasta el año anterior, una vuelta por actualización.
+    try {
+      const next = historicYear <= 1990 ? currentYear - 2 : historicYear - 1;
+      localStorage.setItem(HISTORIC_SCAN_KEY, String(next));
+    } catch (_) {}
     lastSyncAt = Date.now();
     if (successful) {
-      status.textContent = added ? `Actualizado: ${added} título${added === 1 ? '' : 's'} nuevo${added === 1 ? '' : 's'} que cumple${added === 1 ? '' : 'n'} el mínimo IMDb.` : `Catálogo revisado · sin títulos nuevos que superen el mínimo IMDb (${new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})}).`;
+      const opportunityText = verifiedOpportunities.length ? `; ${verifiedOpportunities.length} recomendación${verifiedOpportunities.length === 1 ? '' : 'es'} validada${verifiedOpportunities.length === 1 ? '' : 's'}` : '';
+      status.textContent = added
+        ? `Catálogo actualizado: ${addedMain} título${addedMain === 1 ? '' : 's'} principal${addedMain === 1 ? '' : 'es'} nuevo${addedMain === 1 ? '' : 's'}${opportunityText}.`
+        : `Catálogo revisado · sin incorporaciones nuevas que cumplan los criterios${verifiedCount ? `; ${verifiedCount} candidatos de “Dales una oportunidad” evaluados` : ''}${failedChecks ? `; ${failedChecks} consultas de recepción pendientes de reintento` : ''}.`;
     } else {
       status.textContent = 'No se pudo conectar con Cinemeta. Se conserva el catálogo guardado; se volverá a intentar al abrir la página.';
     }
@@ -2288,6 +2668,7 @@ body{background:#05070b!important}
     const item = items[featuredIndex];
     const token = ++featuredToken;
     $('featuredTitle').textContent = displayTitle(item);
+    resolveSpanishTitle(item).then(() => { if (token === featuredToken) refreshItemTitlePresentation(item); });
     $('featuredKicker').textContent = item.type === 'movie' ? 'PELÍCULA DESTACADA' : 'SERIE DESTACADA';
     $('featuredMeta').textContent = `${yearText(item)} · ${typeText(item)} · ${item.genre}`;
     $('featuredRating').textContent = `★ IMDb ${Number(item.rating).toFixed(1)}/10`;
@@ -2319,13 +2700,16 @@ body{background:#05070b!important}
     const root = $('featuredUpNext');
     if (!root) return;
     root.innerHTML = items.slice(0, 18).map((item, index) => `
-      <button class="upnext-card" type="button" data-featured-index="${index}" aria-label="Destacar ${esc(displayTitle(item))}">
+      <button class="upnext-card" type="button" data-featured-index="${index}" data-item-id="${esc(item.id)}" aria-label="Destacar ${esc(displayTitle(item))}">
         <span class="upnext-poster"><img data-poster-for="${esc(item.id)}" alt="Imagen horizontal de ${esc(displayTitle(item))}" loading="lazy"><span class="upnext-fallback">${esc(displayTitle(item))}</span></span>
-        <span class="upnext-title">${esc(displayTitle(item))}</span>
+        <span class="upnext-title" data-title-for="${esc(item.id)}">${esc(displayTitle(item))}</span>
         <span class="upnext-rating">★ IMDb ${Number(item.rating).toFixed(1)}</span>
       </button>`).join('');
     observePosters();
     root.querySelectorAll('.upnext-card').forEach(card => card.addEventListener('click', () => showFeatured(Number(card.dataset.featuredIndex))));
+    items.slice(0, 18).forEach((item, index) => {
+      window.setTimeout(() => resolveSpanishTitle(item).then(() => refreshItemTitlePresentation(item)), index * 180);
+    });
   }
 
   function renderFeaturedCarousel() {

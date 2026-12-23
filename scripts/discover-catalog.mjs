@@ -9,6 +9,8 @@ import { createInterface } from 'node:readline';
 const ROOT = process.cwd();
 const SOURCE = 'https://v3-cinemeta.strem.io';
 const OUTPUT = path.join(ROOT, 'data', 'catalog');
+const OPPORTUNITY_CHECKS_PATH = path.join(OUTPUT, 'opportunity-checks.json');
+const MAX_OPPORTUNITY_CHECKS_PER_RUN = 500;
 const TMP_DIR = '/tmp/cineclub-imdb-datasets';
 const PAGE_SIZE = 50;
 const SOURCE_PAGE_SIZE = 50;
@@ -138,41 +140,86 @@ async function verifyOpportunity(item) {
   throw lastError || new Error('No se pudo verificar recepción positiva.');
 }
 
+async function readOpportunityChecks() {
+  try {
+    const data = JSON.parse(await fs.readFile(OPPORTUNITY_CHECKS_PATH, 'utf8'));
+    return data && typeof data === 'object' ? data : {};
+  } catch {
+    return {};
+  }
+}
+
 async function verifyOpportunities(candidates) {
-  const result = [];
+  const checks = await readOpportunityChecks();
+  const now = Date.now();
+  const freshnessMs = 90 * 24 * 60 * 60 * 1000;
+  const pending = candidates.filter(item => {
+    const record = checks[item.imdbId];
+    const checkedAt = Date.parse(record?.checkedAt || '');
+    return !Number.isFinite(checkedAt) || now - checkedAt > freshnessMs;
+  }).sort((a, b) =>
+    Number(b.imdbVotes || 0) - Number(a.imdbVotes || 0) ||
+    Number(b.rating || 0) - Number(a.rating || 0)
+  );
+
+  const batch = pending.slice(0, MAX_OPPORTUNITY_CHECKS_PER_RUN);
+  console.log('[Dales una oportunidad] ' + candidates.length + ' candidatos totales; ' +
+    batch.length + ' se revisan en esta ejecución; ' +
+    Math.max(0, pending.length - batch.length) + ' quedan en cola.');
+
   let cursor = 0;
   let checked = 0;
   let failed = 0;
   const workers = Array.from({ length: 4 }, async () => {
-    while (cursor < candidates.length) {
-      const item = candidates[cursor++];
+    while (cursor < batch.length) {
+      const item = batch[cursor++];
       try {
         const evidence = await verifyOpportunity(item);
+        checks[item.imdbId] = {
+          checkedAt: new Date().toISOString(),
+          evidence,
+          title: item.title,
+          year: item.firstYear,
+          type: item.type,
+          rating: item.rating
+        };
         checked++;
-        if (evidence.length) {
-          result.push({
-            ...item,
-            opportunity: true,
-            opportunityCandidate: false,
-            positiveReceptionEvidence: evidence,
-            note: 'IMDb ' + Number(item.rating).toFixed(1) +
-              '/10. Recepción positiva verificada: ' + evidence.join('; ') + '.'
-          });
-        }
       } catch (error) {
         failed++;
         console.warn('[JustWatch] No se pudo verificar ' + item.title + ': ' + error.message);
       }
-      await delay(220);
+      await delay(300);
       if ((checked + failed) % 25 === 0) {
-        console.log('[Dales una oportunidad] Verificados: ' + checked + ', fallidos: ' + failed + ', pendientes: ' + (candidates.length - checked - failed));
+        console.log('[Dales una oportunidad] Revisados esta vez: ' + (checked + failed) +
+          '/' + batch.length + ' · errores: ' + failed);
       }
     }
   });
   await Promise.all(workers);
-  console.log('[Dales una oportunidad] ' + checked + ' candidatos consultados; ' +
-    result.length + ' con señales positivas; ' + failed + ' consultas fallidas.');
-  return result;
+
+  const verified = candidates.filter(item => {
+    const evidence = checks[item.imdbId]?.evidence;
+    return Array.isArray(evidence) && evidence.length > 0;
+  }).map(item => {
+    const evidence = checks[item.imdbId].evidence;
+    return {
+      ...item,
+      opportunity: true,
+      opportunityCandidate: false,
+      positiveReceptionEvidence: evidence,
+      note: 'IMDb ' + Number(item.rating).toFixed(1) +
+        '/10. Recepción positiva verificada: ' + evidence.join('; ') + '.'
+    };
+  });
+
+  await fs.mkdir(OUTPUT, { recursive: true });
+  await fs.writeFile(OPPORTUNITY_CHECKS_PATH, JSON.stringify(checks) + '\\n');
+  console.log('[Dales una oportunidad] Consultas correctas esta vez: ' + checked +
+    '; consultas fallidas: ' + failed +
+    '; títulos con evidencia positiva acumulada: ' + verified.length +
+    '; candidatos pendientes de primera revisión: ' +
+    Math.max(0, pending.length - batch.length) + '.');
+  return verified;
 }
 
 async function downloadImdbDataset(filename) {

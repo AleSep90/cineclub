@@ -142,16 +142,19 @@ async function readSeedCatalog() {
 function mergeCatalog(discovered, seed) {
   const byId = new Map();
   for (const item of discovered) byId.set(item.imdbId, item);
+  const byTitleYearType = new Map([...byId.values()].map(item =>
+    [norm(item.title) + '|' + yearOf(item) + '|' + item.type, item.imdbId]));
   for (const item of seed) {
-    const id = item.imdbId || (validImdbId(item.id) ? item.id : '');
+    const id = item.imdbId || (validImdbId(item.id) ? item.id : '') ||
+      byTitleYearType.get(norm(item.title) + '|' + yearOf(item) + '|' + item.type) || '';
     if (!id) continue;
     const previous = byId.get(id);
     byId.set(id, {
       ...(previous || {}),
       ...item,
-      id: item.id || 'auto-' + id,
+      id: 'auto-' + id,
       imdbId: id,
-      title: item.title || previous?.title,
+      title: previous?.title || item.title,
       originalTitle: item.originalTitle || previous?.originalTitle || item.title,
       localizedTitle: item.localizedTitle || previous?.localizedTitle || '',
       rating: Number.isFinite(Number(previous?.rating)) ? Number(previous.rating) : Number(item.rating),
@@ -257,6 +260,8 @@ async function main() {
     genres,
     decades,
     opportunityIds: all.filter(item => item.opportunity).map(item => item.imdbId),
+    opportunityTitles: all.filter(item => item.opportunity),
+    rouletteItems: [...all].sort((a, b) => Number(b.rating || 0) - Number(a.rating || 0)).slice(0, 300),
     views: {}
   };
 

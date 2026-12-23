@@ -1,0 +1,50 @@
+name: Descubrir y publicar catálogo histórico
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "31 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "scripts/discover-catalog.mjs"
+      - ".github/workflows/discover-catalog.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: cineclub-catalog-discovery
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Preparar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Recorrer Cinemeta por año y aplicar criterios IMDb
+        run: node scripts/discover-catalog.mjs
+
+      - name: Publicar catálogo central y páginas de 50 títulos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/catalog
+          if git diff --cached --quiet; then
+            echo "El catálogo ya estaba actualizado."
+          else
+            git commit -m "Actualizar catálogo histórico de Cineclub"
+            git push origin HEAD:main
+          fi

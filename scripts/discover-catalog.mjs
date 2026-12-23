@@ -1,9 +1,15 @@
 import fs from 'node:fs/promises';
+import fsNative from 'node:fs';
 import path from 'node:path';
+import { Readable } from 'node:stream';
+import { pipeline } from 'node:stream/promises';
+import { createGunzip } from 'node:zlib';
+import { createInterface } from 'node:readline';
 
 const ROOT = process.cwd();
 const SOURCE = 'https://v3-cinemeta.strem.io';
 const OUTPUT = path.join(ROOT, 'data', 'catalog');
+const TMP_DIR = '/tmp/cineclub-imdb-datasets';
 const PAGE_SIZE = 50;
 const SOURCE_PAGE_SIZE = 50;
 const MAX_SOURCE_PAGES_PER_YEAR = 30;
@@ -169,6 +175,119 @@ async function verifyOpportunities(candidates) {
   return result;
 }
 
+async function downloadImdbDataset(filename) {
+  await fs.mkdir(TMP_DIR, { recursive: true });
+  const target = path.join(TMP_DIR, filename);
+  const url = 'https://datasets.imdbws.com/' + filename;
+  console.log('[IMDb] Descargando ' + filename + '…');
+  const response = await fetch(url, { signal: AbortSignal.timeout(12 * 60 * 1000) });
+  if (!response.ok || !response.body) throw new Error('IMDb dataset HTTP ' + response.status + ' para ' + filename);
+  await pipeline(Readable.fromWeb(response.body), fsNative.createWriteStream(target));
+  console.log('[IMDb] Descarga completa: ' + filename);
+  return target;
+}
+
+async function forEachGzipLine(filename, callback) {
+  const input = fsNative.createReadStream(filename).pipe(createGunzip());
+  const lines = createInterface({ input, crlfDelay: Infinity });
+  let row = 0;
+  for await (const line of lines) {
+    if (!row++) continue;
+    callback(line);
+  }
+}
+
+function normalizeImdbDatasetItem(basic, rating, votes) {
+  const type = basic.titleType === 'movie' ? 'movie' : 'series';
+  const threshold = THRESHOLDS[type];
+  const year = Number(basic.startYear);
+  const score = Number(rating);
+  if (!basic.tconst || !validImdbId(basic.tconst) || !basic.primaryTitle ||
+      !Number.isFinite(score) || year < 1990 || year > CURRENT_YEAR || score < 5.5) return null;
+
+  const genres = basic.genres && basic.genres !== '\\N'
+    ? basic.genres.split(',').filter(Boolean) : [];
+  const isAnimated = genres.some(genre => /animation|animaci[oó]n/i.test(genre));
+  const titleForAnimeCheck = basic.primaryTitle + ' ' + basic.originalTitle;
+  const titleNormalized = norm(titleForAnimeCheck);
+  const animationException = [...ANIMATION_EXCEPTIONS].some(name =>
+    titleNormalized === norm(name) || titleNormalized.includes(norm(name)));
+  if (isAnimated && JAPANESE_ANIME_PATTERN.test(titleForAnimeCheck) && !animationException) return null;
+
+  const yearText = String(year);
+  const originalTitle = basic.originalTitle && basic.originalTitle !== '\\N'
+    ? basic.originalTitle : basic.primaryTitle;
+  const localizedTitle = '';
+  const endYear = basic.endYear && basic.endYear !== '\\N' ? Number(basic.endYear) : 0;
+  const displayYear = type === 'series' && endYear >= year ? year + '–' + endYear
+    : type === 'series' ? yearText + '–' : yearText;
+  const genre = genres[0] || 'Sin clasificar';
+  return {
+    id: 'auto-' + basic.tconst,
+    imdbId: basic.tconst,
+    title: basic.primaryTitle,
+    originalTitle,
+    localizedTitle,
+    year: displayYear,
+    firstYear: year,
+    genre,
+    genres,
+    format: type === 'movie' ? 'Película' : 'Serie',
+    rating: score,
+    imdbRating: score,
+    imdbVotes: Number(votes) || 0,
+    google: 'https://www.google.com/search?q=' + encodeURIComponent(basic.primaryTitle + ' ' + yearText),
+    imdb: 'https://www.imdb.com/title/' + basic.tconst + '/',
+    posterSearch: 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(basic.primaryTitle + ' ' + yearText + ' poster'),
+    poster: '',
+    note: '',
+    type,
+    special: false,
+    opportunity: false,
+    opportunityCandidate: score < threshold,
+    released: ''
+  };
+}
+
+async function loadImdbCatalog() {
+  console.log('[IMDb] Iniciando lectura de los datasets oficiales (uso personal/no comercial).');
+  const [basicsFile, ratingsFile] = await Promise.all([
+    downloadImdbDataset('title.basics.tsv.gz'),
+    downloadImdbDataset('title.ratings.tsv.gz')
+  ]);
+  const basics = new Map();
+  let basicCount = 0;
+  await forEachGzipLine(basicsFile, line => {
+    const cols = line.split('\t');
+    const [id, titleType, primaryTitle, originalTitle, isAdult, startYear, endYear, runtimeMinutes, genres] = cols;
+    if (!id || isAdult !== '0' || !['movie', 'tvSeries', 'tvMiniSeries'].includes(titleType)) return;
+    const year = Number(startYear);
+    if (!Number.isInteger(year) || year < 1990 || year > CURRENT_YEAR) return;
+    basics.set(id, { tconst: id, titleType, primaryTitle, originalTitle, startYear, endYear, genres });
+    basicCount++;
+  });
+  console.log('[IMDb] Títulos candidatos por tipo y año: ' + basicCount.toLocaleString('es-AR'));
+
+  const main = [];
+  const low = new Map();
+  let ratingsMatched = 0;
+  await forEachGzipLine(ratingsFile, line => {
+    const cols = line.split('\t');
+    const [id, averageRating, numVotes] = cols;
+    const basic = basics.get(id);
+    if (!basic) return;
+    const item = normalizeImdbDatasetItem(basic, averageRating, numVotes);
+    if (!item) return;
+    ratingsMatched++;
+    if (item.opportunityCandidate) low.set(item.imdbId, item);
+    else main.push(item);
+  });
+  console.log('[IMDb] Con puntuación IMDb dentro de los cortes: ' + main.length.toLocaleString('es-AR') +
+    '; candidatos para “Dales una oportunidad”: ' + low.size.toLocaleString('es-AR') +
+    '; filas de puntuaciones vinculadas: ' + ratingsMatched.toLocaleString('es-AR'));
+  return { main, low: [...low.values()] };
+}
+
 async function fetchPage(type, year, skip) {
   const suffix = skip > 0 ? '/skip=' + skip : '';
   const url = SOURCE + '/catalog/' + type + '/year/genre=' + year + suffix + '.json';
@@ -273,7 +392,19 @@ async function readSeedCatalog() {
 
 function mergeCatalog(discovered, seed) {
   const byId = new Map();
-  for (const item of discovered) byId.set(item.imdbId, item);
+  for (const item of discovered) {
+    const id = item.imdbId;
+    if (!id) continue;
+    const previous = byId.get(id);
+    byId.set(id, {
+      ...(previous || {}),
+      ...item,
+      poster: item.poster || previous?.poster || '',
+      localizedTitle: item.localizedTitle || previous?.localizedTitle || '',
+      note: item.note || previous?.note || '',
+      imdbVotes: Number(item.imdbVotes || previous?.imdbVotes || 0)
+    });
+  }
   const byTitleYearType = new Map([...byId.values()].map(item =>
     [norm(item.title) + '|' + yearOf(item) + '|' + item.type, item.imdbId]));
   for (const item of seed) {
@@ -337,6 +468,7 @@ async function writeJson(relativePath, value) {
 
 async function main() {
   console.log('Descubrimiento histórico completo: 1990–' + CURRENT_YEAR);
+  const imdbPromise = loadImdbCatalog();
   const jobs = [];
   for (const type of TYPES) {
     for (let year = 1990; year <= CURRENT_YEAR; year++) jobs.push({ type, year });
@@ -366,10 +498,12 @@ async function main() {
   await Promise.all(workers);
   if (failed) throw new Error('Fallaron ' + failed + ' consultas anuales. No se publica una base incompleta.');
 
-  const seed = await readSeedCatalog();
+  const imdbCatalog = await imdbPromise;
+  for (const item of imdbCatalog.low) lowCandidates.set(item.imdbId, item);
   console.log('Candidatos de “Dales una oportunidad” pendientes de verificación: ' + lowCandidates.size);
   const verifiedOpportunities = await verifyOpportunities([...lowCandidates.values()]);
-  const all = mergeCatalog([...scanned, ...verifiedOpportunities], seed);
+  const seed = await readSeedCatalog();
+  const all = mergeCatalog([...scanned, ...imdbCatalog.main, ...verifiedOpportunities], seed);
   if (all.length < seed.length || all.length < 300) {
     throw new Error('El catálogo resultante (' + all.length + ') parece incompleto frente a la base inicial (' + seed.length + ').');
   }

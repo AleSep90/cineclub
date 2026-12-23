@@ -21,10 +21,10 @@ const PLATFORMS = [
 ];
 
 const QUERY = [
-'query GetSearchTitles($searchTitlesFilter: TitleFilter!, $country: Country!, $language: Language!, $first: Int!, $formatPoster: ImageFormat, $formatOfferIcon: ImageFormat, $profile: PosterProfile, $backdropProfile: BackdropProfile, $filter: OfferFilter!, $offset: Int = 0) {',
+'query GetSearchTitles($searchTitlesFilter: TitleFilter!, $country: Country!, $language: Language!, $first: Int!, $filter: OfferFilter!, $offset: Int = 0) {',
 '  popularTitles(country: $country, filter: $searchTitlesFilter, first: $first, sortBy: POPULAR, sortRandomSeed: 0, offset: $offset) {',
 '    edges { node { id objectType',
-'      content(country: $country, language: $language) { title originalReleaseYear fullPath externalIds { imdbId tmdbId } }',
+'      content(country: $country, language: $language) { title originalReleaseYear ... on MovieOrShowContent { fullPath externalIds { imdbId tmdbId } } }',
 '      offers(country: $country, platform: WEB, filter: $filter) { monetizationType retailPriceValue currency standardWebURL retailPrice(language: $language) package { clearName technicalName shortName slug } }',
 '    } }',
 '  }',

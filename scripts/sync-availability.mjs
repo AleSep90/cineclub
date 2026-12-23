@@ -68,7 +68,7 @@ async function search(item) {
   const variants = [...new Set([item.title, item.originalTitle, item.localizedTitle].filter(Boolean))];
   const expectedType = item.type === 'movie' ? 'MOVIE' : 'SHOW';
   const year = firstYear(item);
-  for (const title of variants.slice(0, 3)) {
+  for (const title of variants.slice(0, 2)) {
     const variables = {
       searchTitlesFilter: {
         searchQuery: title,
@@ -87,7 +87,7 @@ async function search(item) {
       backdropProfile: 'S1920',
       filter: { bestOnly: false }
     };
-    for (let attempt = 0; attempt < 3; attempt++) {
+    for (let attempt = 0; attempt < 2; attempt++) {
       try {
         const response = await fetch(ENDPOINT, {
           method: 'POST',
@@ -98,10 +98,10 @@ async function search(item) {
             'user-agent': 'Mozilla/5.0 CineclubAvailabilitySync/1.0'
           },
           body: JSON.stringify({ operationName: 'GetSearchTitles', query: QUERY, variables }),
-          signal: AbortSignal.timeout(18000)
+          signal: AbortSignal.timeout(10000)
         });
         if (response.status === 429 || response.status >= 500) {
-          if (attempt < 2) { await delay(1200 * (attempt + 1)); continue; }
+          if (attempt < 1) { await delay(1000); continue; }
         }
         if (!response.ok) throw new Error('JustWatch HTTP ' + response.status);
         const payload = await response.json();
@@ -111,8 +111,9 @@ async function search(item) {
         if (best) return { checked: true, node: best };
         break;
       } catch (error) {
-        if (attempt >= 2) throw error;
-        await delay(700 * (attempt + 1));
+        if (/JustWatch HTTP 4(?!29)/.test(error.message || '')) throw error;
+        if (attempt >= 1) throw error;
+        await delay(900);
       }
     }
     await delay(250);
@@ -188,7 +189,7 @@ async function main() {
   await fs.mkdir(OUTPUT_AVAIL, { recursive: true });
   const results = new Map();
   let checked = 0, failed = 0, cursor = 0;
-  const workers = Array.from({ length: 3 }, async () => {
+  const workers = Array.from({ length: 5 }, async () => {
     while (cursor < items.length) {
       const item = items[cursor++];
       const id = safeId(item);

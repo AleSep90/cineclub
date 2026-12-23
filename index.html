@@ -1097,7 +1097,9 @@ body{background:#05070b!important}
   }
 
   async function fetchCatalogViewPage(view, page) {
-    const relative = view?.files?.[page - 1];
+    const relative = view?.directory
+      ? view.directory + '/page-' + page + '.json'
+      : view?.files?.[page - 1];
     if (!relative) return { items: [], total: view?.total || 0 };
     const cacheKey = relative + '|' + (catalogManifest?.updatedAt || '');
     if (catalogPageCache.has(cacheKey)) return catalogPageCache.get(cacheKey);
@@ -1114,9 +1116,9 @@ body{background:#05070b!important}
     const opportunityMap = new Map((catalogManifest?.opportunityTitles || []).map(item => [item.imdbId, item]));
     const found = new Map();
     for (const type of types) {
-      for (let page = 0; page < 10; page++) {
+      for (let page = 0; page < 20; page++) {
         if (token !== catalogRenderToken) return { items: [], total: 0 };
-        const skip = page * 100;
+        const skip = page * 50;
         const suffix = skip ? '/skip=' + skip : '';
         const url = `${CINEMETA}/catalog/${type}/top/search=${encodeURIComponent(query)}${suffix}.json`;
         const result = await fetchJSON(url, 14000);
@@ -1133,7 +1135,7 @@ body{background:#05070b!important}
             else if (item?.opportunityCandidate && opportunityMap.has(id)) found.set(id, opportunityMap.get(id));
           }
         }
-        if (metas.length < 100) break;
+        if (metas.length < 50) break;
       }
     }
     let items = [...found.values()].filter(item => {

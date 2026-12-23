@@ -422,6 +422,36 @@ async function writeJson(relativePath, value) {
   await fs.writeFile(target, JSON.stringify(value) + '\n');
 }
 
+async function writeSearchShards(all) {
+  const stopWords = new Set(['the','and','for','with','from','into','that','this','una','uno','las','los','del','de','la','el','en','por','con','sin','the']);
+  const shards = new Map();
+  for (const item of all) {
+    const fields = [
+      item.title, item.originalTitle, item.localizedTitle,
+      item.genre, ...(item.genres || []), String(item.firstYear || '')
+    ];
+    const tokens = new Set(fields.flatMap(value => norm(value).split(' ')).filter(token =>
+      token.length >= 2 && !stopWords.has(token)));
+    for (const token of tokens) {
+      const first = /^[0-9]/.test(token) ? '0-9' : token[0];
+      if (!/^[a-z]$/.test(first) && first !== '0-9') continue;
+      if (!shards.has(first)) shards.set(first, new Map());
+      const terms = shards.get(first);
+      if (!terms.has(token)) terms.set(token, new Map());
+      terms.get(token).set(item.imdbId, item);
+    }
+  }
+  const directory = path.join(OUTPUT, 'search');
+  await fs.rm(directory, { recursive: true, force: true });
+  await fs.mkdir(directory, { recursive: true });
+  for (const [letter, terms] of shards) {
+    const output = {};
+    for (const [term, records] of terms) output[term] = [...records.values()];
+    await writeJson('search/' + letter + '.json', { terms: output });
+  }
+  return [...shards.keys()].sort();
+}
+
 async function main() {
   console.log('Construcción del catálogo completo a partir de IMDb: 1990–' + CURRENT_YEAR);
   const imdbCatalog = await loadImdbCatalog();
@@ -458,12 +488,14 @@ async function main() {
     opportunityIds: all.filter(item => item.opportunity).map(item => item.imdbId),
     opportunityTitles: all.filter(item => item.opportunity),
     rouletteItems: [...all].sort((a, b) => Number(b.rating || 0) - Number(a.rating || 0)).slice(0, 300),
+    searchShards: [],
     views: {}
   };
 
   await fs.rm(path.join(OUTPUT, 'views'), { recursive: true, force: true });
   await fs.mkdir(OUTPUT, { recursive: true });
   await writeJson('all.json', all);
+  manifest.searchShards = await writeSearchShards(all);
 
   for (const type of viewTypes) {
     for (const decade of decadeFilters) {

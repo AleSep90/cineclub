@@ -7,18 +7,13 @@ import { createGunzip } from 'node:zlib';
 import { createInterface } from 'node:readline';
 
 const ROOT = process.cwd();
-const SOURCE = 'https://v3-cinemeta.strem.io';
 const OUTPUT = path.join(ROOT, 'data', 'catalog');
 const OPPORTUNITY_CHECKS_PATH = path.join(OUTPUT, 'opportunity-checks.json');
 const MAX_OPPORTUNITY_CHECKS_PER_RUN = 500;
 const TMP_DIR = '/tmp/cineclub-imdb-datasets';
 const PAGE_SIZE = 50;
-const SOURCE_PAGE_SIZE = 50;
-const MAX_SOURCE_PAGES_PER_YEAR = 30;
-const CONCURRENCY = 4;
 const JUSTWATCH_ENDPOINT = 'https://apis.justwatch.com/graphql';
 const CURRENT_YEAR = new Date().getUTCFullYear();
-const TYPES = ['movie', 'series'];
 const THRESHOLDS = { movie: 6.0, series: 6.7 };
 
 const ANIMATION_EXCEPTIONS = new Set([
@@ -333,92 +328,6 @@ async function loadImdbCatalog() {
     '; candidatos para “Dales una oportunidad”: ' + low.size.toLocaleString('es-AR') +
     '; filas de puntuaciones vinculadas: ' + ratingsMatched.toLocaleString('es-AR'));
   return { main, low: [...low.values()] };
-}
-
-async function fetchPage(type, year, skip) {
-  const suffix = skip > 0 ? '/skip=' + skip : '';
-  const url = SOURCE + '/catalog/' + type + '/year/genre=' + year + suffix + '.json';
-  let lastError;
-  for (let attempt = 0; attempt < 4; attempt++) {
-    try {
-      const response = await fetch(url, {
-        headers: { accept: 'application/json', 'user-agent': 'CineclubCatalogBot/1.0' },
-        signal: AbortSignal.timeout(18000)
-      });
-      if (response.status === 429 || response.status >= 500) {
-        throw new Error('Cinemeta HTTP ' + response.status);
-      }
-      if (!response.ok) throw new Error('Cinemeta HTTP ' + response.status + ' (' + url + ')');
-      const json = await response.json();
-      return Array.isArray(json.metas) ? json.metas : [];
-    } catch (error) {
-      lastError = error;
-      if (attempt < 3) await delay(700 * (attempt + 1) * (attempt + 1));
-    }
-  }
-  throw lastError || new Error('No se pudo consultar Cinemeta.');
-}
-
-async function scanYear(type, year) {
-  const collected = [];
-  const seen = new Set();
-  for (let page = 0; page < MAX_SOURCE_PAGES_PER_YEAR; page++) {
-    const skip = page * SOURCE_PAGE_SIZE;
-    const metas = await fetchPage(type, year, skip);
-    for (const meta of metas) {
-      if (!meta || !validImdbId(meta.id) || seen.has(meta.id)) continue;
-      seen.add(meta.id);
-      collected.push(meta);
-    }
-    if (metas.length < SOURCE_PAGE_SIZE) return collected;
-    await delay(90);
-  }
-  throw new Error('Se alcanzó el límite de ' + MAX_SOURCE_PAGES_PER_YEAR +
-    ' páginas para ' + type + ' ' + year + '. Se cancela la publicación para no guardar un catálogo truncado.');
-}
-
-function normalizeMeta(meta, type) {
-  const title = String(meta.name || meta.title || '').trim();
-  const imdbId = validImdbId(meta.id) ? meta.id : '';
-  const rating = Number.parseFloat(meta.imdbRating);
-  const releaseInfo = String(meta.releaseInfo || meta.year || meta.released || '');
-  const yearMatch = releaseInfo.match(/(19|20)\d{2}/);
-  const year = yearMatch ? Number(yearMatch[0]) : 0;
-  if (!title || !imdbId || !Number.isFinite(rating) || year < 1990 || year > CURRENT_YEAR) return null;
-  const threshold = THRESHOLDS[type];
-  const genres = Array.isArray(meta.genres) ? meta.genres.map(String).filter(Boolean) : [];
-  const isAnimated = genres.some(genre => /animation|animaci[oó]n/i.test(genre));
-  const titleNormalized = norm(title);
-  const animationException = [...ANIMATION_EXCEPTIONS].some(name =>
-    titleNormalized === norm(name) || titleNormalized.includes(norm(name)));
-  if (isAnimated && JAPANESE_ANIME_PATTERN.test(title) && !animationException) return null;
-  if (rating < threshold && rating < 5.5) return null;
-  const genre = genres[0] || 'Sin clasificar';
-  const yearText = String(year);
-  return {
-    id: 'auto-' + imdbId,
-    imdbId,
-    title,
-    originalTitle: title,
-    localizedTitle: '',
-    year: yearText,
-    firstYear: year,
-    genre,
-    genres,
-    format: type === 'movie' ? 'Película' : 'Serie',
-    rating,
-    imdbRating: rating,
-    google: 'https://www.google.com/search?q=' + encodeURIComponent(title + ' ' + yearText),
-    imdb: 'https://www.imdb.com/title/' + imdbId + '/',
-    posterSearch: 'https://www.google.com/search?tbm=isch&q=' + encodeURIComponent(title + ' ' + yearText + ' poster'),
-    poster: meta.poster || '',
-    note: '',
-    type,
-    special: false,
-    opportunity: false,
-    opportunityCandidate: rating < threshold,
-    released: meta.released || ''
-  };
 }
 
 async function readSeedCatalog() {

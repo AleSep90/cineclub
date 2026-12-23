@@ -34,7 +34,7 @@ jobs:
         with:
           node-version: 20
 
-      - name: Recorrer Cinemeta por año y aplicar criterios IMDb
+      - name: Descargar IMDb y reconstruir el catálogo completo 1990–año actual
         run: node scripts/discover-catalog.mjs
 
       - name: Publicar catálogo central y páginas de 50 títulos

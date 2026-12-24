@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/dredd/umc.cmc.4r0ftza91bw0fdtxrucp7bmgp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A640180235",
-      "price": "6.493,82 ARS",
-      "priceValue": 6493.82,
+      "price": "6.493,66 ARS",
+      "priceValue": 6493.66,
       "currency": "ARS"
     },
     {
@@ -33,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/dredd/umc.cmc.4r0ftza91bw0fdtxrucp7bmgp?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A640180235",
-      "price": "16.258,95 ARS",
-      "priceValue": 16258.95,
+      "price": "16.258,56 ARS",
+      "priceValue": 16258.56,
       "currency": "ARS"
     }
   ],
@@ -42,7 +42,7 @@
   "matchedYear": 2012,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/dredd",
   "source": "JustWatch",
-  "updatedAt": "2026-12-24T01:07:59.423Z",
+  "updatedAt": "2026-12-24T07:11:43.481Z",
   "itemId": "movie-2",
   "imdbId": null,
   "title": "Dredd",

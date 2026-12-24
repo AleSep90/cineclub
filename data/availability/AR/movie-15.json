@@ -2,6 +2,15 @@
   "matched": true,
   "offers": [
     {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/81198910",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
       "providerName": "Paramount Plus",
       "packageName": "Paramount Plus",
       "monetizationType": "FLATRATE",
@@ -87,7 +96,7 @@
   "matchedYear": 2022,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/top-gun-maverick",
   "source": "JustWatch",
-  "updatedAt": "2026-12-24T13:02:35.199Z",
+  "updatedAt": "2026-12-24T18:54:46.363Z",
   "itemId": "movie-15",
   "imdbId": null,
   "title": "Top Gun: Maverick",

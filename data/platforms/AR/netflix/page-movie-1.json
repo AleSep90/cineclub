@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 5,
+  "total": 6,
   "items": [
     {
       "itemId": "movie-66",
@@ -38,6 +38,19 @@
       "year": "2010",
       "firstYear": 2010,
       "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-15",
+      "imdbId": null,
+      "title": "Top Gun: Maverick",
+      "originalTitle": "Top Gun: Maverick",
+      "localizedTitle": "",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Acción y aventura",
       "type": "movie",
       "rating": 8.2,
       "poster": ""

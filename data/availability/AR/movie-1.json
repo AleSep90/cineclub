@@ -42,8 +42,17 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/casino-royale/umc.cmc.1atgrgw4dcsk9mel3zi94yv8d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A285532297",
-      "price": "6.493,82 ARS",
-      "priceValue": 6493.82,
+      "price": "6.493,66 ARS",
+      "priceValue": 6493.66,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/casino-royale/umc.cmc.1atgrgw4dcsk9mel3zi94yv8d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A285532297",
+      "price": "8.121,14 ARS",
+      "priceValue": 8121.14,
       "currency": "ARS"
     },
     {
@@ -54,22 +63,13 @@
       "price": "9.900,00 ARS",
       "priceValue": 9900,
       "currency": "ARS"
-    },
-    {
-      "providerName": "Apple TV Store",
-      "packageName": "Apple TV Store",
-      "monetizationType": "BUY",
-      "url": "https://tv.apple.com/ar/movie/casino-royale/umc.cmc.1atgrgw4dcsk9mel3zi94yv8d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A285532297",
-      "price": "24.396,57 ARS",
-      "priceValue": 24396.57,
-      "currency": "ARS"
     }
   ],
   "matchedTitle": "Casino Royale",
   "matchedYear": 2006,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/casino-royale",
   "source": "JustWatch",
-  "updatedAt": "2026-12-24T07:11:43.483Z",
+  "updatedAt": "2026-12-24T13:02:34.156Z",
   "itemId": "movie-1",
   "imdbId": null,
   "title": "Casino Royale",

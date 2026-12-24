@@ -33,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/oppenheimer/umc.cmc.5gylew9icuhfiifdv3oxwxen8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1710346379",
-      "price": "6.493,82 ARS",
-      "priceValue": 6493.82,
+      "price": "6.493,66 ARS",
+      "priceValue": 6493.66,
       "currency": "ARS"
     },
     {
@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/oppenheimer/umc.cmc.5gylew9icuhfiifdv3oxwxen8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1710346379",
-      "price": "13.003,91 ARS",
-      "priceValue": 13003.91,
+      "price": "13.003,59 ARS",
+      "priceValue": 13003.59,
       "currency": "ARS"
     }
   ],
@@ -60,7 +60,7 @@
   "matchedYear": 2023,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/oppenheimer",
   "source": "JustWatch",
-  "updatedAt": "2026-12-24T07:11:50.159Z",
+  "updatedAt": "2026-12-24T13:02:40.941Z",
   "itemId": "movie-102",
   "imdbId": null,
   "title": "Oppenheimer",

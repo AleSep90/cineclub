@@ -1,8 +1,21 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 10,
+  "total": 11,
   "items": [
+    {
+      "itemId": "movie-new-tt0137523",
+      "imdbId": "tt0137523",
+      "title": "Fight Club",
+      "originalTitle": "Fight Club",
+      "localizedTitle": "El club de la pelea",
+      "year": "1999",
+      "firstYear": 1999,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.8,
+      "poster": ""
+    },
     {
       "itemId": "movie-97",
       "imdbId": null,

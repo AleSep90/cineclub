@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Diamond Films Plus Amazon Channel",
+      "packageName": "Diamond Films Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.caa9f70c-b83e-7852-9a85-b6a0046116d6",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Looper",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/looper",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.808Z",
+  "itemId": "movie-new-tt1276104",
+  "imdbId": "tt1276104",
+  "title": "Looper",
+  "year": "2012",
+  "type": "movie"
+}

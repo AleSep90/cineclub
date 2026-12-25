@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/la-peor-persona-del-mundo/umc.cmc.2hnkifuob5arwcg23hx1khztd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1632543850",
-      "price": "3.238,77 ARS",
-      "priceValue": 3238.77,
+      "price": "3.243,72 ARS",
+      "priceValue": 3243.72,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/la-peor-persona-del-mundo/umc.cmc.2hnkifuob5arwcg23hx1khztd?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1632543850",
-      "price": "8.121,34 ARS",
-      "priceValue": 8121.34,
+      "price": "8.133,76 ARS",
+      "priceValue": 8133.76,
       "currency": "ARS"
     },
     {
@@ -60,7 +60,7 @@
   "matchedYear": 2021,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/verdens-verste-menneske",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:35:02.677Z",
+  "updatedAt": "2026-12-25T12:58:07.148Z",
   "itemId": "movie-new-tt10370710",
   "imdbId": "tt10370710",
   "title": "The Worst Person in the World",

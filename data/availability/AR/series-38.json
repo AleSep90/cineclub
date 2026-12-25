@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bba64ce3-ec59-4864-908f-811d9cd92320",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FREE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.bba64ce3-ec59-4864-908f-811d9cd92320",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Fleabag",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/fleabag",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:08.943Z",
+  "itemId": "series-38",
+  "imdbId": null,
+  "title": "Fleabag",
+  "year": "2016–2019",
+  "type": "series"
+}

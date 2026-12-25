@@ -1,8 +1,21 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 6,
+  "total": 10,
   "items": [
+    {
+      "itemId": "movie-new-tt0137523",
+      "imdbId": "tt0137523",
+      "title": "Fight Club",
+      "originalTitle": "Fight Club",
+      "localizedTitle": "El club de la pelea",
+      "year": "1999",
+      "firstYear": 1999,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.8,
+      "poster": ""
+    },
     {
       "itemId": "movie-66",
       "imdbId": null,
@@ -38,6 +51,19 @@
       "year": "2010",
       "firstYear": 2010,
       "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0167404",
+      "imdbId": "tt0167404",
+      "title": "The Sixth Sense",
+      "originalTitle": "The Sixth Sense",
+      "localizedTitle": "Sexto sentido",
+      "year": "1999",
+      "firstYear": 1999,
+      "genre": "Terror y suspenso",
       "type": "movie",
       "rating": 8.2,
       "poster": ""
@@ -79,6 +105,32 @@
       "genre": "Crimen y misterio",
       "type": "movie",
       "rating": 7.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-139",
+      "imdbId": null,
+      "title": "Train to Busan",
+      "originalTitle": "Train to Busan",
+      "localizedTitle": "",
+      "year": "2016",
+      "firstYear": 2016,
+      "genre": "Terror",
+      "type": "movie",
+      "rating": 7.6,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt5727208",
+      "imdbId": "tt5727208",
+      "title": "Uncut Gems",
+      "originalTitle": "Uncut Gems",
+      "localizedTitle": "Diamantes en bruto",
+      "year": "2019",
+      "firstYear": 2019,
+      "genre": "Crimen y misterio",
+      "type": "movie",
+      "rating": 7.4,
       "poster": ""
     }
   ]

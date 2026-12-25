@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/rio-mistico/umc.cmc.283gpo45xzl57fp4tsgjiqbgk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A540717367",
-      "price": "6.481,66 ARS",
-      "priceValue": 6481.66,
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/rio-mistico/umc.cmc.283gpo45xzl57fp4tsgjiqbgk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A540717367",
-      "price": "12.979,57 ARS",
-      "priceValue": 12979.57,
+      "price": "13.023,79 ARS",
+      "priceValue": 13023.79,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 2003,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/mystic-river",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:34:57.710Z",
+  "updatedAt": "2026-12-25T12:58:05.392Z",
   "itemId": "movie-new-tt0327056",
   "imdbId": "tt0327056",
   "title": "Mystic River",

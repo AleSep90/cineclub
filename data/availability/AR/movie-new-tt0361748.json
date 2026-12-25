@@ -1,0 +1,78 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/52550493",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
+      "price": "3.900,00 ARS",
+      "priceValue": 3900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/bastardos-sin-gloria/umc.cmc.3r1vekw1q5380qojcz9t1ie6a?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389728092",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.443db758-06aa-47ac-ac2d-ef6dfd2fd8d8",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/bastardos-sin-gloria/umc.cmc.3r1vekw1q5380qojcz9t1ie6a?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389728092",
+      "price": "13.023,79 ARS",
+      "priceValue": 13023.79,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Malditos bastardos",
+  "matchedYear": 2009,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/malditos-bastardos",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.053Z",
+  "itemId": "movie-new-tt0361748",
+  "imdbId": "tt0361748",
+  "title": "Inglourious Basterds",
+  "year": "2009",
+  "type": "movie"
+}

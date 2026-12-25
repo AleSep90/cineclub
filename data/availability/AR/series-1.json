@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MGM+ Apple TV Channel",
+      "packageName": "MGM+ Apple TV Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MGM Plus Amazon Channel",
+      "packageName": "MGM Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.465751b5-bf4c-42c3-ac47-de5a8b25550d",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Spartacus",
+  "matchedYear": 2010,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/spartacus",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:07.111Z",
+  "itemId": "series-1",
+  "imdbId": null,
+  "title": "Spartacus",
+  "year": "2010–2013",
+  "type": "series"
+}

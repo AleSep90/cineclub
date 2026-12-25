@@ -1,0 +1,69 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MGM+ Apple TV Channel",
+      "packageName": "MGM+ Apple TV Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MGM Plus Amazon Channel",
+      "packageName": "MGM Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29ed40c8-6586-404e-88bb-d5fc764833db",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29ed40c8-6586-404e-88bb-d5fc764833db",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/fargo/umc.cmc.46zwrnq6440y8iaj43gwm3v2d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A341289724",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.29ed40c8-6586-404e-88bb-d5fc764833db",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/fargo/umc.cmc.46zwrnq6440y8iaj43gwm3v2d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A341289724",
+      "price": "24.433,87 ARS",
+      "priceValue": 24433.87,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Fargo. Secuestro voluntario",
+  "matchedYear": 1996,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/fargo",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.015Z",
+  "itemId": "movie-new-tt0116282",
+  "imdbId": "tt0116282",
+  "title": "Fargo",
+  "year": "1996",
+  "type": "movie"
+}

@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/26797528",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-219a5dfc-1b65-4644-9415-044c7d3a425d",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El sexto sentido",
+  "matchedYear": 1999,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-sexto-sentido",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:06.424Z",
+  "itemId": "movie-new-tt0167404",
+  "imdbId": "tt0167404",
+  "title": "The Sixth Sense",
+  "year": "1999",
+  "type": "movie"
+}

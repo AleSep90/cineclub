@@ -1,0 +1,87 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04c37544-e5d9-48a2-b874-35545a915118",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/21786209",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Runtime",
+      "packageName": "Runtime",
+      "monetizationType": "ADS",
+      "url": "https://runtime.tv/node/24375",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Looke Amazon Channel",
+      "packageName": "Looke Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04c37544-e5d9-48a2-b874-35545a915118",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04c37544-e5d9-48a2-b874-35545a915118",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/lo-inimaginable/umc.cmc.4j8ibwir5vhw3tbqmp11qz0wf?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1577957332",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.04c37544-e5d9-48a2-b874-35545a915118",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/lo-inimaginable/umc.cmc.4j8ibwir5vhw3tbqmp11qz0wf?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1577957332",
+      "price": "14.653,80 ARS",
+      "priceValue": 14653.8,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Unthinkable",
+  "matchedYear": 2018,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/the-unthinkable",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:04.924Z",
+  "itemId": "movie-opportunity-tt5227746",
+  "imdbId": "tt5227746",
+  "title": "The Unthinkable",
+  "year": "2018",
+  "type": "movie"
+}

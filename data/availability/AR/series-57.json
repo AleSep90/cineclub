@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Prime Video",
+      "packageName": "Amazon Prime Video",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.45ba2d25-2be9-4e39-96ce-91ef0e5c3b29",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": " Luther",
+  "matchedYear": 2010,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/luther",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:09.828Z",
+  "itemId": "series-57",
+  "imdbId": null,
+  "title": "Luther",
+  "year": "2010–2019",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Diamond Films Plus Amazon Channel",
+      "packageName": "Diamond Films Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.36813ee4-5367-400d-986c-9d9c43a6cc76",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El luchador",
+  "matchedYear": 2008,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-luchador-2008",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:06.602Z",
+  "itemId": "movie-new-tt1125849",
+  "imdbId": "tt1125849",
+  "title": "The Wrestler",
+  "year": "2008",
+  "type": "movie"
+}

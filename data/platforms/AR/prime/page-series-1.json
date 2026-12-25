@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 7,
+  "total": 9,
   "items": [
     {
       "itemId": "series-54",
@@ -25,6 +25,19 @@
       "year": "2010–2015",
       "firstYear": 2010,
       "genre": "Drama",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-38",
+      "imdbId": null,
+      "title": "Fleabag",
+      "originalTitle": "Fleabag",
+      "localizedTitle": "",
+      "year": "2016–2019",
+      "firstYear": 2016,
+      "genre": "Comedia",
       "type": "series",
       "rating": 8.7,
       "poster": ""
@@ -66,6 +79,19 @@
       "genre": "Ciencia ficción y fantasía",
       "type": "series",
       "rating": 8.5,
+      "poster": ""
+    },
+    {
+      "itemId": "series-57",
+      "imdbId": null,
+      "title": "Luther",
+      "originalTitle": "Luther",
+      "localizedTitle": "",
+      "year": "2010–2019",
+      "firstYear": 2010,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.4,
       "poster": ""
     },
     {

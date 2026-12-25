@@ -1,0 +1,60 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/49133379",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/17646022",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/e51c8366-7aed-4af9-bc7e-f7e8188ac7da?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.c6a9f792-1ba0-5818-6e89-54f8350da6fb",
+      "price": "10.900,00 ARS",
+      "priceValue": 10900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/la-chica-del-dragon-tatuado/umc.cmc.3xurji5y3xzb0sjj3xwc6s868?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A513937626",
+      "price": "21.173,84 ARS",
+      "priceValue": 21173.84,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Millennium: Los hombres que no amaban a las mujeres",
+  "matchedYear": 2011,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/la-chica-del-dragon-tatuado",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.442Z",
+  "itemId": "movie-new-tt1568346",
+  "imdbId": "tt1568346",
+  "title": "The Girl with the Dragon Tattoo",
+  "year": "2011",
+  "type": "movie"
+}

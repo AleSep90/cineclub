@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/the-animatrix/umc.cmc.4h6fc2rhmaw95u87x3mbdalw5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A575781229",
-      "price": "6.493,82 ARS",
-      "priceValue": 6493.82,
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/the-animatrix/umc.cmc.4h6fc2rhmaw95u87x3mbdalw5?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A575781229",
-      "price": "13.003,91 ARS",
-      "priceValue": 13003.91,
+      "price": "13.023,79 ARS",
+      "priceValue": 13023.79,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 2003,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/animatrix",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:35:00.343Z",
+  "updatedAt": "2026-12-25T12:58:06.247Z",
   "itemId": "movie-new-tt0328832",
   "imdbId": "tt0328832",
   "title": "The Animatrix",

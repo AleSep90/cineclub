@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-9b47c2f6-5f55-481a-95d8-1d3a87f7777d",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Boogeyman",
+  "matchedYear": 2023,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-coco",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:04.799Z",
+  "itemId": "movie-opportunity-tt3427252",
+  "imdbId": "tt3427252",
+  "title": "The Boogeyman",
+  "year": "2023",
+  "type": "movie"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/60bbaf1e-a217-4e3b-a0ac-7eae64d41acf?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Boardwalk Empire",
+  "matchedYear": 2010,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/boardwalk-empire",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:09.541Z",
+  "itemId": "series-51",
+  "imdbId": null,
+  "title": "Boardwalk Empire",
+  "year": "2010–2014",
+  "type": "series"
+}

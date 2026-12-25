@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/c07ae042-082e-4b53-ba86-b6ac5e3004db?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.e8d4f30e-4ba7-48c0-a9f1-1f168d634f85",
+      "price": "31.800,00 ARS",
+      "priceValue": 31800,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Last of Us",
+  "matchedYear": 2023,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/los-ultimos-de-nosotros",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:08.580Z",
+  "itemId": "series-31",
+  "imdbId": null,
+  "title": "The Last of Us",
+  "year": "2023–",
+  "type": "series"
+}

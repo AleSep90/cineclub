@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Lionsgate+ Amazon Channel",
+      "packageName": "Lionsgate+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.405eb38a-1a1a-41eb-97f4-c5bb26ba3063",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Filmelier Plus Amazon Channel",
+      "packageName": "Filmelier Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.405eb38a-1a1a-41eb-97f4-c5bb26ba3063",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Réquiem por un sueño",
+  "matchedYear": 2000,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/requiem-por-un-sueno",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.210Z",
+  "itemId": "movie-new-tt0180093",
+  "imdbId": "tt0180093",
+  "title": "Requiem for a Dream",
+  "year": "2000",
+  "type": "movie"
+}

@@ -1,0 +1,42 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/70153404",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/0e33e070-5a45-425a-b655-9d7a7a6658ba?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.9f335d0d-3139-402b-81a1-5acc7322247e",
+      "price": "412.000,00 ARS",
+      "priceValue": 412000,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Friends",
+  "matchedYear": 1994,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/friends",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:09.018Z",
+  "itemId": "series-39",
+  "imdbId": null,
+  "title": "Friends",
+  "year": "1994–2004",
+  "type": "series"
+}

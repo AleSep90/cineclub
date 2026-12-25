@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 21,
+  "total": 24,
   "items": [
     {
       "itemId": "series-76",
@@ -17,6 +17,19 @@
       "poster": ""
     },
     {
+      "itemId": "series-50",
+      "imdbId": null,
+      "title": "Better Call Saul",
+      "originalTitle": "Better Call Saul",
+      "localizedTitle": "",
+      "year": "2015–2022",
+      "firstYear": 2015,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 9,
+      "poster": ""
+    },
+    {
       "itemId": "series-54",
       "imdbId": null,
       "title": "Fargo",
@@ -25,6 +38,19 @@
       "year": "2014–",
       "firstYear": 2014,
       "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.9,
+      "poster": ""
+    },
+    {
+      "itemId": "series-39",
+      "imdbId": null,
+      "title": "Friends",
+      "originalTitle": "Friends",
+      "localizedTitle": "",
+      "year": "1994–2004",
+      "firstYear": 1994,
+      "genre": "Comedia",
       "type": "series",
       "rating": 8.9,
       "poster": ""
@@ -116,6 +142,19 @@
       "year": "2016–2022",
       "firstYear": 2016,
       "genre": "Comedia negra",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-25",
+      "imdbId": null,
+      "title": "Stranger Things",
+      "originalTitle": "Stranger Things",
+      "localizedTitle": "",
+      "year": "2016–2025",
+      "firstYear": 2016,
+      "genre": "Ciencia ficción y fantasía",
       "type": "series",
       "rating": 8.6,
       "poster": ""

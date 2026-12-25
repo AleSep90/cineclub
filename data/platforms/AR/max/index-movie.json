@@ -2,9 +2,9 @@
   "provider": "max",
   "country": "AR",
   "type": "movie",
-  "total": 10,
+  "total": 14,
   "pageSize": 50,
   "pages": 1,
-  "updatedAt": "2026-12-25T07:14:18.168Z",
+  "updatedAt": "2026-12-25T12:58:24.017Z",
   "source": "JustWatch"
 }

@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Adrenalina Pura Amazon channel",
+      "packageName": "Adrenalina Pura Amazon channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.190d3bc7-4bca-42b8-b161-d18f3be5ea5a",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Adrenalina Pura Apple TV channel",
+      "packageName": "Adrenalina Pura Apple TV channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/sin-nada-que-perder/umc.cmc.3zdd8gynmlcesek4t9ccfa4xa?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1234446163",
+      "price": "4.873,73 ARS",
+      "priceValue": 4873.72,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/sin-nada-que-perder/umc.cmc.3zdd8gynmlcesek4t9ccfa4xa?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1234446163",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Comanchería",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/comancheria",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.589Z",
+  "itemId": "movie-new-tt2582782",
+  "imdbId": "tt2582782",
+  "title": "Hell or High Water",
+  "year": "2016",
+  "type": "movie"
+}

@@ -1,8 +1,34 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 10,
+  "total": 14,
   "items": [
+    {
+      "itemId": "movie-new-tt0120586",
+      "imdbId": "tt0120586",
+      "title": "American History X",
+      "originalTitle": "American History X",
+      "localizedTitle": "",
+      "year": "1998",
+      "firstYear": 1998,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 8.5,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1853728",
+      "imdbId": "tt1853728",
+      "title": "Django Unchained",
+      "originalTitle": "Django Unchained",
+      "localizedTitle": "Django sin cadenas",
+      "year": "2012",
+      "firstYear": 2012,
+      "genre": "Western y aventura",
+      "type": "movie",
+      "rating": 8.5,
+      "poster": ""
+    },
     {
       "itemId": "movie-new-tt0208092",
       "imdbId": "tt0208092",
@@ -56,6 +82,19 @@
       "poster": ""
     },
     {
+      "itemId": "movie-new-tt0118749",
+      "imdbId": "tt0118749",
+      "title": "Boogie Nights",
+      "originalTitle": "Boogie Nights",
+      "localizedTitle": "Juegos de placer",
+      "year": "1997",
+      "firstYear": 1997,
+      "genre": "Drama",
+      "type": "movie",
+      "rating": 7.9,
+      "poster": ""
+    },
+    {
       "itemId": "movie-new-tt0327056",
       "imdbId": "tt0327056",
       "title": "Mystic River",
@@ -90,6 +129,19 @@
       "year": "2022",
       "firstYear": 2022,
       "genre": "Animación",
+      "type": "movie",
+      "rating": 7.8,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt1568346",
+      "imdbId": "tt1568346",
+      "title": "The Girl with the Dragon Tattoo",
+      "originalTitle": "The Girl with the Dragon Tattoo",
+      "localizedTitle": "La chica del dragón tatuado",
+      "year": "2011",
+      "firstYear": 2011,
+      "genre": "Crimen y misterio",
       "type": "movie",
       "rating": 7.8,
       "poster": ""

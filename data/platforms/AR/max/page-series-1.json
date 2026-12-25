@@ -1,8 +1,34 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 18,
+  "total": 22,
   "items": [
+    {
+      "itemId": "series-77",
+      "imdbId": null,
+      "title": "Chernobyl",
+      "originalTitle": "Chernobyl",
+      "localizedTitle": "",
+      "year": "2019",
+      "firstYear": 2019,
+      "genre": "Drama",
+      "type": "series",
+      "rating": 9.3,
+      "poster": ""
+    },
+    {
+      "itemId": "series-39",
+      "imdbId": null,
+      "title": "Friends",
+      "originalTitle": "Friends",
+      "localizedTitle": "",
+      "year": "1994–2004",
+      "firstYear": 1994,
+      "genre": "Comedia",
+      "type": "series",
+      "rating": 8.9,
+      "poster": ""
+    },
     {
       "itemId": "series-82",
       "imdbId": null,
@@ -53,6 +79,32 @@
       "genre": "Animación adulta",
       "type": "series",
       "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-31",
+      "imdbId": null,
+      "title": "The Last of Us",
+      "originalTitle": "The Last of Us",
+      "localizedTitle": "",
+      "year": "2023–",
+      "firstYear": 2023,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-51",
+      "imdbId": null,
+      "title": "Boardwalk Empire",
+      "originalTitle": "Boardwalk Empire",
+      "localizedTitle": "",
+      "year": "2010–2014",
+      "firstYear": 2010,
+      "genre": "Crimen y misterio",
+      "type": "series",
+      "rating": 8.6,
       "poster": ""
     },
     {

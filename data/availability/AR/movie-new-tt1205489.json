@@ -1,0 +1,51 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f695-f2cb-ae46-305e-865a08e8c44e",
+      "price": "3.400,00 ARS",
+      "priceValue": 3400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/gran-torino/umc.cmc.15qlx2wxzhn9dp55cub1lb814?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A399131437",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/gran-torino/umc.cmc.15qlx2wxzhn9dp55cub1lb814?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A399131437",
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.22a9f695-f2cb-ae46-305e-865a08e8c44e",
+      "price": "6.900,00 ARS",
+      "priceValue": 6900,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Gran Torino",
+  "matchedYear": 2008,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/gran-torino",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.191Z",
+  "itemId": "movie-new-tt1205489",
+  "imdbId": "tt1205489",
+  "title": "Gran Torino",
+  "year": "2008",
+  "type": "movie"
+}

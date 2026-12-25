@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/there-will-be-blood/umc.cmc.45s5e33zqu277lcdym5taili?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520774222",
-      "price": "6.481,66 ARS",
-      "priceValue": 6481.66,
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
       "currency": "ARS"
     },
     {
@@ -60,8 +60,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/there-will-be-blood/umc.cmc.45s5e33zqu277lcdym5taili?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520774222",
-      "price": "16.228,53 ARS",
-      "priceValue": 16228.53,
+      "price": "16.283,81 ARS",
+      "priceValue": 16283.81,
       "currency": "ARS"
     }
   ],
@@ -69,7 +69,7 @@
   "matchedYear": 2007,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/pozos-de-ambicion",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:34:57.387Z",
+  "updatedAt": "2026-12-25T12:58:05.245Z",
   "itemId": "movie-new-tt0469494",
   "imdbId": "tt0469494",
   "title": "There Will Be Blood",

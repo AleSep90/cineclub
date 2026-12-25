@@ -33,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/relatos-salvajes/umc.cmc.30rue1a0u206yvmeypkki00l2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A957039820",
-      "price": "6.493,66 ARS",
-      "priceValue": 6493.66,
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/relatos-salvajes/umc.cmc.30rue1a0u206yvmeypkki00l2?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A957039820",
-      "price": "6.493,66 ARS",
-      "priceValue": 6493.66,
+      "price": "6.503,74 ARS",
+      "priceValue": 6503.74,
       "currency": "ARS"
     },
     {
@@ -60,7 +60,7 @@
   "matchedYear": 2014,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/relatos-salvajes",
   "source": "JustWatch",
-  "updatedAt": "2026-12-25T07:13:11.150Z",
+  "updatedAt": "2026-12-25T12:58:00.480Z",
   "itemId": "movie-79",
   "imdbId": null,
   "title": "Relatos salvajes",

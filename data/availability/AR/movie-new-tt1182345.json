@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/en-la-luna/umc.cmc.kn4jms59nt6y439vqjwgom31?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A424392844",
-      "price": "8.106,14 ARS",
-      "priceValue": 8106.14,
+      "price": "8.133,76 ARS",
+      "priceValue": 8133.76,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/en-la-luna/umc.cmc.kn4jms59nt6y439vqjwgom31?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A424392844",
-      "price": "21.101,96 ARS",
-      "priceValue": 21101.96,
+      "price": "21.173,84 ARS",
+      "priceValue": 21173.84,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 2009,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/moon",
   "source": "JustWatch",
-  "updatedAt": "2026-12-23T07:34:59.054Z",
+  "updatedAt": "2026-12-25T12:58:05.792Z",
   "itemId": "movie-new-tt1182345",
   "imdbId": "tt1182345",
   "title": "Moon",

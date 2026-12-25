@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 2,
+  "total": 3,
   "items": [
     {
       "itemId": "movie-new-tt2024544",
@@ -14,6 +14,19 @@
       "genre": "Drama",
       "type": "movie",
       "rating": 8.1,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-139",
+      "imdbId": null,
+      "title": "Train to Busan",
+      "originalTitle": "Train to Busan",
+      "localizedTitle": "",
+      "year": "2016",
+      "firstYear": 2016,
+      "genre": "Terror",
+      "type": "movie",
+      "rating": 7.6,
       "poster": ""
     },
     {

@@ -1,0 +1,87 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/49034815",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MovistarTV",
+      "packageName": "MovistarTV",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/13559815",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/show/2cddf6a2-495f-4361-aec5-e33738340638?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Filmelier Plus Amazon Channel",
+      "packageName": "Filmelier Plus Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.df4459d4-4b28-4ac8-97f3-250e99ea1bf5",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9",
+      "price": "400,00 ARS",
+      "priceValue": 400,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/django-sin-cadenas/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426",
+      "price": "9.763,77 ARS",
+      "priceValue": 9763.77,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a8aa7ad1-9133-47b6-8286-616bf2d5d5c9",
+      "price": "10.900,00 ARS",
+      "priceValue": 10900,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/django-sin-cadenas/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426",
+      "price": "21.173,84 ARS",
+      "priceValue": 21173.84,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Django desencadenado",
+  "matchedYear": 2012,
+  "justwatchUrl": "https://www.justwatch.com/ar/pelicula/django-desencadenado",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:05.102Z",
+  "itemId": "movie-new-tt1853728",
+  "imdbId": "tt1853728",
+  "title": "Django Unchained",
+  "year": "2012",
+  "type": "movie"
+}

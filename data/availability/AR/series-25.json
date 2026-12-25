@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80057281",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Stranger Things",
+  "matchedYear": 2016,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/stranger-things",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:08.231Z",
+  "itemId": "series-25",
+  "imdbId": null,
+  "title": "Stranger Things",
+  "year": "2016–2025",
+  "type": "series"
+}

@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Apple TV",
+      "packageName": "Apple TV",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar/episode/dia-de-la-libertad/umc.cmc.4v3gat04y129mm0smdu6ea3dh?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0026501001&showId=umc.cmc.3yksgc857px0k0rqe5zd4jice",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Amazon Channel",
+      "packageName": "Apple TV Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.70f6c0ef-d26b-49f2-804f-3672af2330b4",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Silo",
+  "matchedYear": 2023,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/silo",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-25T12:58:08.188Z",
+  "itemId": "series-24",
+  "imdbId": null,
+  "title": "Silo",
+  "year": "2023–",
+  "type": "series"
+}

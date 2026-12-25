@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 24,
+  "total": 28,
   "items": [
     {
       "itemId": "series-79",
@@ -173,6 +173,19 @@
       "poster": ""
     },
     {
+      "itemId": "movie-new-tt0167404",
+      "imdbId": "tt0167404",
+      "title": "The Sixth Sense",
+      "originalTitle": "The Sixth Sense",
+      "localizedTitle": "Sexto sentido",
+      "year": "1999",
+      "firstYear": 1999,
+      "genre": "Terror y suspenso",
+      "type": "movie",
+      "rating": 8.2,
+      "poster": ""
+    },
+    {
       "itemId": "movie-90",
       "imdbId": null,
       "title": "Free Solo",
@@ -209,6 +222,19 @@
       "genre": "Drama",
       "type": "series",
       "rating": 8.1,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt2948372",
+      "imdbId": "tt2948372",
+      "title": "Soul",
+      "originalTitle": "Soul",
+      "localizedTitle": "",
+      "year": "2020",
+      "firstYear": 2020,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 8,
       "poster": ""
     },
     {
@@ -314,6 +340,32 @@
       "type": "series",
       "rating": 6.7,
       "poster": ""
+    },
+    {
+      "itemId": "movie-opportunity-tt3427252",
+      "imdbId": "tt3427252",
+      "title": "The Boogeyman",
+      "originalTitle": "The Boogeyman",
+      "localizedTitle": "Boogeyman: Tu miedo es real",
+      "year": "2023",
+      "firstYear": 2023,
+      "genre": "Terror",
+      "type": "movie",
+      "rating": 5.9,
+      "poster": "https://images.metahub.space/poster/medium/tt3427252/img"
+    },
+    {
+      "itemId": "movie-opportunity-tt10298840",
+      "imdbId": "tt10298840",
+      "title": "Strange World",
+      "originalTitle": "Strange World",
+      "localizedTitle": "Mundo extraño",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Animación",
+      "type": "movie",
+      "rating": 5.7,
+      "poster": "https://images.metahub.space/poster/medium/tt10298840/img"
     }
   ]
 }

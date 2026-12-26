@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389353997",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.503,71 ARS",
+      "priceValue": 6503.71,
       "currency": "ARS"
     },
     {
@@ -69,8 +69,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/forrest-gump/umc.cmc.5ov9f55aw8qvmd5pumhgnwu3e?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389353997",
-      "price": "16.283,81 ARS",
-      "priceValue": 16283.81,
+      "price": "16.283,72 ARS",
+      "priceValue": 16283.72,
       "currency": "ARS"
     }
   ],
@@ -78,7 +78,7 @@
   "matchedYear": 1994,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/forrest-gump",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:00:58.777Z",
+  "updatedAt": "2026-12-26T12:54:08.906Z",
   "itemId": "movie-97",
   "imdbId": null,
   "title": "Forrest Gump",

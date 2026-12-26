@@ -22,19 +22,19 @@
     {
       "providerName": "Apple TV Store",
       "packageName": "Apple TV Store",
-      "monetizationType": "RENT",
+      "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/zodiaco/umc.cmc.72ndda4xnbbkiggs8mk8ndpfk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A527042918",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.503,71 ARS",
+      "priceValue": 6503.71,
       "currency": "ARS"
     },
     {
       "providerName": "Apple TV Store",
       "packageName": "Apple TV Store",
-      "monetizationType": "BUY",
+      "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/zodiaco/umc.cmc.72ndda4xnbbkiggs8mk8ndpfk?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A527042918",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.503,71 ARS",
+      "priceValue": 6503.71,
       "currency": "ARS"
     },
     {
@@ -51,7 +51,7 @@
   "matchedYear": 2007,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/zodiac",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:00:58.170Z",
+  "updatedAt": "2026-12-26T12:54:08.403Z",
   "itemId": "movie-88",
   "imdbId": null,
   "title": "Zodiac",

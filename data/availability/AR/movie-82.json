@@ -22,19 +22,19 @@
     {
       "providerName": "Apple TV Store",
       "packageName": "Apple TV Store",
-      "monetizationType": "RENT",
+      "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1047029460",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.503,71 ARS",
+      "priceValue": 6503.71,
       "currency": "ARS"
     },
     {
       "providerName": "Apple TV Store",
       "packageName": "Apple TV Store",
-      "monetizationType": "BUY",
+      "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1047029460",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.503,71 ARS",
+      "priceValue": 6503.71,
       "currency": "ARS"
     }
   ],
@@ -42,7 +42,7 @@
   "matchedYear": 2015,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/sicario",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:00:57.203Z",
+  "updatedAt": "2026-12-26T12:54:07.939Z",
   "itemId": "movie-82",
   "imdbId": null,
   "title": "Sicario",

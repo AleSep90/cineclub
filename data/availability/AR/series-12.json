@@ -32,16 +32,7 @@
       "providerName": "HBO Max",
       "packageName": "HBO Max",
       "monetizationType": "FLATRATE",
-      "url": "https://play.hbomax.com/video/watch/f4f4f29e-c5e8-4e03-a0bf-741f7cca48a8?utm_source=universal_search",
-      "price": "",
-      "priceValue": null,
-      "currency": "ARS"
-    },
-    {
-      "providerName": "HBO Max",
-      "packageName": "HBO Max",
-      "monetizationType": "FLATRATE",
-      "url": "https://play.hbomax.com/video/watch/a22c9047-af88-44ef-be21-5a1cdb800801?utm_source=universal_search",
+      "url": "https://play.hbomax.com/video/watch/53edca4a-25ad-48cb-9b6b-4a64d759dc51?utm_source=universal_search",
       "price": "",
       "priceValue": null,
       "currency": "ARS"
@@ -51,7 +42,7 @@
   "matchedYear": 1997,
   "justwatchUrl": "https://www.justwatch.com/ar/serie/south-park",
   "source": "JustWatch",
-  "updatedAt": "2026-12-25T12:58:07.686Z",
+  "updatedAt": "2026-12-26T07:01:04.948Z",
   "itemId": "series-12",
   "imdbId": null,
   "title": "South Park",

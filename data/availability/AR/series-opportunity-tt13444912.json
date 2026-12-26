@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/81112336",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "El club de la medianoche",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/the-midnight-club",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:09.599Z",
+  "itemId": "series-opportunity-tt13444912",
+  "imdbId": "tt13444912",
+  "title": "The Midnight Club",
+  "year": "2022",
+  "type": "series"
+}

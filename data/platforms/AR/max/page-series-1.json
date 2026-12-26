@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 22,
+  "total": 23,
   "items": [
     {
       "itemId": "series-77",
@@ -115,6 +115,19 @@
       "localizedTitle": "",
       "year": "2019–",
       "firstYear": 2019,
+      "genre": "Animación adulta",
+      "type": "series",
+      "rating": 8.6,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt21056886",
+      "imdbId": "tt21056886",
+      "title": "Scavengers Reign",
+      "originalTitle": "Scavengers Reign",
+      "localizedTitle": "",
+      "year": "2023",
+      "firstYear": 2023,
       "genre": "Animación adulta",
       "type": "series",
       "rating": 8.6,

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/81443363",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Okupas",
+  "matchedYear": 2000,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/okupas",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:09.389Z",
+  "itemId": "series-94",
+  "imdbId": null,
+  "title": "Okupas",
+  "year": "2000",
+  "type": "series"
+}

@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/81144203",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Samurái de ojos azules",
+  "matchedYear": 2023,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/samurai-de-ojos-azules",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:10.370Z",
+  "itemId": "series-new-tt13309742",
+  "imdbId": "tt13309742",
+  "title": "Blue Eye Samurai",
+  "year": "2023–",
+  "type": "series"
+}

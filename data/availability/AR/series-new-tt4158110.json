@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Universal+ Amazon Channel",
+      "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.05472350-acc6-4c1d-8442-fa4d590c85cd",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.79216b1a-2437-40bb-9780-e6df780fefeb",
+      "price": "37.600,00 ARS",
+      "priceValue": 37600,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Mr. Robot",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/mr-robot",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:09.801Z",
+  "itemId": "series-new-tt4158110",
+  "imdbId": "tt4158110",
+  "title": "Mr. Robot",
+  "year": "2015–2019",
+  "type": "series"
+}

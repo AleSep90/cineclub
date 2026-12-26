@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Netflix",
+      "packageName": "Netflix",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.netflix.com/title/80074249",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "The Last Kingdom Guerra de Reyes",
+  "matchedYear": 2015,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/el-ultimo-reino",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:09.954Z",
+  "itemId": "series-new-tt4179452",
+  "imdbId": "tt4179452",
+  "title": "The Last Kingdom",
+  "year": "2015–2022",
+  "type": "series"
+}

@@ -1,0 +1,33 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Apple TV",
+      "packageName": "Apple TV",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar/episode/el-fracaso-es-contagioso/umc.cmc.72legmwolm5ytctyq637r6x0?at=1000l3V2&ct=app_tvplus&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.4000%3AA0006401001&showId=umc.cmc.2szz3fdt71tl1ulnbp8utgq5o",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Amazon Channel",
+      "packageName": "Apple TV Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.6bfbde87-5fff-4b2d-9358-81c4dfeddf30",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Caballos lentos",
+  "matchedYear": 2022,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/slow-horses",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:10.747Z",
+  "itemId": "series-new-tt5875444",
+  "imdbId": "tt5875444",
+  "title": "Slow Horses",
+  "year": "2022–",
+  "type": "series"
+}

@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 34,
+  "total": 38,
   "items": [
     {
       "itemId": "series-76",
@@ -56,6 +56,19 @@
       "poster": ""
     },
     {
+      "itemId": "series-94",
+      "imdbId": null,
+      "title": "Okupas",
+      "originalTitle": "Okupas",
+      "localizedTitle": "",
+      "year": "2000",
+      "firstYear": 2000,
+      "genre": "Internacional y latinoamericana",
+      "type": "series",
+      "rating": 8.9,
+      "poster": ""
+    },
+    {
       "itemId": "movie-new-tt0137523",
       "imdbId": "tt0137523",
       "title": "Fight Club",
@@ -77,6 +90,19 @@
       "year": "2011–",
       "firstYear": 2011,
       "genre": "Ciencia ficción y fantasía",
+      "type": "series",
+      "rating": 8.7,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt13309742",
+      "imdbId": "tt13309742",
+      "title": "Blue Eye Samurai",
+      "originalTitle": "Blue Eye Samurai",
+      "localizedTitle": "Samurái de ojos azules",
+      "year": "2023–",
+      "firstYear": 2023,
+      "genre": "Animación adulta",
       "type": "series",
       "rating": 8.7,
       "poster": ""
@@ -220,6 +246,19 @@
       "year": "2022–2023",
       "firstYear": 2022,
       "genre": "Animación adulta",
+      "type": "series",
+      "rating": 8.5,
+      "poster": ""
+    },
+    {
+      "itemId": "series-new-tt4179452",
+      "imdbId": "tt4179452",
+      "title": "The Last Kingdom",
+      "originalTitle": "The Last Kingdom",
+      "localizedTitle": "El último reino",
+      "year": "2015–2022",
+      "firstYear": 2015,
+      "genre": "Acción y aventura",
       "type": "series",
       "rating": 8.5,
       "poster": ""
@@ -444,6 +483,19 @@
       "type": "series",
       "rating": 6.6,
       "poster": "https://images.metahub.space/poster/medium/tt8923854/img"
+    },
+    {
+      "itemId": "series-opportunity-tt13444912",
+      "imdbId": "tt13444912",
+      "title": "The Midnight Club",
+      "originalTitle": "The Midnight Club",
+      "localizedTitle": "El club de la medianoche",
+      "year": "2022",
+      "firstYear": 2022,
+      "genre": "Terror",
+      "type": "series",
+      "rating": 6.5,
+      "poster": "https://images.metahub.space/poster/medium/tt13444912/img"
     }
   ]
 }

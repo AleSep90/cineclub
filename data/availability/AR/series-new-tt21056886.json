@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "HBO Max",
+      "packageName": "HBO Max",
+      "monetizationType": "FLATRATE",
+      "url": "https://play.hbomax.com/video/watch/59ae6631-f918-475d-bbd5-ed3978562197?utm_source=universal_search",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Planeta de recolectores",
+  "matchedYear": 2023,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/scavengers-reign",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:10.350Z",
+  "itemId": "series-new-tt21056886",
+  "imdbId": "tt21056886",
+  "title": "Scavengers Reign",
+  "year": "2023",
+  "type": "series"
+}

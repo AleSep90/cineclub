@@ -1,0 +1,24 @@
+{
+  "matched": true,
+  "offers": [
+    {
+      "providerName": "Pluto TV",
+      "packageName": "Pluto TV",
+      "monetizationType": "ADS",
+      "url": "https://pluto.tv/on-demand/series/halt-and-catch-fire-lt/season/3/episode/y-fue-ella-2015-3-6?utm_medium=deeplink&utm_source=justwatch",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    }
+  ],
+  "matchedTitle": "Halt and Catch Fire",
+  "matchedYear": 2014,
+  "justwatchUrl": "https://www.justwatch.com/ar/serie/halt-and-catch-fire",
+  "source": "JustWatch",
+  "updatedAt": "2026-12-26T07:01:10.721Z",
+  "itemId": "series-new-tt2543312",
+  "imdbId": "tt2543312",
+  "title": "Halt and Catch Fire",
+  "year": "2014–2017",
+  "type": "series"
+}

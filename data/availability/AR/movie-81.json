@@ -33,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/la-isla-siniestra/umc.cmc.1n432wlu275a0640043zypfsj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A387498934",
-      "price": "6.487,95 ARS",
-      "priceValue": 6487.95,
+      "price": "6.485,07 ARS",
+      "priceValue": 6485.07,
       "currency": "ARS"
     },
     {
@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/la-isla-siniestra/umc.cmc.1n432wlu275a0640043zypfsj?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A387498934",
-      "price": "16.244,26 ARS",
-      "priceValue": 16244.26,
+      "price": "16.237,05 ARS",
+      "priceValue": 16237.05,
       "currency": "ARS"
     }
   ],
@@ -60,7 +60,7 @@
   "matchedYear": 2010,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/shutter-island",
   "source": "JustWatch",
-  "updatedAt": "2026-12-28T01:15:23.758Z",
+  "updatedAt": "2026-12-28T07:34:22.482Z",
   "itemId": "movie-81",
   "imdbId": null,
   "title": "Shutter Island",

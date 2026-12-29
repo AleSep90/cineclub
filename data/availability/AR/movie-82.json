@@ -20,12 +20,12 @@
       "currency": "ARS"
     },
     {
-      "providerName": "Apple TV Store",
-      "packageName": "Apple TV Store",
-      "monetizationType": "BUY",
-      "url": "https://tv.apple.com/ar/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1047029460",
-      "price": "6.485,07 ARS",
-      "priceValue": 6485.07,
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "RENT",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6b886eb-47c1-90f9-7508-d37c218381bb",
+      "price": "2.900,00 ARS",
+      "priceValue": 2900,
       "currency": "ARS"
     },
     {
@@ -36,13 +36,31 @@
       "price": "6.485,07 ARS",
       "priceValue": 6485.07,
       "currency": "ARS"
+    },
+    {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "BUY",
+      "url": "https://tv.apple.com/ar/movie/sicario/umc.cmc.2hmfcfgt55co8borra1prueqx?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1047029460",
+      "price": "6.485,07 ARS",
+      "priceValue": 6485.07,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "Amazon Video",
+      "packageName": "Amazon Video",
+      "monetizationType": "BUY",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.a6b886eb-47c1-90f9-7508-d37c218381bb",
+      "price": "9.900,00 ARS",
+      "priceValue": 9900,
+      "currency": "ARS"
     }
   ],
   "matchedTitle": "Sicario",
   "matchedYear": 2015,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/sicario",
   "source": "JustWatch",
-  "updatedAt": "2026-12-29T01:54:29.629Z",
+  "updatedAt": "2026-12-29T07:26:32.074Z",
   "itemId": "movie-82",
   "imdbId": null,
   "title": "Sicario",

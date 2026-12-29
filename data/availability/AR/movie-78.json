@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/tiempos-violentos/umc.cmc.1hfvw2p79f9qdeydow8nmrn7t?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520283778",
-      "price": "6.485,07 ARS",
-      "priceValue": 6485.07,
+      "price": "6.503,49 ARS",
+      "priceValue": 6503.49,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/tiempos-violentos/umc.cmc.1hfvw2p79f9qdeydow8nmrn7t?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1520283778",
-      "price": "16.237,05 ARS",
-      "priceValue": 16237.05,
+      "price": "16.283,18 ARS",
+      "priceValue": 16283.18,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 1994,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/pulp-fiction",
   "source": "JustWatch",
-  "updatedAt": "2026-12-29T01:54:29.435Z",
+  "updatedAt": "2026-12-29T07:26:31.864Z",
   "itemId": "movie-78",
   "imdbId": null,
   "title": "Pulp Fiction",

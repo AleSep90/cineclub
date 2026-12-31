@@ -11,6 +11,15 @@
       "currency": "ARS"
     },
     {
+      "providerName": "Disney Plus",
+      "packageName": "Disney Plus",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.disneyplus.com/browse/entity-85a3d59f-247f-45aa-9647-7c4a03bbbb25",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
       "providerName": "Paramount Plus",
       "packageName": "Paramount Plus",
       "monetizationType": "FLATRATE",
@@ -22,8 +31,8 @@
     {
       "providerName": "MovistarTV",
       "packageName": "MovistarTV",
-      "monetizationType": "RENT",
-      "url": "https://www.play.movistar.com.ar/details/movie/22327763",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/48648481",
       "price": "",
       "priceValue": null,
       "currency": "ARS"
@@ -31,8 +40,8 @@
     {
       "providerName": "MovistarTV",
       "packageName": "MovistarTV",
-      "monetizationType": "FLATRATE",
-      "url": "https://www.play.movistar.com.ar/details/movie/48648481",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/22327763",
       "price": "",
       "priceValue": null,
       "currency": "ARS"
@@ -69,8 +78,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/top-gun-maverick/umc.cmc.670544bajp6s4pysx4rvctczz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1622175422",
-      "price": "6.501,66 ARS",
-      "priceValue": 6501.66,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -87,8 +96,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/top-gun-maverick/umc.cmc.670544bajp6s4pysx4rvctczz?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1622175422",
-      "price": "24.426,05 ARS",
-      "priceValue": 24426.05,
+      "price": "24.426,17 ARS",
+      "priceValue": 24426.17,
       "currency": "ARS"
     }
   ],
@@ -96,7 +105,7 @@
   "matchedYear": 2022,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/top-gun-maverick",
   "source": "JustWatch",
-  "updatedAt": "2026-12-31T07:16:39.290Z",
+  "updatedAt": "2026-12-31T12:59:23.048Z",
   "itemId": "movie-15",
   "imdbId": null,
   "title": "Top Gun: Maverick",

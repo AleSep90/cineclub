@@ -1,7 +1,7 @@
 {
   "page": 1,
   "pageSize": 50,
-  "total": 37,
+  "total": 35,
   "items": [
     {
       "itemId": "series-77",
@@ -290,19 +290,6 @@
       "poster": ""
     },
     {
-      "itemId": "movie-new-tt0208092",
-      "imdbId": "tt0208092",
-      "title": "Snatch",
-      "originalTitle": "Snatch",
-      "localizedTitle": "Snatch: cerdos y diamantes",
-      "year": "2000",
-      "firstYear": 2000,
-      "genre": "Crimen y misterio",
-      "type": "movie",
-      "rating": 8.2,
-      "poster": ""
-    },
-    {
       "itemId": "movie-79",
       "imdbId": null,
       "title": "Relatos salvajes",
@@ -352,19 +339,6 @@
       "genre": "Drama",
       "type": "movie",
       "rating": 8,
-      "poster": ""
-    },
-    {
-      "itemId": "movie-new-tt0118749",
-      "imdbId": "tt0118749",
-      "title": "Boogie Nights",
-      "originalTitle": "Boogie Nights",
-      "localizedTitle": "Juegos de placer",
-      "year": "1997",
-      "firstYear": 1997,
-      "genre": "Drama",
-      "type": "movie",
-      "rating": 7.9,
       "poster": ""
     },
     {

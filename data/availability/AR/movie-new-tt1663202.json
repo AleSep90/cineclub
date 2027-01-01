@@ -54,22 +54,13 @@
       "price": "",
       "priceValue": null,
       "currency": "ARS"
-    },
-    {
-      "providerName": "Universal+ Amazon Channel",
-      "packageName": "Universal+ Amazon Channel",
-      "monetizationType": "FLATRATE",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.44a9f736-a18f-83c8-38ed-16842539359b",
-      "price": "",
-      "priceValue": null,
-      "currency": "ARS"
     }
   ],
   "matchedTitle": "El renacido",
   "matchedYear": 2015,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/el-renacido",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:04.076Z",
+  "updatedAt": "2027-01-01T07:18:52.345Z",
   "itemId": "movie-new-tt1663202",
   "imdbId": "tt1663202",
   "title": "The Revenant",

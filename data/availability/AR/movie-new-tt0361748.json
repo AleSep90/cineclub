@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/bastardos-sin-gloria/umc.cmc.3r1vekw1q5380qojcz9t1ie6a?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389728092",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.497,75 ARS",
+      "priceValue": 6497.75,
       "currency": "ARS"
     },
     {
@@ -60,8 +60,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/bastardos-sin-gloria/umc.cmc.3r1vekw1q5380qojcz9t1ie6a?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A389728092",
-      "price": "13.023,79 ARS",
-      "priceValue": 13023.79,
+      "price": "13.011,78 ARS",
+      "priceValue": 13011.78,
       "currency": "ARS"
     }
   ],
@@ -69,7 +69,7 @@
   "matchedYear": 2009,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/malditos-bastardos",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:02.313Z",
+  "updatedAt": "2027-01-01T07:18:50.667Z",
   "itemId": "movie-new-tt0361748",
   "imdbId": "tt0361748",
   "title": "Inglourious Basterds",

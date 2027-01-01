@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/gato-con-botas-el-ultimo-deseo/umc.cmc.3ysvrfdjp7h6q8dt73t3bq23i?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1656216882",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -60,8 +60,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/gato-con-botas-el-ultimo-deseo/umc.cmc.3ysvrfdjp7h6q8dt73t3bq23i?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1656216882",
-      "price": "13.023,79 ARS",
-      "priceValue": 13023.79,
+      "price": "13.019,69 ARS",
+      "priceValue": 13019.69,
       "currency": "ARS"
     }
   ],
@@ -69,7 +69,7 @@
   "matchedYear": 2022,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/puss-in-boots-the-last-wish",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:03.428Z",
+  "updatedAt": "2027-01-01T07:18:51.779Z",
   "itemId": "movie-new-tt3915174",
   "imdbId": "tt3915174",
   "title": "Puss in Boots: The Last Wish",

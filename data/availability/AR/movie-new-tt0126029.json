@@ -22,8 +22,8 @@
     {
       "providerName": "MovistarTV",
       "packageName": "MovistarTV",
-      "monetizationType": "RENT",
-      "url": "https://www.play.movistar.com.ar/details/movie/48479570",
+      "monetizationType": "FLATRATE",
+      "url": "https://www.play.movistar.com.ar/details/movie/21948461",
       "price": "",
       "priceValue": null,
       "currency": "ARS"
@@ -31,8 +31,8 @@
     {
       "providerName": "MovistarTV",
       "packageName": "MovistarTV",
-      "monetizationType": "FLATRATE",
-      "url": "https://www.play.movistar.com.ar/details/movie/21948461",
+      "monetizationType": "RENT",
+      "url": "https://www.play.movistar.com.ar/details/movie/48479570",
       "price": "",
       "priceValue": null,
       "currency": "ARS"
@@ -69,8 +69,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/shrek/umc.cmc.1xebq6b6acn6az49exa5ybl1c?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1338530881",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -87,8 +87,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/shrek/umc.cmc.1xebq6b6acn6az49exa5ybl1c?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1338530881",
-      "price": "13.023,79 ARS",
-      "priceValue": 13023.79,
+      "price": "13.019,69 ARS",
+      "priceValue": 13019.69,
       "currency": "ARS"
     }
   ],
@@ -96,7 +96,7 @@
   "matchedYear": 2001,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/shrek",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:03.463Z",
+  "updatedAt": "2027-01-01T07:18:51.769Z",
   "itemId": "movie-new-tt0126029",
   "imdbId": "tt0126029",
   "title": "Shrek",

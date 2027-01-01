@@ -2,15 +2,6 @@
   "matched": true,
   "offers": [
     {
-      "providerName": "Universal+ Amazon Channel",
-      "packageName": "Universal+ Amazon Channel",
-      "monetizationType": "FLATRATE",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.20a59c42-c3bd-4876-b29a-f84281306e8b",
-      "price": "",
-      "priceValue": null,
-      "currency": "ARS"
-    },
-    {
       "providerName": "Lionsgate+ Amazon Channel",
       "packageName": "Lionsgate+ Amazon Channel",
       "monetizationType": "FLATRATE",
@@ -60,7 +51,7 @@
   "matchedYear": 2012,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/dredd",
   "source": "JustWatch",
-  "updatedAt": "2027-01-01T01:13:04.856Z",
+  "updatedAt": "2027-01-01T07:18:40.539Z",
   "itemId": "movie-2",
   "imdbId": null,
   "title": "Dredd",

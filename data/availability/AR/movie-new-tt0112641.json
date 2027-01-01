@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/casino/umc.cmc.380lsgqwg7rir3c5pjon7hzl8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A850761822",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/casino/umc.cmc.380lsgqwg7rir3c5pjon7hzl8?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A850761822",
-      "price": "13.023,79 ARS",
-      "priceValue": 13023.79,
+      "price": "13.019,69 ARS",
+      "priceValue": 13019.69,
       "currency": "ARS"
     }
   ],
@@ -51,7 +51,7 @@
   "matchedYear": 1995,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/casino",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:03.865Z",
+  "updatedAt": "2027-01-01T07:18:52.152Z",
   "itemId": "movie-new-tt0112641",
   "imdbId": "tt0112641",
   "title": "Casino",

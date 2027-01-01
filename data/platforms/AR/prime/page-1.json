@@ -225,19 +225,6 @@
       "poster": ""
     },
     {
-      "itemId": "movie-1",
-      "imdbId": null,
-      "title": "Casino Royale",
-      "originalTitle": "Casino Royale",
-      "localizedTitle": "",
-      "year": "2006",
-      "firstYear": 2006,
-      "genre": "Acción y aventura",
-      "type": "movie",
-      "rating": 8,
-      "poster": ""
-    },
-    {
       "itemId": "movie-new-tt0246578",
       "imdbId": "tt0246578",
       "title": "Donnie Darko",
@@ -300,6 +287,19 @@
       "genre": "Drama",
       "type": "movie",
       "rating": 7.7,
+      "poster": ""
+    },
+    {
+      "itemId": "movie-new-tt0181689",
+      "imdbId": "tt0181689",
+      "title": "Minority Report",
+      "originalTitle": "Minority Report",
+      "localizedTitle": "Sentencia previa",
+      "year": "2002",
+      "firstYear": 2002,
+      "genre": "Ciencia ficción y fantasía",
+      "type": "movie",
+      "rating": 7.6,
       "poster": ""
     },
     {

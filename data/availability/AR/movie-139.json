@@ -42,8 +42,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/estacion-zombie/umc.cmc.74kcjars4r3m6bliewisxh4dr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1187366497",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.497,75 ARS",
+      "priceValue": 6497.75,
       "currency": "ARS"
     },
     {
@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/estacion-zombie/umc.cmc.74kcjars4r3m6bliewisxh4dr?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1187366497",
-      "price": "8.133,76 ARS",
-      "priceValue": 8133.76,
+      "price": "8.126,25 ARS",
+      "priceValue": 8126.25,
       "currency": "ARS"
     }
   ],
@@ -60,7 +60,7 @@
   "matchedYear": 2016,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/tren-a-busan",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:01.946Z",
+  "updatedAt": "2027-01-01T07:18:50.307Z",
   "itemId": "movie-139",
   "imdbId": null,
   "title": "Train to Busan",

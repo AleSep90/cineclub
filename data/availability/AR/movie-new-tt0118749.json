@@ -11,15 +11,6 @@
       "currency": "ARS"
     },
     {
-      "providerName": "HBO Max",
-      "packageName": "HBO Max",
-      "monetizationType": "FLATRATE",
-      "url": "https://play.hbomax.com/show/4d61189c-e2f0-400c-9c8d-99fee67b1abe?utm_source=universal_search",
-      "price": "",
-      "priceValue": null,
-      "currency": "ARS"
-    },
-    {
       "providerName": "Amazon Video",
       "packageName": "Amazon Video",
       "monetizationType": "RENT",
@@ -33,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/juegos-de-placer/umc.cmc.5pcve0xhxr0jif0v7dzacepim?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A345892608",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -42,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/juegos-de-placer/umc.cmc.5pcve0xhxr0jif0v7dzacepim?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A345892608",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -60,7 +51,7 @@
   "matchedYear": 1997,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/boogie-nights",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:03.869Z",
+  "updatedAt": "2027-01-01T07:18:52.159Z",
   "itemId": "movie-new-tt0118749",
   "imdbId": "tt0118749",
   "title": "Boogie Nights",

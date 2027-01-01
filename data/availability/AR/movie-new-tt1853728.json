@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/django-sin-cadenas/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426",
-      "price": "9.763,77 ARS",
-      "priceValue": 9763.77,
+      "price": "9.760,69 ARS",
+      "priceValue": 9760.69,
       "currency": "ARS"
     },
     {
@@ -69,8 +69,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/django-sin-cadenas/umc.cmc.1k5z2t463bta6u5dyvu9xsp4g?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A615380426",
-      "price": "21.173,84 ARS",
-      "priceValue": 21173.84,
+      "price": "21.167,17 ARS",
+      "priceValue": 21167.17,
       "currency": "ARS"
     }
   ],
@@ -78,7 +78,7 @@
   "matchedYear": 2012,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/django-desencadenado",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:02.309Z",
+  "updatedAt": "2027-01-01T07:18:50.687Z",
   "itemId": "movie-new-tt1853728",
   "imdbId": "tt1853728",
   "title": "Django Unchained",

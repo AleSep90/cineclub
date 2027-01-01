@@ -2,15 +2,6 @@
   "matched": true,
   "offers": [
     {
-      "providerName": "Amazon Prime Video",
-      "packageName": "Amazon Prime Video",
-      "monetizationType": "FLATRATE",
-      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
-      "price": "",
-      "priceValue": null,
-      "currency": "ARS"
-    },
-    {
       "providerName": "MovistarTV",
       "packageName": "MovistarTV",
       "monetizationType": "FLATRATE",
@@ -20,8 +11,26 @@
       "currency": "ARS"
     },
     {
+      "providerName": "MGM+ Apple TV Channel",
+      "packageName": "MGM+ Apple TV Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://tv.apple.com/ar",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
       "providerName": "Universal+ Amazon Channel",
       "packageName": "Universal+ Amazon Channel",
+      "monetizationType": "FLATRATE",
+      "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
+      "price": "",
+      "priceValue": null,
+      "currency": "ARS"
+    },
+    {
+      "providerName": "MGM Plus Amazon Channel",
+      "packageName": "MGM Plus Amazon Channel",
       "monetizationType": "FLATRATE",
       "url": "https://app.primevideo.com/detail?gti=amzn1.dv.gti.67d67132-66a8-46fb-9b4d-3ebe25602945",
       "price": "",
@@ -69,7 +78,7 @@
   "matchedYear": 2006,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/casino-royale",
   "source": "JustWatch",
-  "updatedAt": "2027-01-01T01:13:04.860Z",
+  "updatedAt": "2027-01-01T07:18:40.583Z",
   "itemId": "movie-1",
   "imdbId": null,
   "title": "Casino Royale",

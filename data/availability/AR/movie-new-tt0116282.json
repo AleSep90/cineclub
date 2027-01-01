@@ -33,8 +33,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/fargo/umc.cmc.46zwrnq6440y8iaj43gwm3v2d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A341289724",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -51,8 +51,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/fargo/umc.cmc.46zwrnq6440y8iaj43gwm3v2d?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A341289724",
-      "price": "24.433,87 ARS",
-      "priceValue": 24433.87,
+      "price": "24.426,17 ARS",
+      "priceValue": 24426.17,
       "currency": "ARS"
     }
   ],
@@ -60,7 +60,7 @@
   "matchedYear": 1996,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/fargo",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:02.304Z",
+  "updatedAt": "2027-01-01T07:18:50.628Z",
   "itemId": "movie-new-tt0116282",
   "imdbId": "tt0116282",
   "title": "Fargo",

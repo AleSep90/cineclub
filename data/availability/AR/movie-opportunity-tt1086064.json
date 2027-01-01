@@ -29,6 +29,15 @@
       "currency": "ARS"
     },
     {
+      "providerName": "Apple TV Store",
+      "packageName": "Apple TV Store",
+      "monetizationType": "RENT",
+      "url": "https://tv.apple.com/ar/movie/bill--ted-salvando-el-universo/umc.cmc.48qozaz4je2xamm825c3fwlyn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1544474325",
+      "price": "6.497,75 ARS",
+      "priceValue": 6497.75,
+      "currency": "ARS"
+    },
+    {
       "providerName": "Amazon Video",
       "packageName": "Amazon Video",
       "monetizationType": "BUY",
@@ -40,19 +49,10 @@
     {
       "providerName": "Apple TV Store",
       "packageName": "Apple TV Store",
-      "monetizationType": "RENT",
-      "url": "https://tv.apple.com/ar/movie/bill--ted-salvando-el-universo/umc.cmc.48qozaz4je2xamm825c3fwlyn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1544474325",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
-      "currency": "ARS"
-    },
-    {
-      "providerName": "Apple TV Store",
-      "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/bill--ted-salvando-el-universo/umc.cmc.48qozaz4je2xamm825c3fwlyn?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A1544474325",
-      "price": "8.133,76 ARS",
-      "priceValue": 8133.76,
+      "price": "8.126,25 ARS",
+      "priceValue": 8126.25,
       "currency": "ARS"
     }
   ],
@@ -60,7 +60,7 @@
   "matchedYear": 2020,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/bill-y-ted-salvan-el-universo",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:02.133Z",
+  "updatedAt": "2027-01-01T07:18:50.469Z",
   "itemId": "movie-opportunity-tt1086064",
   "imdbId": "tt1086064",
   "title": "Bill & Ted Face the Music",

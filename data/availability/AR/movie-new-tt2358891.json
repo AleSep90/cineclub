@@ -6,8 +6,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/la-gran-belleza/umc.cmc.4iwwbrb2tskddpq9953tlgln1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A958559812",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -15,8 +15,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/la-gran-belleza/umc.cmc.4iwwbrb2tskddpq9953tlgln1?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A958559812",
-      "price": "14.653,80 ARS",
-      "priceValue": 14653.8,
+      "price": "14.649,18 ARS",
+      "priceValue": 14649.18,
       "currency": "ARS"
     }
   ],
@@ -24,7 +24,7 @@
   "matchedYear": 2013,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/la-gran-belleza",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:04.356Z",
+  "updatedAt": "2027-01-01T07:18:52.698Z",
   "itemId": "movie-new-tt2358891",
   "imdbId": "tt2358891",
   "title": "The Great Beauty",

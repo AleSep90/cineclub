@@ -15,8 +15,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "RENT",
       "url": "https://tv.apple.com/ar/movie/gran-torino/umc.cmc.15qlx2wxzhn9dp55cub1lb814?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A399131437",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -24,8 +24,8 @@
       "packageName": "Apple TV Store",
       "monetizationType": "BUY",
       "url": "https://tv.apple.com/ar/movie/gran-torino/umc.cmc.15qlx2wxzhn9dp55cub1lb814?at=1000l3V2&ct=app_tv&itscg=30200&itsct=justwatch_tv&playableId=tvs.sbd.9001%3A399131437",
-      "price": "6.503,74 ARS",
-      "priceValue": 6503.74,
+      "price": "6.501,70 ARS",
+      "priceValue": 6501.7,
       "currency": "ARS"
     },
     {
@@ -42,7 +42,7 @@
   "matchedYear": 2008,
   "justwatchUrl": "https://www.justwatch.com/ar/pelicula/gran-torino",
   "source": "JustWatch",
-  "updatedAt": "2026-12-26T07:01:02.347Z",
+  "updatedAt": "2027-01-01T07:18:50.787Z",
   "itemId": "movie-new-tt1205489",
   "imdbId": "tt1205489",
   "title": "Gran Torino",
